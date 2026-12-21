@@ -1092,6 +1092,152 @@ curl -s https://geo.fenix.ninja/ | grep -iE "canonical|llms.txt|application/ld\\
     }
   }
 }`,
+    ideConfigs: [
+      {
+        id: 'antigravity',
+        label: 'Antigravity',
+        filePath: '~/.gemini/antigravity/mcp_config.json',
+        formatBadge: 'JSON · mcpServers',
+        note: 'Abre Settings → MCP Servers → View raw config (o edita ~/.gemini/antigravity/mcp_config.json) y recarga el servidor.',
+        code: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`
+      },
+      {
+        id: 'cursor',
+        label: 'Cursor',
+        filePath: '.cursor/mcp.json (proyecto) o ~/.cursor/mcp.json (global)',
+        formatBadge: 'JSON · mcpServers',
+        note: 'En Cursor ve a Settings → Tools & MCP → Add new global MCP server o guarda el bloque en .cursor/mcp.json dentro de tu repo.',
+        code: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`
+      },
+      {
+        id: 'vscode',
+        label: 'VS Code (Copilot)',
+        filePath: '.vscode/mcp.json',
+        formatBadge: 'JSON · servers (stdio)',
+        note: 'VS Code usa la clave raíz "servers" (no "mcpServers") y "type": "stdio". Al guardar, pulsa Start en el enlace CodeLens.',
+        code: `{
+  "servers": {
+    "ai-discovery": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`
+      },
+      {
+        id: 'claude-desktop',
+        label: 'Claude Desktop',
+        filePath: 'macOS: ~/Library/Application Support/Claude/claude_desktop_config.json · Win: %APPDATA%\\Claude\\claude_desktop_config.json',
+        formatBadge: 'JSON · mcpServers',
+        note: 'En Claude Desktop abre Settings → Developer → Edit Config, pega el JSON y reinicia completamente la aplicación.',
+        code: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`
+      },
+      {
+        id: 'claude-code',
+        label: 'Claude Code (CLI)',
+        filePath: 'Terminal (añade al scope local/user)',
+        formatBadge: 'CLI · 1 línea',
+        note: 'Ejecuta este comando en tu terminal. Usa --scope user si quieres tenerlo disponible en todos tus proyectos.',
+        code: `claude mcp add ai-discovery -- npx -y github:fenixninja/ai-discovery-mcp`
+      },
+      {
+        id: 'windsurf',
+        label: 'Windsurf',
+        filePath: '~/.codeium/windsurf/mcp_config.json',
+        formatBadge: 'JSON · mcpServers',
+        note: 'En Windsurf abre Cascade → MCP → Configure (o edita ~/.codeium/windsurf/mcp_config.json) y pulsa Refresh.',
+        code: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`
+      },
+      {
+        id: 'codex',
+        label: 'Codex CLI',
+        filePath: '~/.codex/config.toml (o comando CLI)',
+        formatBadge: 'CLI / TOML',
+        note: 'Puedes registrarlo con el comando codex mcp add o pegar el bloque TOML al final de ~/.codex/config.toml.',
+        code: `# Opción 1 (CLI):
+codex mcp add ai-discovery -- npx -y github:fenixninja/ai-discovery-mcp
+
+# Opción 2 (~/.codex/config.toml):
+[mcp_servers.ai-discovery]
+command = "npx"
+args = ["-y", "github:fenixninja/ai-discovery-mcp"]`
+      },
+      {
+        id: 'fenix-pack',
+        label: 'Pack 3 MCPs fenix.ninja',
+        filePath: 'Antigravity / Cursor / Claude Desktop / Windsurf',
+        formatBadge: 'JSON · 3 servidores',
+        note: 'Instala en un solo bloque el trío completo de servidores MCP open-source de fenix.ninja: AI Discovery (GEO), Corporate AI (FinOps/QualityOps) y EU AI Act (AESIA).',
+        code: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    },
+    "corporate-ai": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/corporate-ai-mcp"]
+    },
+    "eu-ai-act": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/eu-ai-act-mcp"]
+    }
+  }
+}`
+      }
+    ],
+    chatPrompts: [
+      {
+        id: 'prompt-install-onboard',
+        title: 'Prompt 1 · Instalar MCP + Onboarding Guiado (para cualquier chat de IA)',
+        badge: 'Copiar y pegar en el chat',
+        subtitle: 'Ideal si no quieres editar JSON a mano: tu agente configura el MCP y arranca las preguntas guiadas.',
+        text: `Instala y configura el servidor MCP "ai-discovery" usando el comando \`npx -y github:fenixninja/ai-discovery-mcp\` en mi IDE / entorno actual.
+Cuando esté conectado, ejecuta el prompt \`onboarding-ai-discovery\` y hazme las preguntas guiadas paso a paso para:
+1) Definir mi política de rastreo (open_geo, dual_split o defensive).
+2) Auditar mi dominio y/o repositorio local.
+3) Generar mi Pack SEO + GEO (robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json y JSON-LD).`
+      },
+      {
+        id: 'prompt-direct-audit',
+        title: 'Prompt 2 · Auditoría directa de dominio + repo (dev / consultor)',
+        badge: 'Una vez instalado',
+        subtitle: 'Sustituye https://MI-DOMINIO.com por tu web para obtener score 0–100, detección de Cloudflare y parches.',
+        text: `Usa el servidor MCP \`ai-discovery\`:
+1. Ejecuta \`audit_live_domain\` sobre https://MI-DOMINIO.com y comprueba si Cloudflare Managed robots.txt (Bot Preference Sync) o el WAF bloquean a GPTBot, ClaudeBot, ChatGPT-User o Claude-User.
+2. Ejecuta \`scan_local_repo\` sobre este repositorio (0 bytes out) y \`check_robots_matrix\` sobre mi robots.txt.
+3. Dame mi puntuación 0–100, prioriza los fallos críticos y genera los archivos que falten con \`generate_discovery_pack\`.`
+      }
+    ],
     tools: [
       {
         name: 'audit_live_domain',

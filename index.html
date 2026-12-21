@@ -502,15 +502,25 @@
           <span id="mcp-privacy-note"></span>
         </div>
 
-        <div class="code-block-wrap" style="margin-bottom:16px;">
-          <div class="code-label">
-            <span>Configuración JSON para tu cliente MCP (<code>npx -y github:fenixninja/ai-discovery-mcp</code>)</span>
-            <span class="badge badge-muted">0 config manual</span>
+        <div class="code-block-wrap" style="margin-bottom:18px;">
+          <div class="code-label" style="margin-bottom:10px;">
+            <span>1. Elige tu IDE o cliente MCP (<code>npx -y github:fenixninja/ai-discovery-mcp</code>)</span>
+            <span id="mcp-ide-badge" class="badge badge-muted">JSON · mcpServers</span>
           </div>
+          <div id="mcp-ide-tabs" class="btn-group" style="margin-bottom:10px;" role="tablist" aria-label="Selector de IDE para MCP"></div>
+          <p id="mcp-ide-meta" class="card-sub" style="margin:0 0 10px 0;font-size:0.86rem;"></p>
           <div class="code-box">
             <button type="button" class="code-copy" data-copy-target="mcp-config-pre">Copiar</button>
             <pre id="mcp-config-pre"></pre>
           </div>
+        </div>
+
+        <div style="margin-bottom:18px;">
+          <div class="code-label" style="margin-bottom:10px;">
+            <span>2. Prompts listos para pegar en el chat de tu IA (instalación sin fricción + auditoría)</span>
+            <span class="badge">Chat IA · 1 clic</span>
+          </div>
+          <div id="mcp-chat-prompts" class="grid-2"></div>
         </div>
 
         <div id="mcp-tools-grid" class="grid-2" style="margin-bottom:16px;"></div>
@@ -548,7 +558,7 @@
     </div>
   </footer>
 
-  <script src="js/guide-data.js?v=20261221c"></script>
-  <script src="js/app.js?v=20261221c"></script>
+  <script src="js/guide-data.js?v=20261221d"></script>
+  <script src="js/app.js?v=20261221d"></script>
 </body>
 </html>

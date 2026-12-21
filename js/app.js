@@ -522,13 +522,83 @@
   // Bloque Servidor MCP (ai-discovery-mcp) en Tab 5
   if (DATA.mcpServer) {
     const mcpPrivacyEl = document.getElementById('mcp-privacy-note');
+    const mcpIdeTabsEl = document.getElementById('mcp-ide-tabs');
+    const mcpIdeBadgeEl = document.getElementById('mcp-ide-badge');
+    const mcpIdeMetaEl = document.getElementById('mcp-ide-meta');
     const mcpConfigPreEl = document.getElementById('mcp-config-pre');
+    const mcpChatPromptsEl = document.getElementById('mcp-chat-prompts');
     const mcpToolsGridEl = document.getElementById('mcp-tools-grid');
     const mcpPromptsListEl = document.getElementById('mcp-prompts-list');
     const mcpResourcesListEl = document.getElementById('mcp-resources-list');
 
     if (mcpPrivacyEl) mcpPrivacyEl.textContent = DATA.mcpServer.privacyNote;
-    if (mcpConfigPreEl) mcpConfigPreEl.textContent = DATA.mcpServer.configJson;
+
+    // Selector por IDE / Cliente MCP
+    const ideConfigs = DATA.mcpServer.ideConfigs || [];
+    let activeIdeId = ideConfigs.length ? ideConfigs[0].id : null;
+
+    const renderIdeConfig = () => {
+      const cfg = ideConfigs.find((c) => c.id === activeIdeId) || ideConfigs[0];
+      if (!cfg) {
+        if (mcpConfigPreEl) mcpConfigPreEl.textContent = DATA.mcpServer.configJson;
+        return;
+      }
+      if (mcpIdeTabsEl) {
+        mcpIdeTabsEl.innerHTML = ideConfigs
+          .map(
+            (c) =>
+              '<button type="button" class="btn btn-sm' +
+              (c.id === cfg.id ? ' active' : '') +
+              '" data-ide-id="' +
+              escapeHtml(c.id) +
+              '" role="tab" aria-selected="' +
+              (c.id === cfg.id ? 'true' : 'false') +
+              '">' +
+              escapeHtml(c.label) +
+              '</button>'
+          )
+          .join('');
+      }
+      if (mcpIdeBadgeEl) mcpIdeBadgeEl.textContent = cfg.formatBadge;
+      if (mcpIdeMetaEl) {
+        mcpIdeMetaEl.innerHTML =
+          '<strong>Archivo:</strong> <code>' +
+          escapeHtml(cfg.filePath) +
+          '</code> · ' +
+          escapeHtml(cfg.note);
+      }
+      if (mcpConfigPreEl) mcpConfigPreEl.textContent = cfg.code;
+    };
+
+    if (mcpIdeTabsEl) {
+      mcpIdeTabsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-ide-id]');
+        if (!btn) return;
+        activeIdeId = btn.dataset.ideId;
+        renderIdeConfig();
+      });
+    }
+    renderIdeConfig();
+
+    // Prompts listos para pegar en el chat de la IA
+    if (mcpChatPromptsEl && Array.isArray(DATA.mcpServer.chatPrompts)) {
+      mcpChatPromptsEl.innerHTML = DATA.mcpServer.chatPrompts
+        .map(
+          (cp) =>
+            '<div class="mini-card">' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">' +
+            '<h4>' + escapeHtml(cp.title) + '</h4>' +
+            '<span class="badge badge-muted">' + escapeHtml(cp.badge) + '</span>' +
+            '</div>' +
+            '<p style="margin-bottom:10px;">' + escapeHtml(cp.subtitle) + '</p>' +
+            '<div class="code-box">' +
+            '<button type="button" class="code-copy" data-copy-target="' + escapeHtml(cp.id) + '">Copiar prompt</button>' +
+            '<pre id="' + escapeHtml(cp.id) + '" style="white-space:pre-wrap;">' + escapeHtml(cp.text) + '</pre>' +
+            '</div>' +
+            '</div>'
+        )
+        .join('');
+    }
     if (mcpToolsGridEl) {
       mcpToolsGridEl.innerHTML = DATA.mcpServer.tools
         .map(
