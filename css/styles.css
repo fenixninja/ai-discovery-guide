@@ -982,4 +982,312 @@ tr:hover td { background: rgba(242, 242, 240, 0.03); }
     min-width: 560px;
     max-width: none;
   }
+  .voice-player {
+    padding: 0.78rem 0.9rem;
+    margin-bottom: 14px;
+  }
+  .voice-controls {
+    width: 100%;
+  }
+  .voice-next-btn {
+    white-space: normal;
+    text-align: left;
+  }
+}
+
+/* ==========================================================================
+   Audio Briefing Tour Player (#0F0F0F · #F2F2F0 · #F25C1F) & MCP Spotlight
+   ========================================================================== */
+.hidden {
+  display: none !important;
+}
+
+#mcp-server-card,
+.voice-player {
+  scroll-margin-top: 76px;
+}
+
+.geo-audio-slot {
+  min-width: 0;
+}
+
+.voice-player {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+  outline: none;
+  min-width: 0;
+  max-width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.voice-player:hover,
+.voice-player:focus-within,
+.voice-player.is-playing {
+  border-color: var(--accent);
+  box-shadow: 0 0 22px rgba(242, 92, 31, 0.14);
+}
+
+.voice-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.voice-left {
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.voice-play-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #0F0F0F;
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.14s ease, box-shadow 0.16s ease;
+}
+
+.voice-play-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.voice-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.voice-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.voice-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.voice-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.voice-eq i {
+  display: block;
+  width: 2.5px;
+  border-radius: 2px;
+  background: var(--accent);
+  opacity: 0.42;
+  transition: opacity 0.2s ease;
+}
+
+.voice-eq i:nth-child(1) { height: 5px; }
+.voice-eq i:nth-child(2) { height: 10px; }
+.voice-eq i:nth-child(3) { height: 7px; }
+
+.voice-player.is-playing .voice-eq i {
+  opacity: 1;
+  animation: eqBounce 0.85s ease-in-out infinite;
+}
+
+.voice-player.is-playing .voice-eq i:nth-child(2) { animation-delay: 0.18s; }
+.voice-player.is-playing .voice-eq i:nth-child(3) { animation-delay: 0.34s; }
+
+@keyframes eqBounce {
+  0%, 100% { height: 4px; }
+  50% { height: 12px; }
+}
+
+.voice-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.voice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.voice-ctl {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: rgba(242, 242, 240, 0.04);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.32rem 0.56rem;
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  max-width: 100%;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.voice-ctl:hover {
+  border-color: var(--border-accent);
+  color: var(--text);
+}
+
+.voice-ctl.is-on {
+  border-color: var(--border-accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.voice-next-btn {
+  border-color: var(--border-accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.voice-next-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0F0F0F;
+}
+
+.voice-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.voice-bar {
+  flex: 1;
+  min-width: 0;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--track-dark);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.voice-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.voice-time {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.voice-reel {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  padding: 0.55rem 0.8rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.45;
+  min-height: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.reel-word {
+  color: rgba(242, 242, 240, 0.44);
+}
+
+.reel-word.is-past {
+  color: var(--text);
+}
+
+.reel-word.is-active {
+  color: var(--accent);
+  text-shadow: 0 0 12px rgba(242, 92, 31, 0.65);
+}
+
+.voice-unlock {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent);
+  text-align: center;
+  padding: 0.34rem 0.6rem;
+  border-radius: var(--radius-btn);
+  background: var(--accent-soft);
+  border: 1px solid var(--border-accent);
+}
+
+.voice-transcript {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.54;
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-btn);
+  background: rgba(8, 8, 10, 0.74);
+  border: 1px solid var(--border);
+  max-width: 72ch;
+}
+
+@keyframes tourSpotlight {
+  0% {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0 rgba(242, 92, 31, 0.55);
+  }
+  45% {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 6px rgba(242, 92, 31, 0.22), 0 0 32px rgba(242, 92, 31, 0.28);
+  }
+  100% {
+    border-color: var(--border-accent);
+    box-shadow: none;
+  }
+}
+
+#mcp-server-card.is-tour-spotlight {
+  border-color: var(--accent);
+  animation: tourSpotlight 1.6s ease-in-out 2;
 }

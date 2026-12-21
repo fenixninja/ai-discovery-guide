@@ -118,8 +118,11 @@
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
   };
 
-  const activateTab = (tabId, updateHash = true) => {
+  const activateTab = (tabId, updateHash = true, opts = {}) => {
     const nextTab = validTabs.has(tabId) ? tabId : 'geo';
+    if (!opts.fromTour && window.GEO_AUDIO && typeof window.GEO_AUDIO.pauseIfOtherTab === 'function') {
+      window.GEO_AUDIO.pauseIfOtherTab(nextTab);
+    }
     tabBtns.forEach((btn) => {
       const isCurrent = btn.dataset.tab === nextTab;
       btn.classList.toggle('active', isCurrent);
@@ -139,10 +142,17 @@
         /* noop */
       }
     }
+    if (opts.scrollTop) {
+      try {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch {
+        window.scrollTo(0, 0);
+      }
+    }
   };
 
   tabBtns.forEach((btn) => {
-    btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+    btn.addEventListener('click', () => activateTab(btn.dataset.tab, true, { scrollTop: true }));
   });
 
   if (menuBtn) {
@@ -169,7 +179,7 @@
 
   window.addEventListener('hashchange', () => {
     const h = resolveTabId(window.location.hash.replace('#', ''));
-    if (h) activateTab(h, false);
+    if (h) activateTab(h, false, { scrollTop: true });
   });
 
   // =========================================================================
@@ -752,6 +762,22 @@
   }
 
   renderAuditChecklist();
+
+  // Montaje del Tour de Audio Briefing (5 pestañas)
+  if (window.GEO_AUDIO && window.GEO_AUDIO_DATA && window.GEO_AUDIO_DATA.tabs) {
+    document.querySelectorAll('.geo-audio-slot[data-audio-tab]').forEach((slot) => {
+      const tabId = slot.dataset.audioTab;
+      const item = window.GEO_AUDIO_DATA.tabs[tabId];
+      if (item) {
+        window.GEO_AUDIO.mount(slot, item);
+      }
+    });
+    if (typeof window.GEO_AUDIO.registerTabHandler === 'function') {
+      window.GEO_AUDIO.registerTabHandler((tabId) => {
+        activateTab(tabId, true, { fromTour: true, scrollTop: true });
+      });
+    }
+  }
 
   // Inicialización de pestaña desde hash si aplica
   const initialHash = resolveTabId(window.location.hash.replace('#', ''));

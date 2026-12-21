@@ -1,0 +1,716 @@
+{
+  "id": "tab3-industria",
+  "version": 1,
+  "voice_id": "go2sPdhRA6jSLdwGHf8d",
+  "model_id": "eleven_v4",
+  "language_code": "es",
+  "duration": 50.4,
+  "text": "Llegamos al paso tres: ¿debes abrir todo por completo o bloquear ciertos rastreadores? La respuesta depende de tu modelo de negocio. En la industria conviven cuatro estrategias claras: desde el cierre total de medios con muro de pago, hasta la apertura estructurada para productos técnicos y documentaciones, pasando por un enfoque dual muy extendido en comercio electrónico y software empresarial. La clave del enfoque dual está en la matriz de catorce agentes que tienes justo debajo. No es lo mismo un rastreador de entrenamiento continuo que un buscador de respuestas o un agente bajo demanda como ChatGPT User o Claude User, que visita tu página en directo cuando un cliente te menciona en su conversación. Filtra la tabla por categoría para definir tu regla sin perder citas por accidente, y pasemos al paso cuatro para llevar esta política a tu servidor.",
+  "words": [
+    {
+      "word": "Llegamos",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "word": "al",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "word": "paso",
+      "start": 0.68,
+      "end": 0.88
+    },
+    {
+      "word": "tres:",
+      "start": 0.96,
+      "end": 1.84
+    },
+    {
+      "word": "¿debes",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "word": "abrir",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "todo",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "word": "por",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "word": "completo",
+      "start": 3.12,
+      "end": 3.68
+    },
+    {
+      "word": "o",
+      "start": 3.84,
+      "end": 4.0
+    },
+    {
+      "word": "bloquear",
+      "start": 4.08,
+      "end": 4.56
+    },
+    {
+      "word": "ciertos",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "word": "rastreadores?",
+      "start": 5.04,
+      "end": 6.04
+    },
+    {
+      "word": "La",
+      "start": 6.32,
+      "end": 6.4
+    },
+    {
+      "word": "respuesta",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "word": "depende",
+      "start": 7.16,
+      "end": 7.44
+    },
+    {
+      "word": "de",
+      "start": 7.48,
+      "end": 7.52
+    },
+    {
+      "word": "tu",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "word": "modelo",
+      "start": 7.84,
+      "end": 8.0
+    },
+    {
+      "word": "de",
+      "start": 8.04,
+      "end": 8.08
+    },
+    {
+      "word": "negocio.",
+      "start": 8.16,
+      "end": 8.76
+    },
+    {
+      "word": "En",
+      "start": 9.093,
+      "end": 9.12
+    },
+    {
+      "word": "la",
+      "start": 9.16,
+      "end": 9.2
+    },
+    {
+      "word": "industria",
+      "start": 9.28,
+      "end": 9.68
+    },
+    {
+      "word": "conviven",
+      "start": 9.8,
+      "end": 10.24
+    },
+    {
+      "word": "cuatro",
+      "start": 10.28,
+      "end": 10.56
+    },
+    {
+      "word": "estrategias",
+      "start": 10.64,
+      "end": 11.2
+    },
+    {
+      "word": "claras:",
+      "start": 11.28,
+      "end": 12.08
+    },
+    {
+      "word": "desde",
+      "start": 12.16,
+      "end": 12.36
+    },
+    {
+      "word": "el",
+      "start": 12.4,
+      "end": 12.48
+    },
+    {
+      "word": "cierre",
+      "start": 12.56,
+      "end": 12.8
+    },
+    {
+      "word": "total",
+      "start": 12.88,
+      "end": 13.12
+    },
+    {
+      "word": "de",
+      "start": 13.2,
+      "end": 13.28
+    },
+    {
+      "word": "medios",
+      "start": 13.36,
+      "end": 13.68
+    },
+    {
+      "word": "con",
+      "start": 13.76,
+      "end": 13.84
+    },
+    {
+      "word": "muro",
+      "start": 13.92,
+      "end": 14.08
+    },
+    {
+      "word": "de",
+      "start": 14.16,
+      "end": 14.2
+    },
+    {
+      "word": "pago,",
+      "start": 14.24,
+      "end": 14.88
+    },
+    {
+      "word": "hasta",
+      "start": 14.92,
+      "end": 15.12
+    },
+    {
+      "word": "la",
+      "start": 15.2,
+      "end": 15.24
+    },
+    {
+      "word": "apertura",
+      "start": 15.28,
+      "end": 15.68
+    },
+    {
+      "word": "estructurada",
+      "start": 15.76,
+      "end": 16.4
+    },
+    {
+      "word": "para",
+      "start": 16.48,
+      "end": 16.56
+    },
+    {
+      "word": "productos",
+      "start": 16.64,
+      "end": 17.12
+    },
+    {
+      "word": "técnicos",
+      "start": 17.2,
+      "end": 17.68
+    },
+    {
+      "word": "y",
+      "start": 17.72,
+      "end": 17.76
+    },
+    {
+      "word": "documentaciones,",
+      "start": 17.96,
+      "end": 19.04
+    },
+    {
+      "word": "pasando",
+      "start": 19.12,
+      "end": 19.44
+    },
+    {
+      "word": "por",
+      "start": 19.52,
+      "end": 19.6
+    },
+    {
+      "word": "un",
+      "start": 19.64,
+      "end": 19.68
+    },
+    {
+      "word": "enfoque",
+      "start": 19.76,
+      "end": 20.08
+    },
+    {
+      "word": "dual",
+      "start": 20.12,
+      "end": 20.4
+    },
+    {
+      "word": "muy",
+      "start": 20.56,
+      "end": 20.72
+    },
+    {
+      "word": "extendido",
+      "start": 20.8,
+      "end": 21.28
+    },
+    {
+      "word": "en",
+      "start": 21.36,
+      "end": 21.44
+    },
+    {
+      "word": "comercio",
+      "start": 21.52,
+      "end": 21.84
+    },
+    {
+      "word": "electrónico",
+      "start": 21.96,
+      "end": 22.48
+    },
+    {
+      "word": "y",
+      "start": 22.52,
+      "end": 22.56
+    },
+    {
+      "word": "software",
+      "start": 22.64,
+      "end": 22.96
+    },
+    {
+      "word": "empresarial.",
+      "start": 23.04,
+      "end": 23.8
+    },
+    {
+      "word": "La",
+      "start": 24.144,
+      "end": 24.16
+    },
+    {
+      "word": "clave",
+      "start": 24.24,
+      "end": 24.4
+    },
+    {
+      "word": "del",
+      "start": 24.48,
+      "end": 24.56
+    },
+    {
+      "word": "enfoque",
+      "start": 24.64,
+      "end": 24.96
+    },
+    {
+      "word": "dual",
+      "start": 25.0,
+      "end": 25.36
+    },
+    {
+      "word": "está",
+      "start": 25.44,
+      "end": 25.68
+    },
+    {
+      "word": "en",
+      "start": 25.72,
+      "end": 25.76
+    },
+    {
+      "word": "la",
+      "start": 25.8,
+      "end": 25.84
+    },
+    {
+      "word": "matriz",
+      "start": 25.92,
+      "end": 26.24
+    },
+    {
+      "word": "de",
+      "start": 26.32,
+      "end": 26.4
+    },
+    {
+      "word": "catorce",
+      "start": 26.48,
+      "end": 26.88
+    },
+    {
+      "word": "agentes",
+      "start": 26.96,
+      "end": 27.36
+    },
+    {
+      "word": "que",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "word": "tienes",
+      "start": 27.6,
+      "end": 27.84
+    },
+    {
+      "word": "justo",
+      "start": 27.92,
+      "end": 28.24
+    },
+    {
+      "word": "debajo.",
+      "start": 28.32,
+      "end": 29.2
+    },
+    {
+      "word": "No",
+      "start": 29.24,
+      "end": 29.28
+    },
+    {
+      "word": "es",
+      "start": 29.36,
+      "end": 29.4
+    },
+    {
+      "word": "lo",
+      "start": 29.44,
+      "end": 29.52
+    },
+    {
+      "word": "mismo",
+      "start": 29.56,
+      "end": 29.84
+    },
+    {
+      "word": "un",
+      "start": 29.92,
+      "end": 30.0
+    },
+    {
+      "word": "rastreador",
+      "start": 30.04,
+      "end": 30.56
+    },
+    {
+      "word": "de",
+      "start": 30.6,
+      "end": 30.64
+    },
+    {
+      "word": "entrenamiento",
+      "start": 30.72,
+      "end": 31.2
+    },
+    {
+      "word": "continuo",
+      "start": 31.28,
+      "end": 31.84
+    },
+    {
+      "word": "que",
+      "start": 32.0,
+      "end": 32.08
+    },
+    {
+      "word": "un",
+      "start": 32.12,
+      "end": 32.16
+    },
+    {
+      "word": "buscador",
+      "start": 32.24,
+      "end": 32.64
+    },
+    {
+      "word": "de",
+      "start": 32.72,
+      "end": 32.76
+    },
+    {
+      "word": "respuestas",
+      "start": 32.8,
+      "end": 33.52
+    },
+    {
+      "word": "o",
+      "start": 33.68,
+      "end": 33.76
+    },
+    {
+      "word": "un",
+      "start": 33.84,
+      "end": 33.92
+    },
+    {
+      "word": "agente",
+      "start": 34.0,
+      "end": 34.32
+    },
+    {
+      "word": "bajo",
+      "start": 34.36,
+      "end": 34.56
+    },
+    {
+      "word": "demanda",
+      "start": 34.64,
+      "end": 35.04
+    },
+    {
+      "word": "como",
+      "start": 35.12,
+      "end": 35.28
+    },
+    {
+      "word": "ChatGPT",
+      "start": 35.44,
+      "end": 36.0
+    },
+    {
+      "word": "User",
+      "start": 36.08,
+      "end": 36.48
+    },
+    {
+      "word": "o",
+      "start": 36.56,
+      "end": 36.64
+    },
+    {
+      "word": "Claude",
+      "start": 36.8,
+      "end": 37.04
+    },
+    {
+      "word": "User,",
+      "start": 37.12,
+      "end": 37.76
+    },
+    {
+      "word": "que",
+      "start": 37.8,
+      "end": 37.84
+    },
+    {
+      "word": "visita",
+      "start": 37.92,
+      "end": 38.16
+    },
+    {
+      "word": "tu",
+      "start": 38.24,
+      "end": 38.32
+    },
+    {
+      "word": "página",
+      "start": 38.4,
+      "end": 38.64
+    },
+    {
+      "word": "en",
+      "start": 38.68,
+      "end": 38.72
+    },
+    {
+      "word": "directo",
+      "start": 38.8,
+      "end": 39.2
+    },
+    {
+      "word": "cuando",
+      "start": 39.28,
+      "end": 39.52
+    },
+    {
+      "word": "un",
+      "start": 39.6,
+      "end": 39.68
+    },
+    {
+      "word": "cliente",
+      "start": 39.76,
+      "end": 40.08
+    },
+    {
+      "word": "te",
+      "start": 40.16,
+      "end": 40.24
+    },
+    {
+      "word": "menciona",
+      "start": 40.28,
+      "end": 40.64
+    },
+    {
+      "word": "en",
+      "start": 40.68,
+      "end": 40.72
+    },
+    {
+      "word": "su",
+      "start": 40.8,
+      "end": 40.88
+    },
+    {
+      "word": "conversación.",
+      "start": 40.96,
+      "end": 41.76
+    },
+    {
+      "word": "Filtra",
+      "start": 42.208,
+      "end": 42.4
+    },
+    {
+      "word": "la",
+      "start": 42.44,
+      "end": 42.48
+    },
+    {
+      "word": "tabla",
+      "start": 42.56,
+      "end": 42.8
+    },
+    {
+      "word": "por",
+      "start": 42.88,
+      "end": 42.96
+    },
+    {
+      "word": "categoría",
+      "start": 43.04,
+      "end": 43.6
+    },
+    {
+      "word": "para",
+      "start": 43.68,
+      "end": 43.84
+    },
+    {
+      "word": "definir",
+      "start": 43.92,
+      "end": 44.24
+    },
+    {
+      "word": "tu",
+      "start": 44.32,
+      "end": 44.4
+    },
+    {
+      "word": "regla",
+      "start": 44.48,
+      "end": 44.72
+    },
+    {
+      "word": "sin",
+      "start": 44.8,
+      "end": 44.96
+    },
+    {
+      "word": "perder",
+      "start": 45.04,
+      "end": 45.28
+    },
+    {
+      "word": "citas",
+      "start": 45.36,
+      "end": 45.68
+    },
+    {
+      "word": "por",
+      "start": 45.72,
+      "end": 45.76
+    },
+    {
+      "word": "accidente,",
+      "start": 45.88,
+      "end": 46.72
+    },
+    {
+      "word": "y",
+      "start": 46.8,
+      "end": 46.96
+    },
+    {
+      "word": "pasemos",
+      "start": 47.04,
+      "end": 47.44
+    },
+    {
+      "word": "al",
+      "start": 47.48,
+      "end": 47.52
+    },
+    {
+      "word": "paso",
+      "start": 47.6,
+      "end": 47.76
+    },
+    {
+      "word": "cuatro",
+      "start": 47.92,
+      "end": 48.24
+    },
+    {
+      "word": "para",
+      "start": 48.32,
+      "end": 48.48
+    },
+    {
+      "word": "llevar",
+      "start": 48.56,
+      "end": 48.72
+    },
+    {
+      "word": "esta",
+      "start": 48.8,
+      "end": 48.96
+    },
+    {
+      "word": "política",
+      "start": 49.04,
+      "end": 49.44
+    },
+    {
+      "word": "a",
+      "start": 49.48,
+      "end": 49.52
+    },
+    {
+      "word": "tu",
+      "start": 49.6,
+      "end": 49.68
+    },
+    {
+      "word": "servidor.",
+      "start": 49.76,
+      "end": 50.4
+    }
+  ]
+}
