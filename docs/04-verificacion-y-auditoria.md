@@ -110,3 +110,30 @@ Si la cifra de caracteres visibles útiles sin JS es menor a ~300–500 caracter
 | `/.well-known/agent.json` se descarga en lugar de abrirse o falla `fetch()` | S3 / CloudFront / servidor sin MIME `application/json` o sin CORS | `curl -I URL/.well-known/agent.json` | Configurar `Content-Type: application/json; charset=utf-8` y `Access-Control-Allow-Origin: *` |
 | El subdominio antiguo compite con el nuevo en Google / respuestas IA | Migración sin `canonical` ni `noindex, follow` o sin `301` | `curl -i URL_ANTIGUA` | Aplicar `301` en edge/servidor o patrón puente HTML (`noindex, follow` + `canonical` + `refresh`) |
 | Los LLMs inventan comandos o URLs antiguas de tu producto | Falta `llms.txt` / `llms-full.txt` o contienen rutas obsoletas | Revisar `curl -s URL/llms.txt` | Mantener `llms.txt` y `llms-full.txt` sincronizados con el código real y enlazarlos en `<head>` y `robots.txt` |
+
+---
+
+## 5. Verificación automatizada vía MCP (`ai-discovery-mcp`)
+
+Todas las comprobaciones de este capítulo (más la detección de stack local y la generación de artefactos) pueden ejecutarse de forma determinista desde tu IDE o agente IA mediante el servidor MCP oficial [`fenixninja/ai-discovery-mcp`](https://github.com/fenixninja/ai-discovery-mcp):
+
+```json
+{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}
+```
+
+### Herramientas disponibles (4 tools)
+- **`audit_live_domain`** *(solo realiza HTTP/HTTPS hacia el dominio público objetivo; protección SSRF integrada)*: inspecciona `GET /`, `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`, `/.well-known/agent.json`, `canonical`, `JSON-LD` y `og:image`; detecta Cloudflare Managed `robots.txt` / `Bot Preference Sync` y sondea en vivo `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, devolviendo un score `0–100` y fixes priorizados.
+- **`scan_local_repo`** *(100 % local · `0 bytes out`)*: detecta el stack del repositorio (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y valida la presencia e integridad de todos los artefactos (incluyendo `.nojekyll` / `include: [".well-known"]` en GitHub Pages).
+- **`check_robots_matrix`** *(100 % local · `0 bytes out`)*: evalúa cualquier `robots.txt` según RFC 9309 frente a los **14 bots** oficiales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.
+- **`generate_discovery_pack`** *(100 % local · `0 bytes out`)*: genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas.
+
+### Prompts de onboarding guiado y recursos (`geo://`)
+- **Prompts:** `onboarding-ai-discovery`, `auditar-este-repo-geo`, `diagnosticar-dominio-live`.
+- **Recursos:** `geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks`, `geo://platforms-checklist`.

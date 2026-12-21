@@ -1076,5 +1076,67 @@ curl -s -o /dev/null -w "Claude-User  -> HTTP %{http_code}\\n" -A "Claude-User/1
 curl -s -o /dev/null -w "OAI-Search   -> HTTP %{http_code}\\n" -A "OAI-SearchBot/1.0" https://geo.fenix.ninja/
 
 # 4. Comprobar HTML inicial (sin JavaScript) para canonical, alternate y JSON-LD
-curl -s https://geo.fenix.ninja/ | grep -iE "canonical|llms.txt|application/ld\\+json"`
+curl -s https://geo.fenix.ninja/ | grep -iE "canonical|llms.txt|application/ld\\+json"`,
+
+  mcpServer: {
+    name: 'ai-discovery-mcp',
+    repoUrl: 'https://github.com/fenixninja/ai-discovery-mcp',
+    npxCommand: 'npx -y github:fenixninja/ai-discovery-mcp',
+    privacyNote:
+      'Privacidad garantizada: scan_local_repo, check_robots_matrix y generate_discovery_pack son 100 % locales (0 bytes out). Únicamente audit_live_domain realiza peticiones HTTP/HTTPS salientes, exclusivamente contra el dominio público indicado por el usuario (con protección SSRF).',
+    configJson: `{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}`,
+    tools: [
+      {
+        name: 'audit_live_domain',
+        privacy: 'Solo dominio objetivo',
+        summary:
+          'Audita por HTTP/HTTPS un dominio público (robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json, canonical, JSON-LD, og:image), detecta Cloudflare Managed robots.txt / Bot Preference Sync y sondea GPTBot, ClaudeBot, ChatGPT-User y Claude-User devolviendo score 0–100 y fixes concretos.'
+      },
+      {
+        name: 'scan_local_repo',
+        privacy: '100 % local · 0 bytes out',
+        summary:
+          'Detecta el stack del proyecto (GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify) y reporta artefactos faltantes o rotos, incluyendo falta de .nojekyll / include: [".well-known"] ocultando .well-known/.'
+      },
+      {
+        name: 'check_robots_matrix',
+        privacy: '100 % local · 0 bytes out',
+        summary:
+          'Parser RFC 9309 determinista que evalúa tu robots.txt frente a los 14 User-Agents principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.'
+      },
+      {
+        name: 'generate_discovery_pack',
+        privacy: '100 % local · 0 bytes out',
+        summary:
+          'Genera robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json, snippet <head> con JSON-LD y configuraciones listas para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.'
+      }
+    ],
+    prompts: [
+      {
+        name: 'onboarding-ai-discovery',
+        detail: 'Cuestionario guiado dual para desarrolladores/consultores y protocolo determinista para el agente IA.'
+      },
+      {
+        name: 'auditar-este-repo-geo',
+        detail: 'Audita el repositorio abierto en el IDE y opcionalmente lo compara contra el dominio desplegado en vivo.'
+      },
+      {
+        name: 'diagnosticar-dominio-live',
+        detail: 'Diagnostica 403 en ChatGPT-User/Claude-User, Bot Preference Sync, 404 en .well-known/ o CSR vacío.'
+      }
+    ],
+    resources: [
+      'geo://onboarding-guide',
+      'geo://bots-matrix',
+      'geo://cloudflare-playbooks',
+      'geo://platforms-checklist'
+    ]
+  }
 };

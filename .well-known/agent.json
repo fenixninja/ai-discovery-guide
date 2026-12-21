@@ -13,6 +13,31 @@
   "llms_txt": "https://geo.fenix.ninja/llms.txt",
   "llms_full_txt": "https://geo.fenix.ninja/llms-full.txt",
   "repository": "https://github.com/fenixninja/ai-discovery-guide",
+  "mcp_server": {
+    "id": "ai-discovery-mcp",
+    "name": "AI Discovery MCP Server (SEO + GEO)",
+    "transport": "stdio",
+    "command": "npx -y github:fenixninja/ai-discovery-mcp",
+    "repository": "https://github.com/fenixninja/ai-discovery-mcp",
+    "privacy": "audit_live_domain hits only the target public domain; scan_local_repo, check_robots_matrix, and generate_discovery_pack are 100% local (0 bytes out)",
+    "tools": [
+      "audit_live_domain",
+      "scan_local_repo",
+      "check_robots_matrix",
+      "generate_discovery_pack"
+    ],
+    "prompts": [
+      "onboarding-ai-discovery",
+      "auditar-este-repo-geo",
+      "diagnosticar-dominio-live"
+    ],
+    "resources": [
+      "geo://onboarding-guide",
+      "geo://bots-matrix",
+      "geo://cloudflare-playbooks",
+      "geo://platforms-checklist"
+    ]
+  },
   "language": "es-ES",
   "topics": [
     "AI Discovery",

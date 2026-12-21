@@ -4,6 +4,7 @@
 
 - **Edición web interactiva:** [https://geo.fenix.ninja/](https://geo.fenix.ninja/)
 - **Repositorio público:** [https://github.com/fenixninja/ai-discovery-guide](https://github.com/fenixninja/ai-discovery-guide)
+- **Servidor MCP oficial (`npx`):** [`fenixninja/ai-discovery-mcp`](https://github.com/fenixninja/ai-discovery-mcp) (`npx -y github:fenixninja/ai-discovery-mcp`)
 - **Dossier legible por LLMs:** [`llms.txt`](https://geo.fenix.ninja/llms.txt) · [`llms-full.txt`](https://geo.fenix.ninja/llms-full.txt)
 - **Manifiesto de agente:** [`/.well-known/agent.json`](https://geo.fenix.ninja/.well-known/agent.json)
 - **Autor:** Fénix Ríos Benítez — Frontier AI Architect ([`fenix.ninja`](https://fenix.ninja/) · [`@fenixbinario`](https://twitter.com/fenixbinario))
@@ -60,6 +61,36 @@ curl -I "$DOMAIN/llms.txt"
 curl -I "$DOMAIN/llms-full.txt"
 curl -i "$DOMAIN/.well-known/agent.json"
 ```
+
+---
+
+## Servidor MCP (`ai-discovery-mcp`)
+
+Para ejecutar todas las auditorías, análisis de `robots.txt` y generación del Pack SEO + GEO directamente desde tu IDE o agente (Cursor, Claude Desktop, Antigravity, VS Code, Windsurf) sin clonar repositorios ni compilar manualmente:
+
+```json
+{
+  "mcpServers": {
+    "ai-discovery": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/ai-discovery-mcp"]
+    }
+  }
+}
+```
+
+### 4 herramientas deterministas
+| Herramienta | Red / Privacidad | Función |
+|---|---|---|
+| `audit_live_domain` | **Solo dominio objetivo** | Audita por HTTP/HTTPS un dominio público (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, `canonical`, `JSON-LD`, `og:image`), detecta **Cloudflare Managed `robots.txt` / `Bot Preference Sync`** y bloqueos `403` sobre `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, y devuelve puntuación `0–100` con fixes concretos. |
+| `scan_local_repo` | **100 % local (`0 bytes out`)** | Escanea un repositorio local, detecta el stack (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. ausencia de `.nojekyll` / `include: [".well-known"]` ocultando `/.well-known/agent.json`). |
+| `check_robots_matrix` | **100 % local (`0 bytes out`)** | Parsea un `robots.txt` según RFC 9309 y evalúa bot por bot los **14 User-Agents** principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl. |
+| `generate_discovery_pack` | **100 % local (`0 bytes out`)** | Genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` con `JSON-LD` y configuraciones listas para **Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify**. |
+
+### 3 prompts de onboarding guiado y 4 recursos (`geo://`)
+- **Prompts:** `onboarding-ai-discovery` (cuestionario dual para desarrolladores/consultores y protocolo para el agente IA), `auditar-este-repo-geo` (auditoría del workspace abierto + comparación opcional con producción) y `diagnosticar-dominio-live` (diagnóstico de `403`, `Bot Preference Sync`, `404` en `.well-known/` o CSR vacío).
+- **Recursos:** `geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks` y `geo://platforms-checklist`.
+- **Privacidad garantizada:** `scan_local_repo`, `check_robots_matrix` y `generate_discovery_pack` operan **100 % en local (`0 bytes out`)**. Únicamente `audit_live_domain` realiza peticiones HTTP/HTTPS salientes, exclusivamente al dominio público especificado por el usuario (con protección SSRF frente a IPs privadas/locales).
 
 ---
 

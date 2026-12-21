@@ -63,7 +63,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/styles.css?v=20261221b">
+  <link rel="stylesheet" href="css/styles.css?v=20261221c">
 </head>
 <body>
   <div id="toast" role="status" aria-live="polite"></div>
@@ -487,6 +487,48 @@
           <pre id="curl-suite-pre"></pre>
         </div>
       </article>
+
+      <article id="mcp-server-card" class="card card-accent">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Servidor MCP oficial (<code>ai-discovery-mcp</code>)</h3>
+            <p class="card-sub">Ejecuta auditorías de dominio en vivo, escaneo local de repositorios y generación del Pack SEO + GEO directamente desde Cursor, Claude Desktop, Antigravity, VS Code o Windsurf con <code>npx</code>.</p>
+          </div>
+          <span class="badge">npx · stdio · 4 tools</span>
+        </div>
+
+        <div class="callout callout-accent" style="margin-bottom:14px;">
+          <strong>Privacidad y alcance de red:</strong>
+          <span id="mcp-privacy-note"></span>
+        </div>
+
+        <div class="code-block-wrap" style="margin-bottom:16px;">
+          <div class="code-label">
+            <span>Configuración JSON para tu cliente MCP (<code>npx -y github:fenixninja/ai-discovery-mcp</code>)</span>
+            <span class="badge badge-muted">0 config manual</span>
+          </div>
+          <div class="code-box">
+            <button type="button" class="code-copy" data-copy-target="mcp-config-pre">Copiar</button>
+            <pre id="mcp-config-pre"></pre>
+          </div>
+        </div>
+
+        <div id="mcp-tools-grid" class="grid-2" style="margin-bottom:16px;"></div>
+
+        <div class="grid-2">
+          <div class="mini-card">
+            <h4>3 Prompts de onboarding guiado</h4>
+            <ul id="mcp-prompts-list" class="bullet-list"></ul>
+          </div>
+          <div class="mini-card">
+            <h4>4 Recursos integrados (<code>geo://</code>)</h4>
+            <ul id="mcp-resources-list" class="bullet-list"></ul>
+            <p style="margin-top:6px;">
+              <a href="https://github.com/fenixninja/ai-discovery-mcp" target="_blank" rel="noopener noreferrer">Repositorio <code>fenixninja/ai-discovery-mcp</code> ↗</a>
+            </p>
+          </div>
+        </div>
+      </article>
     </section>
 
   </main>
@@ -506,7 +548,7 @@
     </div>
   </footer>
 
-  <script src="js/guide-data.js?v=20261221b"></script>
-  <script src="js/app.js?v=20261221b"></script>
+  <script src="js/guide-data.js?v=20261221c"></script>
+  <script src="js/app.js?v=20261221c"></script>
 </body>
 </html>

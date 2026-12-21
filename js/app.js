@@ -519,6 +519,47 @@
     curlSuitePreEl.textContent = DATA.curlSuite;
   }
 
+  // Bloque Servidor MCP (ai-discovery-mcp) en Tab 5
+  if (DATA.mcpServer) {
+    const mcpPrivacyEl = document.getElementById('mcp-privacy-note');
+    const mcpConfigPreEl = document.getElementById('mcp-config-pre');
+    const mcpToolsGridEl = document.getElementById('mcp-tools-grid');
+    const mcpPromptsListEl = document.getElementById('mcp-prompts-list');
+    const mcpResourcesListEl = document.getElementById('mcp-resources-list');
+
+    if (mcpPrivacyEl) mcpPrivacyEl.textContent = DATA.mcpServer.privacyNote;
+    if (mcpConfigPreEl) mcpConfigPreEl.textContent = DATA.mcpServer.configJson;
+    if (mcpToolsGridEl) {
+      mcpToolsGridEl.innerHTML = DATA.mcpServer.tools
+        .map(
+          (tool) =>
+            '<div class="mini-card">' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+            '<h4><code>' + escapeHtml(tool.name) + '</code></h4>' +
+            '<span class="badge' + (tool.privacy.includes('0 bytes out') ? '' : ' badge-muted') + '">' +
+            escapeHtml(tool.privacy) +
+            '</span>' +
+            '</div>' +
+            '<p>' + escapeHtml(tool.summary) + '</p>' +
+            '</div>'
+        )
+        .join('');
+    }
+    if (mcpPromptsListEl) {
+      mcpPromptsListEl.innerHTML = DATA.mcpServer.prompts
+        .map(
+          (pr) =>
+            '<li><code>' + escapeHtml(pr.name) + '</code> — ' + escapeHtml(pr.detail) + '</li>'
+        )
+        .join('');
+    }
+    if (mcpResourcesListEl) {
+      mcpResourcesListEl.innerHTML = DATA.mcpServer.resources
+        .map((res) => '<li><code>' + escapeHtml(res) + '</code></li>')
+        .join('');
+    }
+  }
+
   let auditState = lsGet('audit_checks', {});
 
   const updateAuditProgress = () => {

@@ -82,8 +82,22 @@ La guía documenta configuraciones listas para copiar y pegar (`MIME types`, `CO
 
 ---
 
-## 5. Autoría y Enlaces Oficiales
+## 5. Servidor MCP Oficial (`fenixninja/ai-discovery-mcp`)
+- **Repositorio:** https://github.com/fenixninja/ai-discovery-mcp
+- **Ejecución directa sin instalación previa:** `npx -y github:fenixninja/ai-discovery-mcp` (transporte MCP `stdio`).
+- **4 herramientas deterministas:**
+  1. `audit_live_domain`: única herramienta con tráfico de red saliente (exclusivamente contra el dominio público especificado por el usuario, con protección SSRF). Audita `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, `canonical`, `JSON-LD` y `og:image`; detecta Cloudflare Managed `robots.txt` / `Bot Preference Sync` y bloqueos `403` contra `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, generando puntuación `0–100` y fixes priorizados.
+  2. `scan_local_repo` (**100 % local, `0 bytes out`**): detecta el stack local (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. falta de `.nojekyll` o `include: [".well-known"]` ocultando `/.well-known/agent.json`).
+  3. `check_robots_matrix` (**100 % local, `0 bytes out`**): parser RFC 9309 que evalúa los **14 User-Agents** principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.
+  4. `generate_discovery_pack` (**100 % local, `0 bytes out`**): genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas soportadas.
+- **3 prompts de onboarding guiado:** `onboarding-ai-discovery`, `auditar-este-repo-geo`, `diagnosticar-dominio-live`.
+- **4 recursos (`geo://`):** `geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks`, `geo://platforms-checklist`.
+
+---
+
+## 6. Autoría y Enlaces Oficiales
 - **Guía Web Live:** https://geo.fenix.ninja/
 - **Repositorio GitHub:** https://github.com/fenixninja/ai-discovery-guide
+- **Servidor MCP:** https://github.com/fenixninja/ai-discovery-mcp (`npx -y github:fenixninja/ai-discovery-mcp`)
 - **Autor:** Fénix Ríos Benítez (`https://fenix.ninja/` · `@fenixbinario`)
 - **Ecosistema:** `fenix.ninja`, `corporate.fenix.ninja`, `roi-ai.fenix.ninja`, `qualityops.fenix.ninja`, `rag.fenix.ninja`, `europa.fenix.ninja`, `geo.fenix.ninja`
