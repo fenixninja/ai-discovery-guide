@@ -1,0 +1,89 @@
+# geo.fenix.ninja — Full Technical Dossier on AI Discovery (SEO + GEO) (`llms-full.txt`)
+
+> Dossier completo legible por máquinas sobre AI Discovery (Search Engine Optimization + Generative Engine Optimization), basado en la experiencia real en producción de **Fénix Ríos Benítez** (`https://fenix.ninja/`). Cubre la arquitectura del Pack SEO + GEO, el diagnóstico y resolución de incidentes reales en Cloudflare y GitHub Pages, la comparativa de estrategias de la industria y playbooks técnicos para 8 plataformas.
+
+---
+
+## 1. Definición de AI Discovery (SEO + GEO)
+El descubrimiento tradicional (**SEO**) optimiza para índices de búsqueda clásicos mediante rastreo HTML, enlaces canónicos, sitemaps XML y datos estructurados `schema.org`. El descubrimiento generativo (**GEO — Generative Engine Optimization**) añade una capa explícita legible por LLM y agentes autónomos para que:
+1. Los **crawlers de indexación y búsqueda** (`OAI-SearchBot`, `PerplexityBot`, `Google-Extended`, `Applebot-Extended`, `ClaudeBot`) accedan sin bloqueos HTTP `403` ni pantallas vacías por JavaScript CSR.
+2. Los **agentes interactivos bajo demanda** (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) puedan recuperar contenido en vivo cuando un usuario pega una URL o pide verificar documentación.
+3. Los **modelos y orquestadores** consuman contexto denso, estructurado y sin ruido HTML mediante `/llms.txt`, `/llms-full.txt`, `/.well-known/agent.json` y un grafo `JSON-LD` con identidad canónica compartida (`@id: "https://fenix.ninja/#person"`).
+
+---
+
+## 2. Caso Real de Producción: Ecosistema `fenix.ninja`
+
+### 2.1 Migración a Subdominios de Primer Nivel (`*.fenix.ninja`)
+En lugar de mantener rutas profundamente anidadas o subdominios de cuarto nivel (`roi-ai.corporate.fenix.ninja`, `qualityops.corporate.fenix.ninja`, `rag.corporate.fenix.ninja`), el ecosistema se consolidó en subdominios de primer nivel bajo la raíz de autoridad (`fenix.ninja`):
+- `https://fenix.ninja/` — Hub principal y CV interactivo
+- `https://corporate.fenix.ninja/` — Puerta ejecutiva corporativa
+- `https://roi-ai.fenix.ninja/` — FinOps & Simulador ROI a 36 meses
+- `https://qualityops.fenix.ninja/` — QA IA, DORA y Pentesting Agéntico
+- `https://rag.fenix.ninja/` — Streaming RAG & Datos Vivos
+- `https://europa.fenix.ninja/` — EU AI Act / AESIA & SEDIA
+- `https://geo.fenix.ninja/` — Guía Técnica de AI Discovery (este proyecto)
+
+### 2.2 Repositorios Temporales de Redirección (Patrón Puente)
+Para migrar URLs heredadas o repositorios antiguos sin romper citas previas ni generar contenido duplicado indexado:
+- El repositorio puente sirve un `index.html` mínimo con:
+  - `<meta name="robots" content="noindex, follow">` (evita indexar el puente, pero transfiere señales de seguimiento).
+  - `<link rel="canonical" href="https://nuevo-subdominio.fenix.ninja/">` (consolida la entidad canónica en el destino).
+  - `<meta http-equiv="refresh" content="0; url=https://nuevo-subdominio.fenix.ninja/">` y `window.location.replace(...)` en JS para redirección inmediata en navegador.
+  - Enlace visible `<a>` como fallback accesible sin JavaScript.
+- Nunca se encadenan dos puentes (`A -> B -> C`); todo puente apunta directamente al destino canónico final.
+
+### 2.3 Bug Real de GitHub Pages + `.well-known/` y `Liquid Exception`
+- **Problema 1 (`404` en `.well-known/agent.json`):** GitHub Pages ejecuta Jekyll por defecto y Jekyll ignora cualquier archivo o directorio que empiece por punto (`.` — *dotfiles*), devolviendo `404 Not Found` para `/.well-known/agent.json`. Usar un archivo `.nojekyll` vacío funciona para algunos archivos, pero en ciertos flujos o builds mixtos de Pages conviene usar Jekyll explícitamente configurado.
+- **Solución verificada en `fenix.ninja` (commit `7b49531`) y `corporate` (commit `dbde1dc`):** eliminar `.nojekyll` y crear `_config.yml` con:
+  ```yaml
+  include:
+    - ".well-known"
+  exclude:
+    - "README.md"
+    - "docs"
+  ```
+- **Problema 2 (`Liquid Exception` al documentar Shopify):** cuando un repositorio alojado en GitHub Pages contiene documentación Markdown con ejemplos de `robots.txt.liquid` de Shopify (`{%- for group in robots.default_groups -%}`, `{{ group.user_agent }}`), Jekyll intenta compilar esos archivos `.md` con el motor Liquid y aborta el despliegue. Añadir `exclude: ["README.md", "docs"]` en `_config.yml` mantiene la documentación intacta en GitHub mientras Pages sirve la web estática y `.well-known/agent.json` sin errores.
+
+### 2.4 Diagnóstico y Resolución Real en Cloudflare
+Incluso con `robots.txt` y `.well-known/agent.json` impecables en el origen (GitHub Pages), Cloudflare en modo proxy (nube naranja) puede sabotear el descubrimiento por IA en el edge:
+1. **Síntoma 1 — `robots.txt` sobrescrito en el edge:** la función **Bot Preference Sync / Managed `robots.txt`** dentro de **AI Crawl Control** en Cloudflare intercepta o inyecta directivas `Disallow: /` para bots de IA antes de entregar el `robots.txt` del origen. El comando `curl -s https://dominio/robots.txt` devuelve directivas que no existen en el repositorio Git.
+2. **Síntoma 2 — Bloqueo `403` por defecto a bots interactivos/agénticos (`ChatGPT-User` / `Claude-User`):** las protecciones automáticas (**Block AI Bots / AI Crawlers & Scrapers** o **Super Bot Fight Mode**) devuelven `403 Forbidden` (cabecera `cf-mitigated: challenge` o página de bloqueo Cloudflare) cuando un usuario pide a ChatGPT o Claude que lea la web en tiempo real.
+3. **Diagnóstico reproducible:**
+   - `curl -sS https://dominio/robots.txt` (comparar SHA/contenido con el archivo en Git).
+   - `curl -i -A "ChatGPT-User/1.0" https://dominio/` y `curl -i -A "Claude-User/1.0" https://dominio/` (verificar código HTTP `200` vs `403`/`429` y cabeceras `cf-ray`, `cf-mitigated`, `cf-cache-status`).
+   - Revisar en Cloudflare Dashboard → *Security → Events* y *AI Crawl Control* el `Rule ID` exacto que disparó el bloqueo.
+4. **Resolución paso a paso:**
+   - En *Security → Bots / AI Crawl Control*: desactivar la sobrescritura automática de `robots.txt` (*Bot Preference Sync* / *Managed robots.txt* en OFF o en modo *Allow*).
+   - Cambiar la política de *AI Crawlers* de *Block* a *Allow* (o crear una excepción WAF *Skip* para *Verified Bots* / User-Agents permitidos cuando se quiera permitir citación RAG manteniendo protección contra scrapers no verificados).
+   - Purgar caché del edge (*Caching → Configuration → Purge Everything* o *Custom Purge* sobre `/robots.txt`, `/llms.txt`, `/.well-known/agent.json`).
+   - Re-verificar con `curl` hasta obtener `HTTP/2 200` en origen y edge.
+
+---
+
+## 3. Comparativa de Prácticas en la Industria ("Lo que hacen otros usuarios")
+1. **Bloqueo Total Defensivo:** `Disallow: /` para `GPTBot`, `ClaudeBot`, `CCBot` + bloqueo WAF en Cloudflare. Protege contra scraping masivo, pero condena al negocio a la invisibilidad total en respuestas de ChatGPT Search, Claude y Perplexity.
+2. **Estrategia Dual (Training Block vs Search/Citation Allow):** se bloquean crawlers de entrenamiento puro (`GPTBot`, `Google-Extended`, `CCBot`, `Bytespider`), mientras se permiten bots de indexación en vivo y fetch bajo demanda del usuario (`OAI-SearchBot`, `ChatGPT-User`, `Claude-User`, `Claude-SearchBot`, `PerplexityBot`, `Perplexity-User`). Es el estándar dominante en medios editoriales y SaaS B2B con contenido propietario.
+3. **Apertura Total + GEO Estructurado (Modelo `fenix.ninja`):** `Allow: /` explícito para todos los crawlers de búsqueda, entrenamiento y agentes + `/llms.txt` + `/llms-full.txt` + `/.well-known/agent.json` + JSON-LD con `@id` unificado. Ideal para consultoría técnica, documentación de desarrolladores, productos open-source y marcas que quieren ser la fuente canónica citada por los modelos.
+4. **Invisibilidad por CSR SPA vs SSR/Alternativas Planas:** aplicaciones React/Vue/Angular puras sin prerenderizado devuelven `<div id="root"></div>` vacío a crawlers que no ejecutan JavaScript completo. La mitigación profesional es SSR/SSG o servir rutas HTML semánticas + `<link rel="alternate" type="text/plain" href="/llms.txt">`.
+
+---
+
+## 4. Resumen de Playbooks Multiplataforma (8 Entornos)
+La guía documenta configuraciones listas para copiar y pegar (`MIME types`, `CORS` en `/.well-known/`, `robots.txt`, `llms*.txt`, redirecciones `301` y verificación `curl`) en:
+1. **Vercel (`vercel.json`):** cabeceras `Content-Type: application/json; charset=utf-8` para `/.well-known/agent.json`, `text/plain; charset=utf-8` para `/llms*.txt`, `Access-Control-Allow-Origin: *` y redirects permanentes.
+2. **Netlify (`netlify.toml` / `_headers` / `_redirects`):** control por ruta para `.well-known/*`, `llms*.txt` y `robots.txt` sin caché agresiva en `robots.txt`.
+3. **AWS CloudFront (S3 + CloudFront Functions + Response Headers Policy):** función viewer-request para `index.html` en subrutas y política CORS/Content-Type para `.well-known/agent.json` (que en S3 sin metadata correcta puede servirse como `application/octet-stream`).
+4. **GitHub Pages (`_config.yml` + `CNAME`):** `include: [".well-known"]` y `exclude: ["README.md", "docs"]` sin `.nojekyll`.
+5. **Nginx (`nginx.conf`):** bloques `location = /llms.txt`, `location = /llms-full.txt` y `location ^~ /.well-known/` con `default_type application/json`, `charset utf-8`, CORS y `limit_req` calibrado sin bloquear `ChatGPT-User` / `Claude-User`.
+6. **Caddy (`Caddyfile`):** `handle /.well-known/*` y `handle /llms*.txt` con `header Content-Type`, `Access-Control-Allow-Origin *`, `encode zstd gzip` y `file_server`.
+7. **WordPress:** filtro PHP `robots_txt` + rewrite endpoint o archivos físicos en raíz sin colisionar con Yoast/RankMath ni con firewalls (Wordfence / Sucuri) + JSON-LD unificado.
+8. **Shopify:** plantilla `templates/robots.txt.liquid` personalizada, redirecciones / Shopify App Proxy o Edge Worker para exponer `/llms.txt` y `/.well-known/agent.json` en la raíz (donde Shopify restringe subida directa de ficheros estáticos) y `schema.org` en `layout/theme.liquid`.
+
+---
+
+## 5. Autoría y Enlaces Oficiales
+- **Guía Web Live:** https://geo.fenix.ninja/
+- **Repositorio GitHub:** https://github.com/fenixninja/ai-discovery-guide
+- **Autor:** Fénix Ríos Benítez (`https://fenix.ninja/` · `@fenixbinario`)
+- **Ecosistema:** `fenix.ninja`, `corporate.fenix.ninja`, `roi-ai.fenix.ninja`, `qualityops.fenix.ninja`, `rag.fenix.ninja`, `europa.fenix.ninja`, `geo.fenix.ninja`

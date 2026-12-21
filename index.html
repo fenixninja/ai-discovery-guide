@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Discovery Guide (SEO + GEO) · geo.fenix.ninja | Fénix Ríos Benítez</title>
+  <meta name="description" content="Guía técnica completa en español de AI Discovery (SEO + GEO): caso real fenix.ninja + Cloudflare + GitHub Pages, comparativa de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.">
+  <meta name="author" content="Fénix Ríos Benítez (fenix.ninja)">
+  <link rel="canonical" href="https://geo.fenix.ninja/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Dossier" href="/llms-full.txt">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="geo.fenix.ninja">
+  <meta property="og:url" content="https://geo.fenix.ninja/">
+  <meta property="og:title" content="AI Discovery Guide (SEO + GEO) · geo.fenix.ninja">
+  <meta property="og:description" content="Cómo hacer que los bots e inteligencias artificiales aprendan de tu negocio: caso real Cloudflare + GitHub Pages, comparativa de industria y playbooks listos para 8 plataformas.">
+  <meta property="og:image" content="https://geo.fenix.ninja/src/logo_unicorn-bg.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@fenixbinario">
+  <meta name="twitter:title" content="AI Discovery Guide (SEO + GEO) · geo.fenix.ninja">
+  <meta name="twitter:description" content="Ingeniería práctica de SEO + GEO: llms.txt, .well-known/agent.json, JSON-LD @graph, resolución de bloqueos Cloudflare y playbooks para 8 plataformas.">
+  <meta name="twitter:image" content="https://geo.fenix.ninja/src/logo_unicorn-bg.png">
+
+  <link rel="icon" type="image/png" href="src/logo_unicorn-bg.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://geo.fenix.ninja/#article",
+        "headline": "Guía Técnica de AI Discovery (SEO + GEO): Caso fenix.ninja, Cloudflare y Playbooks Multiplataforma",
+        "description": "Guía técnica completa en español sobre cómo hacer que buscadores, crawlers y agentes de IA descubran e interpreten un negocio en producción: Pack SEO+GEO, diagnóstico Cloudflare/Jekyll, prácticas de la industria y playbooks para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
+        "url": "https://geo.fenix.ninja/",
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21",
+        "inLanguage": "es-ES",
+        "mainEntityOfPage": "https://geo.fenix.ninja/",
+        "author": {
+          "@id": "https://fenix.ninja/#person",
+          "@type": "Person",
+          "name": "Fénix Ríos Benítez",
+          "url": "https://fenix.ninja/"
+        },
+        "isPartOf": {
+          "@id": "https://fenix.ninja/#website"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=20261221b">
+</head>
+<body>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Cabecera compacta <=64px + drawer <=1240px -->
+  <header class="site-header">
+    <div class="fenix-shell header-bar">
+      <a href="#geo" class="brand-link" aria-label="AI Discovery Guide — Inicio">
+        <img src="src/logo_unicorn-bg.png" alt="Logo fenix.ninja" class="brand-logo" width="28" height="28">
+        <span class="brand-title">GEO <span class="brand-sep">//</span> FENIX.NINJA</span>
+      </a>
+
+      <nav id="geo-nav" class="nav-tabs" role="tablist" aria-label="Secciones de la guía">
+        <button id="tab-btn-geo" type="button" class="tab-btn active" data-tab="geo" role="tab" aria-selected="true" aria-controls="tab-geo">1. GEO</button>
+        <button id="tab-btn-caso" type="button" class="tab-btn" data-tab="caso" role="tab" aria-selected="false" aria-controls="tab-caso">2. Caso Fenix</button>
+        <button id="tab-btn-industria" type="button" class="tab-btn" data-tab="industria" role="tab" aria-selected="false" aria-controls="tab-industria">3. Industria</button>
+        <button id="tab-btn-playbooks" type="button" class="tab-btn" data-tab="playbooks" role="tab" aria-selected="false" aria-controls="tab-playbooks">4. Playbooks</button>
+        <button id="tab-btn-auditoria" type="button" class="tab-btn" data-tab="auditoria" role="tab" aria-selected="false" aria-controls="tab-auditoria">5. Auditoría</button>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://fenix.ninja/" target="_blank" rel="noopener noreferrer" class="header-ext-link">fenix.ninja ↗</a>
+        <button id="btn-reset-storage" type="button" class="reset-btn" title="Reiniciar progreso y preferencias" aria-label="Reiniciar progreso">↺</button>
+        <button id="mobile-menu-btn" type="button" class="menu-toggle" aria-label="Abrir menú de secciones" aria-expanded="false" aria-controls="geo-nav">
+          <span id="mobile-active-tab">1. GEO</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fenix-shell main-shell">
+
+    <!-- =================================================================
+         TAB 1: 1. GEO — Arquitectura SEO + GEO e Inspector del Pack
+         ================================================================= -->
+    <section id="tab-geo" class="tab-panel active" role="tabpanel" aria-labelledby="tab-btn-geo">
+      <div class="card card-accent">
+        <span class="section-label">AI Discovery Engineering · SEO + GEO</span>
+        <h1 class="hero-title">Cómo hacer que buscadores e inteligencias artificiales entiendan tu negocio</h1>
+        <p class="hero-sub">
+          El SEO clásico posiciona enlaces en un índice web. El <strong>GEO (Generative Engine Optimization)</strong> asegura que modelos y agentes de IA (ChatGPT Search, Claude, Perplexity, Gemini) recuperen, interpreten y citen tu producto sin alucinaciones, sin muros Cloudflare accidentales y sin ruido HTML.
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-pill">
+            <div class="kpi-val">6 archivos</div>
+            <div class="kpi-lbl">Pack SEO + GEO reproducible</div>
+          </div>
+          <div class="kpi-pill">
+            <div class="kpi-val">8 + Edge</div>
+            <div class="kpi-lbl">Playbooks listos para producción</div>
+          </div>
+          <div class="kpi-pill">
+            <div class="kpi-val">14 bots</div>
+            <div class="kpi-lbl">Matriz oficial de crawlers y agentes</div>
+          </div>
+          <div class="kpi-pill">
+            <div class="kpi-val">0 deps</div>
+            <div class="kpi-lbl">100 % estático y auditable con curl</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">SEO Tradicional vs. AI Discovery (GEO)</h2>
+            <span class="badge">Fundamentos</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Ejecución de JavaScript:</strong> Googlebot renderiza JS en cola diferida; la mayoría de bots de IA (<code>GPTBot</code>, <code>ChatGPT-User</code>, <code>Claude-User</code>, <code>PerplexityBot</code>) leen solo el HTML del primer byte o texto plano.</li>
+            <li><strong>Formato de contexto:</strong> el HTML con CSS/JS desperdicia tokens; <code>/llms.txt</code> y <code>/llms-full.txt</code> entregan arquitectura, precios y límites en Markdown curado.</li>
+            <li><strong>Identidad de entidad:</strong> el uso de un <code>@id</code> único en <code>JSON-LD</code> (p. ej. <code>https://fenix.ninja/#person</code>) unifica autoridad entre subdominios y repositorios.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Los 6 pilares del Pack SEO + GEO</h2>
+            <span class="badge">Contrato mínimo</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong><code>/robots.txt</code>:</strong> abre el paso explícito a búsqueda y fetch bajo demanda y referencia <code>llms.txt</code> + <code>sitemap.xml</code>.</li>
+            <li><strong><code>/llms.txt</code> + <code>/llms-full.txt</code>:</strong> índice ejecutivo y dossier técnico completo enlazados con <code>&lt;link rel="alternate"&gt;</code>.</li>
+            <li><strong><code>/.well-known/agent.json</code>:</strong> manifiesto JSON machine-readable con capacidades, autoría y ecosistema.</li>
+            <li><strong><code>_config.yml</code> + <code>JSON-LD @graph</code>:</strong> habilita dotfiles en GitHub Pages y consolida el grafo semántico.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Diagrama SVG 1: Flujo Crawler -> Edge -> Origen -> Artefactos -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Arquitectura de Descubrimiento: Crawler → Edge → Origen → Artefactos</h2>
+            <p class="card-sub">Haz clic en cualquier nodo del diagrama para inspeccionar qué ocurre en esa capa y dónde se producen los fallos reales.</p>
+          </div>
+          <span class="badge">Diagrama interactivo</span>
+        </div>
+
+        <div class="svg-wrap">
+          <svg viewBox="0 0 880 260" role="img" aria-label="Flujo de descubrimiento desde Crawler IA pasando por Edge y Origen hasta el Pack SEO y GEO">
+            <rect x="0" y="0" width="880" height="260" rx="10" fill="#0F0F0F"/>
+
+            <!-- Conectores -->
+            <line x1="205" y1="115" x2="238" y2="115" stroke="#F25C1F" stroke-width="2"/>
+            <polygon points="238,110 248,115 238,120" fill="#F25C1F"/>
+
+            <line x1="435" y1="115" x2="468" y2="115" stroke="#F25C1F" stroke-width="2"/>
+            <polygon points="468,110 478,115 468,120" fill="#F25C1F"/>
+
+            <line x1="665" y1="115" x2="698" y2="115" stroke="#F25C1F" stroke-width="2"/>
+            <polygon points="698,110 708,115 698,120" fill="#F25C1F"/>
+
+            <!-- Nodo 1: Crawler -->
+            <g class="svg-node" data-flow-node="crawler" tabindex="0" role="button" aria-label="Capa 1: Crawler y Agente IA">
+              <rect x="18" y="42" width="187" height="146" rx="10" fill="#161618" stroke="#F25C1F" stroke-width="1.6"/>
+              <text x="32" y="68" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">01 · CRAWLER / AGENTE</text>
+              <text x="32" y="92" fill="#F2F2F0" font-family="Inter, sans-serif" font-size="13" font-weight="700">Bots de Búsqueda e IA</text>
+              <text x="32" y="114" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">GPTBot · OAI-SearchBot</text>
+              <text x="32" y="132" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">ChatGPT-User · Claude-User</text>
+              <text x="32" y="150" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">PerplexityBot · Google</text>
+              <text x="32" y="172" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">Sin ejecución JS pesada</text>
+            </g>
+
+            <!-- Nodo 2: Edge -->
+            <g class="svg-node" data-flow-node="edge" tabindex="0" role="button" aria-label="Capa 2: Edge CDN y WAF">
+              <rect x="248" y="42" width="187" height="146" rx="10" fill="#161618" stroke="#F2F2F0" stroke-opacity="0.35" stroke-width="1.4"/>
+              <text x="262" y="68" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">02 · EDGE / CDN / WAF</text>
+              <text x="262" y="92" fill="#F2F2F0" font-family="Inter, sans-serif" font-size="13" font-weight="700">Cloudflare / CloudFront</text>
+              <text x="262" y="114" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">Bot Preference Sync OFF</text>
+              <text x="262" y="132" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">Skip SBFM p/ fetchers</text>
+              <text x="262" y="150" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">UTF-8 + CORS *</text>
+              <text x="262" y="172" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">Punto crítico de 403</text>
+            </g>
+
+            <!-- Nodo 3: Origen -->
+            <g class="svg-node" data-flow-node="origin" tabindex="0" role="button" aria-label="Capa 3: Origen y Build">
+              <rect x="478" y="42" width="187" height="146" rx="10" fill="#161618" stroke="#F2F2F0" stroke-opacity="0.35" stroke-width="1.4"/>
+              <text x="492" y="68" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">03 · ORIGEN / BUILD</text>
+              <text x="492" y="92" fill="#F2F2F0" font-family="Inter, sans-serif" font-size="13" font-weight="700">GH Pages / Nginx / SSR</text>
+              <text x="492" y="114" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">_config.yml: .well-known</text>
+              <text x="492" y="132" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">exclude: [README, docs]</text>
+              <text x="492" y="150" fill="#F2F2F0" opacity="0.72" font-family="JetBrains Mono, monospace" font-size="10.5">HTML semántico en 1er byte</text>
+              <text x="492" y="172" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">Evita 404 y Liquid fail</text>
+            </g>
+
+            <!-- Nodo 4: Artefactos -->
+            <g class="svg-node" data-flow-node="artifacts" tabindex="0" role="button" aria-label="Capa 4: Pack SEO más GEO">
+              <rect x="708" y="42" width="154" height="146" rx="10" fill="#161618" stroke="#F25C1F" stroke-width="1.6"/>
+              <text x="720" y="68" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">04 · ARTEFACTOS</text>
+              <text x="720" y="92" fill="#F2F2F0" font-family="Inter, sans-serif" font-size="13" font-weight="700">Pack SEO + GEO</text>
+              <text x="720" y="114" fill="#F2F2F0" opacity="0.82" font-family="JetBrains Mono, monospace" font-size="10.5">/robots.txt</text>
+              <text x="720" y="132" fill="#F2F2F0" opacity="0.82" font-family="JetBrains Mono, monospace" font-size="10.5">/llms.txt · full</text>
+              <text x="720" y="150" fill="#F2F2F0" opacity="0.82" font-family="JetBrains Mono, monospace" font-size="10.5">/.well-known/agent.json</text>
+              <text x="720" y="172" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">JSON-LD @id unificado</text>
+            </g>
+
+            <!-- Pie diagrama -->
+            <text x="18" y="226" fill="#F2F2F0" opacity="0.6" font-family="JetBrains Mono, monospace" font-size="11">
+              Invariante: curl -i -A "ChatGPT-User/1.0" y curl -i /.well-known/agent.json deben devolver HTTP 200 desde el edge.
+            </text>
+          </svg>
+        </div>
+
+        <div id="flow-node-detail" class="callout callout-accent" style="margin-top:12px;"></div>
+      </article>
+
+      <!-- Inspector interactivo del Pack SEO+GEO -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Inspector del Pack SEO + GEO (Artefactos reales copiables)</h2>
+            <p class="card-sub">Selecciona cualquiera de los 6 artefactos de <code>geo.fenix.ninja</code> para revisar su contenido exacto, ruta HTTP y cabecera recomendada.</p>
+          </div>
+          <div id="pack-tabs" class="btn-group" role="tablist" aria-label="Selector de artefactos Pack SEO+GEO"></div>
+        </div>
+        <div id="pack-inspector"></div>
+      </article>
+    </section>
+
+    <!-- =================================================================
+         TAB 2: 2. CASO FENIX — Subdominios, Jekyll & Cloudflare
+         ================================================================= -->
+    <section id="tab-caso" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-caso">
+      <div class="card card-accent">
+        <span class="section-label">Caso Real en Producción · fenix.ninja</span>
+        <h2 class="hero-title">Migración a subdominios de primer nivel, Jekyll <code>.well-known</code> y bloqueo real en Cloudflare</h2>
+        <p class="hero-sub">
+          Crónica técnica de los tres bloqueos reales detectados al desplegar el ecosistema <code>*.fenix.ninja</code> sobre GitHub Pages + Cloudflare y la arquitectura exacta que los resolvió con HTTP 200 verificable.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">1. Subdominios de primer nivel + Repos puente</h3>
+            <span class="badge">Arquitectura DNS/SEO</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Consolidación:</strong> las suites pasaron de subdominios de 2º nivel (<code>roi-ai.corporate.fenix.ninja</code>) a primer nivel (<code>roi-ai.fenix.ninja</code>, <code>qualityops.fenix.ninja</code>, <code>rag.fenix.ninja</code>, <code>europa.fenix.ninja</code>, <code>geo.fenix.ninja</code>).</li>
+            <li><strong>Ventaja TLS y grafo:</strong> un certificado Wildcard estándar cubre <code>*.fenix.ninja</code> en un solo nivel y cada subdominio enlaza hacia <code>https://fenix.ninja/#person</code> en su JSON-LD.</li>
+            <li><strong>Repositorios puente:</strong> el repositorio antiguo no se elimina de golpe; sirve un <code>index.html</code> puente con <code>noindex, follow</code>, <code>canonical</code> al nuevo destino y redirección inmediata sin bucles.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">2. GitHub Pages Jekyll + Cloudflare Edge</h3>
+            <span class="badge">Diagnóstico producción</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Bug <code>.well-known</code> 404:</strong> Jekyll omite carpetas con punto inicial. Solución: quitar <code>.nojekyll</code> y usar <code>_config.yml</code> con <code>include: [".well-known"]</code> + <code>exclude: ["README.md", "docs"]</code> (evita <code>Liquid Exception</code> si <code>docs/</code> documenta Shopify Liquid).</li>
+            <li><strong>Cloudflare <code>Bot Preference Sync</code>:</strong> la función <em>Managed robots.txt</em> de Cloudflare sobrescribía <code>/robots.txt</code> en el edge con reglas <code>Disallow</code> distintas al repo.</li>
+            <li><strong>Bloqueo de agentes en vivo:</strong> <em>Block AI Bots</em> / <em>Super Bot Fight Mode</em> devolvía <code>403</code> a <code>ChatGPT-User</code> y <code>Claude-User</code> hasta desactivar el bloqueo automático y añadir excepción WAF.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Diagrama SVG 2: Migración y Repositorio Puente -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Patrón de Migración: Repositorio Puente (<code>noindex, follow</code> + <code>canonical</code>)</h3>
+            <p class="card-sub">Pulsa en cada bloque para inspeccionar cómo se transfiere autoridad sin duplicados ni enlaces 404.</p>
+          </div>
+          <span class="badge">Migración limpia</span>
+        </div>
+
+        <div class="svg-wrap">
+          <svg viewBox="0 0 880 245" role="img" aria-label="Diagrama de migración desde subdominio heredado mediante repositorio puente hacia subdominio de primer nivel">
+            <rect x="0" y="0" width="880" height="245" rx="10" fill="#0F0F0F"/>
+
+            <!-- Flecha superior limpia -->
+            <line x1="252" y1="84" x2="306" y2="84" stroke="#F25C1F" stroke-width="2"/>
+            <polygon points="306,79 316,84 306,89" fill="#F25C1F"/>
+
+            <line x1="566" y1="84" x2="620" y2="84" stroke="#F25C1F" stroke-width="2"/>
+            <polygon points="620,79 630,84 620,89" fill="#F25C1F"/>
+
+            <!-- Flecha punteada antipatrón -->
+            <line x1="135" y1="136" x2="135" y2="188" stroke="#F2F2F0" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <line x1="135" y1="188" x2="306" y2="188" stroke="#F2F2F0" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <polygon points="306,183 316,188 306,193" fill="#F2F2F0" opacity="0.6"/>
+
+            <!-- Legacy -->
+            <g class="svg-node" data-mig-node="legacy" tabindex="0" role="button" aria-label="Subdominio heredado">
+              <rect x="20" y="34" width="232" height="102" rx="10" fill="#161618" stroke="#F2F2F0" stroke-opacity="0.35" stroke-width="1.4"/>
+              <text x="34" y="60" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">HOST HEREDADO</text>
+              <text x="34" y="84" fill="#F2F2F0" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">roi-ai.corporate.fenix.ninja</text>
+              <text x="34" y="106" fill="#F2F2F0" opacity="0.68" font-family="Inter, sans-serif" font-size="11.5">2º nivel fuera de Wildcard *.fenix.ninja</text>
+              <text x="34" y="124" fill="#F2F2F0" opacity="0.55" font-family="JetBrains Mono, monospace" font-size="10">CNAME antiguo apuntando a repo</text>
+            </g>
+
+            <!-- Bridge -->
+            <g class="svg-node" data-mig-node="bridge" tabindex="0" role="button" aria-label="Repositorio puente">
+              <rect x="316" y="34" width="250" height="102" rx="10" fill="#161618" stroke="#F25C1F" stroke-width="1.6"/>
+              <text x="330" y="60" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">REPOSITORIO PUENTE</text>
+              <text x="330" y="84" fill="#F2F2F0" font-family="JetBrains Mono, monospace" font-size="11">robots: noindex, follow</text>
+              <text x="330" y="104" fill="#F2F2F0" font-family="JetBrains Mono, monospace" font-size="11">canonical -&gt; roi-ai.fenix.ninja</text>
+              <text x="330" y="124" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">location.replace() + refresh 0s</text>
+            </g>
+
+            <!-- Target -->
+            <g class="svg-node" data-mig-node="target" tabindex="0" role="button" aria-label="Subdominio destino de primer nivel">
+              <rect x="630" y="34" width="230" height="102" rx="10" fill="#161618" stroke="#F25C1F" stroke-width="1.6"/>
+              <text x="644" y="60" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBDOMINIO CANÓNICO</text>
+              <text x="644" y="84" fill="#F2F2F0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">roi-ai.fenix.ninja</text>
+              <text x="644" y="106" fill="#F2F2F0" opacity="0.72" font-family="Inter, sans-serif" font-size="11.5">Pack SEO+GEO completo + HTTP 200</text>
+              <text x="644" y="124" fill="#F25C1F" font-family="JetBrains Mono, monospace" font-size="10">sameAs en fenix.ninja JSON-LD</text>
+            </g>
+
+            <!-- Broken antipattern -->
+            <g class="svg-node" data-mig-node="broken" tabindex="0" role="button" aria-label="Antipatrón de migración">
+              <rect x="316" y="156" width="544" height="64" rx="10" fill="#141416" stroke="#F2F2F0" stroke-opacity="0.25" stroke-dasharray="4 3"/>
+              <text x="332" y="182" fill="#F2F2F0" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ANTIPATRÓN EVITADO: borrar repo antiguo (HTTP 404) o dejar copia viva (duplicado)</text>
+              <text x="332" y="202" fill="#F2F2F0" opacity="0.68" font-family="Inter, sans-serif" font-size="11.5">Los crawlers de IA siguen citando URLs heredadas si no ven noindex + canonical explícito.</text>
+            </g>
+          </svg>
+        </div>
+
+        <div id="mig-node-detail" class="callout callout-accent" style="margin-top:12px;"></div>
+
+        <div class="code-block-wrap" style="margin-top:14px;">
+          <div class="code-label">
+            <span>Plantilla exacta del repositorio puente (<code>index.html</code>)</span>
+            <span class="badge badge-muted">noindex, follow + canonical</span>
+          </div>
+          <div class="code-box">
+            <button type="button" class="code-copy" data-copy-target="bridge-code-pre">Copiar</button>
+            <pre id="bridge-code-pre"></pre>
+          </div>
+        </div>
+      </article>
+
+      <!-- Simulador interactivo de fallos reales -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Simulador de Diagnóstico: 5 Fallos Reales de AI Discovery</h3>
+            <p class="card-sub">Selecciona un síntoma para ver la salida real de <code>curl</code>, su causa raíz y el parche exacto aplicado en producción.</p>
+          </div>
+          <div id="scenario-tabs" class="btn-group" role="tablist" aria-label="Escenarios de diagnóstico"></div>
+        </div>
+        <div id="scenario-output"></div>
+      </article>
+    </section>
+
+    <!-- =================================================================
+         TAB 3: 3. INDUSTRIA — Comparativa de Enfoques y Matriz de Bots
+         ================================================================= -->
+    <section id="tab-industria" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-industria">
+      <div class="card card-accent">
+        <span class="section-label">Benchmarking Sectorial</span>
+        <h2 class="hero-title">Cómo resuelven el AI Discovery otras empresas de la industria</h2>
+        <p class="hero-sub">
+          No existe una única política válida para todos los negocios. El sector se divide en cuatro estrategias según si el modelo de ingresos depende de suscripción cerrada, catálogo e-commerce o documentación/servicios B2B.
+        </p>
+      </div>
+
+      <div id="industry-approaches-grid" class="grid-2" style="margin-bottom: 20px;"></div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Matriz oficial de Bots de Búsqueda e IA (14 User-Agents)</h3>
+            <p class="card-sub">Filtra por propósito o busca por operador / User-Agent para definir tu política de <code>robots.txt</code> y WAF sin bloqueos colaterales.</p>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div id="bot-filter-btns" class="btn-group" role="group" aria-label="Filtrar bots por categoría">
+            <button type="button" class="btn btn-sm active" data-bot-cat="all">Todos (14)</button>
+            <button type="button" class="btn btn-sm" data-bot-cat="training">Training</button>
+            <button type="button" class="btn btn-sm" data-bot-cat="search">Search / RAG</button>
+            <button type="button" class="btn btn-sm" data-bot-cat="fetch">Fetch bajo demanda</button>
+          </div>
+          <input id="bot-search" type="text" class="input-text" placeholder="Buscar bot u operador (ej. Claude, OpenAI, Perplexity)..." aria-label="Buscar bot de IA">
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>User-Agent</th>
+                <th>Operador</th>
+                <th>Propósito</th>
+                <th>¿Ejecuta JS?</th>
+                <th>Política recomendada</th>
+                <th>Notas operativas</th>
+              </tr>
+            </thead>
+            <tbody id="bots-table-body"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- =================================================================
+         TAB 4: 4. PLAYBOOKS — 8 Plataformas + Cloudflare Fix
+         ================================================================= -->
+    <section id="tab-playbooks" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-playbooks">
+      <div class="card card-accent">
+        <span class="section-label">Implementación Multiplataforma</span>
+        <h2 class="hero-title">Playbooks copiables para 8 plataformas y capa Edge</h2>
+        <p class="hero-sub">
+          Selecciona tu stack para obtener configuraciones listas para copiar: cabeceras <code>Content-Type</code> UTF-8, CORS abierto en <code>/.well-known/</code>, plantillas <code>robots.txt</code>, redirecciones canónicas y comandos de verificación <code>curl</code>.
+        </p>
+
+        <div id="playbook-tabs" class="btn-group" style="margin-top: 16px;" role="tablist" aria-label="Selector de plataforma"></div>
+      </div>
+
+      <div id="playbook-detail"></div>
+    </section>
+
+    <!-- =================================================================
+         TAB 5: 5. AUDITORÍA — Checklist Persistente y Verificación curl
+         ================================================================= -->
+    <section id="tab-auditoria" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-auditoria">
+      <div class="card card-accent">
+        <span class="section-label">Control de Calidad · Release Gate</span>
+        <h2 class="hero-title">Auditoría ejecutable de AI Discovery (SEO + GEO)</h2>
+        <p class="hero-sub">
+          Valida cada despliegue antes y después de pasar por tu CDN/WAF. El progreso se guarda automáticamente en <code>localStorage</code> y puedes exportar el informe completo en Markdown.
+        </p>
+      </div>
+
+      <article class="card">
+        <div class="prog-header">
+          <div>
+            <h3 class="card-title">Progreso de verificación</h3>
+            <p class="card-sub" id="audit-summary-label">0 de 16 comprobaciones completadas (0 %)</p>
+          </div>
+          <div class="btn-group">
+            <button id="btn-audit-reset" type="button" class="btn btn-sm">Reiniciar checklist</button>
+            <button id="btn-audit-export" type="button" class="btn btn-sm btn-primary">↓ Exportar Markdown (.md)</button>
+          </div>
+        </div>
+
+        <div class="prog-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="audit-progressbar">
+          <div id="audit-prog-fill" class="prog-fill"></div>
+        </div>
+
+        <div id="audit-groups" class="audit-groups"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Batería rápida de comandos <code>curl</code></h3>
+            <p class="card-sub">Ejecútalos desde tu terminal tras cada cambio de DNS, Cloudflare WAF o despliegue en origen.</p>
+          </div>
+          <span class="badge">Verificación HTTP</span>
+        </div>
+
+        <div class="code-box">
+          <button type="button" class="code-copy" data-copy-target="curl-suite-pre">Copiar</button>
+          <pre id="curl-suite-pre"></pre>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="fenix-shell footer-inner">
+      <div>
+        <strong style="color: var(--text);">geo.fenix.ninja</strong> · Guía Técnica de AI Discovery (SEO + GEO) por
+        <a href="https://fenix.ninja/" target="_blank" rel="noopener noreferrer">Fénix Ríos Benítez</a>
+      </div>
+      <div class="footer-links">
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
+        <a href="/.well-known/agent.json">agent.json</a>
+        <a href="https://github.com/fenixninja/ai-discovery-guide" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/guide-data.js?v=20261221b"></script>
+  <script src="js/app.js?v=20261221b"></script>
+</body>
+</html>

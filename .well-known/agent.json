@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "name": "geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)",
+  "author": {
+    "name": "Fénix Ríos Benítez",
+    "handle": "fenix.ninja",
+    "url": "https://fenix.ninja/",
+    "github": "https://github.com/fenixninja",
+    "linkedin": "https://linkedin.com/in/fenixbinario"
+  },
+  "description": "Guía técnica completa en español de AI Discovery (SEO + GEO): caso real de producción en fenix.ninja, diagnóstico y resolución de bloqueos edge en Cloudflare (Bot Preference Sync y ChatGPT-User/Claude-User), truco de _config.yml en GitHub Pages, migración con repositorios puente, comparativa de prácticas en la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
+  "url": "https://geo.fenix.ninja/",
+  "llms_txt": "https://geo.fenix.ninja/llms.txt",
+  "llms_full_txt": "https://geo.fenix.ninja/llms-full.txt",
+  "repository": "https://github.com/fenixninja/ai-discovery-guide",
+  "language": "es-ES",
+  "topics": [
+    "AI Discovery",
+    "Generative Engine Optimization (GEO)",
+    "Technical SEO",
+    "llms.txt & llms-full.txt",
+    ".well-known/agent.json",
+    "Schema.org JSON-LD @graph",
+    "Cloudflare Bot Preference Sync & AI Crawl Control",
+    "GitHub Pages Jekyll include .well-known",
+    "Subdomain Migration & Bridge Redirects"
+  ],
+  "playbooks": [
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "focus": "vercel.json MIME headers, CORS /.well-known/*, X-Robots-Tag y redirects 301"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "focus": "netlify.toml, _headers y _redirects para llms.txt y .well-known/agent.json"
+    },
+    {
+      "id": "aws-cloudfront",
+      "name": "AWS CloudFront",
+      "focus": "CloudFront Functions, Response Headers Policy, S3 origin y comportamientos /.well-known/*"
+    },
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "focus": "_config.yml include .well-known, exclude Liquid-safe, CNAME y DNS"
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx",
+      "focus": "location exactos para /llms*.txt y ^~ /.well-known/, CORS, UTF-8 y TLS canonical"
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "focus": "Caddyfile con header CORS/Content-Type, file_server y redir canónico"
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "focus": "Filtro robots_txt, endpoints virtuales o físicos sin conflicto con Yoast/RankMath y WAF"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "focus": "robots.txt.liquid, URL Redirects / App Proxy / Edge Worker para raíz y JSON-LD en theme.liquid"
+    }
+  ],
+  "ecosystem": [
+    {
+      "name": "fenix.ninja — Portfolio & CV Interactivo",
+      "url": "https://fenix.ninja/",
+      "llms_txt": "https://fenix.ninja/llms.txt"
+    },
+    {
+      "name": "corporate.fenix.ninja — Hub Corporativo de IA",
+      "url": "https://corporate.fenix.ninja/",
+      "llms_txt": "https://corporate.fenix.ninja/llms.txt"
+    },
+    {
+      "name": "roi-ai.fenix.ninja — FinOps & Simulador ROI a 36 Meses",
+      "url": "https://roi-ai.fenix.ninja/",
+      "llms_txt": "https://roi-ai.fenix.ninja/llms.txt"
+    },
+    {
+      "name": "qualityops.fenix.ninja — QualityOps 2026 & OWASP LLM",
+      "url": "https://qualityops.fenix.ninja/",
+      "llms_txt": "https://qualityops.fenix.ninja/llms.txt"
+    },
+    {
+      "name": "rag.fenix.ninja — Streaming RAG & Datos Vivos",
+      "url": "https://rag.fenix.ninja/",
+      "llms_txt": "https://rag.fenix.ninja/llms.txt"
+    },
+    {
+      "name": "europa.fenix.ninja — EU AI Act & AESIA/SEDIA",
+      "url": "https://europa.fenix.ninja/",
+      "llms_txt": "https://europa.fenix.ninja/llms.txt"
+    }
+  ]
+}
