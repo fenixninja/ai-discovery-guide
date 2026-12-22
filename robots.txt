@@ -29,6 +29,9 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
@@ -39,6 +42,9 @@ User-agent: CCBot
 Allow: /
 
 User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://geo.fenix.ninja/sitemap.xml

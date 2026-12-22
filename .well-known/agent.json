@@ -6,7 +6,8 @@
     "handle": "fenix.ninja",
     "url": "https://fenix.ninja/",
     "github": "https://github.com/fenixninja",
-    "linkedin": "https://linkedin.com/in/fenixbinario"
+    "linkedin": "https://linkedin.com/in/fenixbinario",
+    "twitter": "https://twitter.com/fenixbinario"
   },
   "description": "Guía técnica completa en español de AI Discovery (SEO + GEO): caso real de producción en fenix.ninja, diagnóstico y resolución de bloqueos edge en Cloudflare (Bot Preference Sync y ChatGPT-User/Claude-User), truco de _config.yml en GitHub Pages, migración con repositorios puente, comparativa de prácticas en la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
   "url": "https://geo.fenix.ninja/",
