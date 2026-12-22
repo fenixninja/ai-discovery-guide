@@ -4,818 +4,828 @@
   "voice_id": "go2sPdhRA6jSLdwGHf8d",
   "model_id": "eleven_v4",
   "language_code": "es",
-  "duration": 60.56,
-  "text": "Bienvenido a este recorrido en cinco pasos para lograr que tanto los buscadores clásicos como las inteligencias artificiales comprendan tu negocio sin alucinaciones. Al final del camino tendrás instalado en tu propio editor de código el servidor eme ce pe de ai discovery, listo para auditar y generar todos los archivos por ti. Empecemos por la diferencia clave: los buscadores tradicionales ejecutan scripts en diferido, pero casi ningún agente de conversación lo hace. Si tu página llega vacía en el primer byte, o si tiene demasiado ruido visual, los modelos pierden el contexto. Por eso reunimos seis artefactos esenciales: permisos claros para rastreadores, un índice ejecutivo y un dosier técnico en texto limpio, el manifiesto de agente en la carpeta punto well known, la configuración para publicar carpetas ocultas y un grafo semántico que unifica tu identidad. Explora el diagrama de cuatro capas y el inspector aquí abajo; en el siguiente paso veremos qué se rompe en producción real y cómo resolverlo.",
+  "duration": 58.0,
+  "text": "¡Ey, qué tal! Bienvenido a este recorrido exprés de cinco pasos para que tanto los buscadores de toda la vida como las inteligencias artificiales entiendan tu proyecto sin inventarse películas. La parte de magia la pone el unicornio; aquí venimos a hacer ingeniería de verdad. Quédate con dos ideas clave antes de tocar nada. Primero: casi ningún asistente de conversación ejecuta JavaScript, así que si tu página llega en blanco en el primer byte, para ellos literalmente no existes. Segundo: cuando haces una pregunta compleja, los modelos la trocean en varias subconsultas paralelas. Y te cuento la verdad sobre el famoso archivo de texto para modelos: no sirve para subir posiciones en Google, así que que nadie te cobre un dineral por eso. Su superpoder real es guiar a los agentes de programación y a tu servidor local. Curiosea la tabla de cuatro capas y las preguntas frecuentes aquí abajo; en el paso dos nos metemos en el barro con fallos reales de producción.",
   "words": [
     {
-      "word": "Bienvenido",
-      "start": 0.16,
+      "word": "¡Ey,",
+      "start": 0.293,
+      "end": 0.48
+    },
+    {
+      "word": "qué",
+      "start": 0.56,
       "end": 0.64
     },
     {
+      "word": "tal!",
+      "start": 0.72,
+      "end": 1.2
+    },
+    {
+      "word": "Bienvenido",
+      "start": 1.6,
+      "end": 2.16
+    },
+    {
       "word": "a",
-      "start": 0.68,
-      "end": 0.72
+      "start": 2.2,
+      "end": 2.24
     },
     {
       "word": "este",
-      "start": 0.84,
-      "end": 0.96
-    },
-    {
-      "word": "recorrido",
-      "start": 1.08,
-      "end": 1.44
-    },
-    {
-      "word": "en",
-      "start": 1.52,
-      "end": 1.68
-    },
-    {
-      "word": "cinco",
-      "start": 1.76,
-      "end": 1.92
-    },
-    {
-      "word": "pasos",
-      "start": 2.0,
+      "start": 2.36,
       "end": 2.48
     },
     {
-      "word": "para",
-      "start": 2.56,
-      "end": 2.64
+      "word": "recorrido",
+      "start": 2.6,
+      "end": 2.96
     },
     {
-      "word": "lograr",
-      "start": 2.72,
-      "end": 3.04
+      "word": "exprés",
+      "start": 3.04,
+      "end": 3.44
+    },
+    {
+      "word": "de",
+      "start": 3.56,
+      "end": 3.68
+    },
+    {
+      "word": "cinco",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "word": "pasos",
+      "start": 4.16,
+      "end": 4.56
+    },
+    {
+      "word": "para",
+      "start": 4.64,
+      "end": 4.8
     },
     {
       "word": "que",
-      "start": 3.12,
-      "end": 3.28
-    },
-    {
-      "word": "tanto",
-      "start": 3.387,
-      "end": 3.6
-    },
-    {
-      "word": "los",
-      "start": 3.68,
-      "end": 3.76
-    },
-    {
-      "word": "buscadores",
-      "start": 3.84,
-      "end": 4.32
-    },
-    {
-      "word": "clásicos",
-      "start": 4.4,
+      "start": 4.88,
       "end": 4.96
     },
     {
-      "word": "como",
-      "start": 5.08,
-      "end": 5.2
+      "word": "tanto",
+      "start": 5.04,
+      "end": 5.28
     },
     {
-      "word": "las",
-      "start": 5.28,
-      "end": 5.36
+      "word": "los",
+      "start": 5.36,
+      "end": 5.44
     },
     {
-      "word": "inteligencias",
-      "start": 5.44,
+      "word": "buscadores",
+      "start": 5.52,
       "end": 6.0
     },
     {
-      "word": "artificiales",
-      "start": 6.08,
+      "word": "de",
+      "start": 6.04,
+      "end": 6.08
+    },
+    {
+      "word": "toda",
+      "start": 6.24,
+      "end": 6.4
+    },
+    {
+      "word": "la",
+      "start": 6.48,
+      "end": 6.52
+    },
+    {
+      "word": "vida",
+      "start": 6.56,
+      "end": 6.8
+    },
+    {
+      "word": "como",
+      "start": 6.96,
       "end": 7.12
     },
     {
-      "word": "comprendan",
-      "start": 7.24,
-      "end": 7.76
+      "word": "las",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "word": "inteligencias",
+      "start": 7.36,
+      "end": 7.92
+    },
+    {
+      "word": "artificiales",
+      "start": 8.04,
+      "end": 8.64
+    },
+    {
+      "word": "entiendan",
+      "start": 8.96,
+      "end": 9.44
     },
     {
       "word": "tu",
-      "start": 7.8,
-      "end": 7.84
+      "start": 9.52,
+      "end": 9.6
     },
     {
-      "word": "negocio",
-      "start": 7.96,
-      "end": 8.48
+      "word": "proyecto",
+      "start": 9.68,
+      "end": 10.16
     },
     {
       "word": "sin",
-      "start": 8.6,
-      "end": 8.72
+      "start": 10.28,
+      "end": 10.4
     },
     {
-      "word": "alucinaciones.",
-      "start": 8.8,
-      "end": 10.1
-    },
-    {
-      "word": "Al",
-      "start": 10.22,
-      "end": 10.24
-    },
-    {
-      "word": "final",
-      "start": 10.36,
-      "end": 10.48
-    },
-    {
-      "word": "del",
-      "start": 10.56,
-      "end": 10.64
-    },
-    {
-      "word": "camino",
-      "start": 10.72,
+      "word": "inventarse",
+      "start": 10.48,
       "end": 11.04
     },
     {
-      "word": "tendrás",
-      "start": 11.08,
-      "end": 11.36
+      "word": "películas.",
+      "start": 11.12,
+      "end": 11.88
     },
     {
-      "word": "instalado",
-      "start": 11.44,
-      "end": 11.92
-    },
-    {
-      "word": "en",
-      "start": 12.0,
-      "end": 12.08
-    },
-    {
-      "word": "tu",
+      "word": "La",
       "start": 12.16,
       "end": 12.24
     },
     {
-      "word": "propio",
-      "start": 12.36,
+      "word": "parte",
+      "start": 12.32,
       "end": 12.52
     },
     {
-      "word": "editor",
+      "word": "de",
       "start": 12.56,
-      "end": 12.88
+      "end": 12.64
     },
     {
-      "word": "de",
-      "start": 12.92,
-      "end": 12.96
-    },
-    {
-      "word": "código",
-      "start": 13.04,
-      "end": 13.52
-    },
-    {
-      "word": "el",
-      "start": 13.6,
-      "end": 13.68
-    },
-    {
-      "word": "servidor",
-      "start": 13.8,
-      "end": 14.24
-    },
-    {
-      "word": "eme",
-      "start": 14.32,
-      "end": 14.48
-    },
-    {
-      "word": "ce",
-      "start": 14.56,
-      "end": 14.64
-    },
-    {
-      "word": "pe",
-      "start": 14.72,
-      "end": 14.88
-    },
-    {
-      "word": "de",
-      "start": 15.0,
-      "end": 15.12
-    },
-    {
-      "word": "ai",
-      "start": 15.2,
-      "end": 15.36
-    },
-    {
-      "word": "discovery,",
-      "start": 15.44,
-      "end": 16.36
-    },
-    {
-      "word": "listo",
-      "start": 16.4,
-      "end": 16.72
-    },
-    {
-      "word": "para",
-      "start": 16.8,
-      "end": 16.88
-    },
-    {
-      "word": "auditar",
-      "start": 16.96,
-      "end": 17.36
-    },
-    {
-      "word": "y",
-      "start": 17.44,
-      "end": 17.52
-    },
-    {
-      "word": "generar",
-      "start": 17.68,
-      "end": 18.08
-    },
-    {
-      "word": "todos",
-      "start": 18.24,
-      "end": 18.4
-    },
-    {
-      "word": "los",
-      "start": 18.48,
-      "end": 18.56
-    },
-    {
-      "word": "archivos",
-      "start": 18.68,
-      "end": 18.96
-    },
-    {
-      "word": "por",
-      "start": 19.04,
-      "end": 19.12
-    },
-    {
-      "word": "ti.",
-      "start": 19.2,
-      "end": 19.84
-    },
-    {
-      "word": "Empecemos",
-      "start": 19.92,
-      "end": 20.4
-    },
-    {
-      "word": "por",
-      "start": 20.48,
-      "end": 20.56
+      "word": "magia",
+      "start": 12.72,
+      "end": 13.04
     },
     {
       "word": "la",
-      "start": 20.6,
-      "end": 20.64
+      "start": 13.12,
+      "end": 13.2
     },
     {
-      "word": "diferencia",
-      "start": 20.68,
-      "end": 21.2
+      "word": "pone",
+      "start": 13.28,
+      "end": 13.44
     },
     {
-      "word": "clave:",
-      "start": 21.36,
-      "end": 21.92
+      "word": "el",
+      "start": 13.48,
+      "end": 13.52
     },
     {
-      "word": "los",
-      "start": 22.0,
-      "end": 22.16
+      "word": "unicornio;",
+      "start": 13.6,
+      "end": 14.4
     },
     {
-      "word": "buscadores",
-      "start": 22.24,
-      "end": 22.64
+      "word": "aquí",
+      "start": 14.48,
+      "end": 14.72
     },
     {
-      "word": "tradicionales",
-      "start": 22.76,
-      "end": 23.44
+      "word": "venimos",
+      "start": 14.8,
+      "end": 15.12
     },
     {
-      "word": "ejecutan",
-      "start": 23.52,
-      "end": 24.0
+      "word": "a",
+      "start": 15.16,
+      "end": 15.2
     },
     {
-      "word": "scripts",
-      "start": 24.24,
-      "end": 24.48
+      "word": "hacer",
+      "start": 15.28,
+      "end": 15.44
     },
     {
-      "word": "en",
-      "start": 24.52,
-      "end": 24.56
-    },
-    {
-      "word": "diferido,",
-      "start": 24.64,
-      "end": 25.52
-    },
-    {
-      "word": "pero",
-      "start": 25.6,
-      "end": 25.76
-    },
-    {
-      "word": "casi",
-      "start": 25.84,
-      "end": 26.0
-    },
-    {
-      "word": "ningún",
-      "start": 26.12,
-      "end": 26.4
-    },
-    {
-      "word": "agente",
-      "start": 26.48,
-      "end": 26.8
+      "word": "ingeniería",
+      "start": 15.6,
+      "end": 16.08
     },
     {
       "word": "de",
-      "start": 26.84,
-      "end": 26.88
+      "start": 16.12,
+      "end": 16.16
+    },
+    {
+      "word": "verdad.",
+      "start": 16.24,
+      "end": 16.64
+    },
+    {
+      "word": "Quédate",
+      "start": 17.168,
+      "end": 17.44
+    },
+    {
+      "word": "con",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "word": "dos",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "word": "ideas",
+      "start": 18.0,
+      "end": 18.24
+    },
+    {
+      "word": "clave",
+      "start": 18.32,
+      "end": 18.64
+    },
+    {
+      "word": "antes",
+      "start": 18.8,
+      "end": 19.12
+    },
+    {
+      "word": "de",
+      "start": 19.16,
+      "end": 19.2
+    },
+    {
+      "word": "tocar",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "word": "nada.",
+      "start": 19.6,
+      "end": 20.08
+    },
+    {
+      "word": "Primero:",
+      "start": 20.32,
+      "end": 21.12
+    },
+    {
+      "word": "casi",
+      "start": 21.16,
+      "end": 21.44
+    },
+    {
+      "word": "ningún",
+      "start": 21.56,
+      "end": 21.76
+    },
+    {
+      "word": "asistente",
+      "start": 21.84,
+      "end": 22.32
+    },
+    {
+      "word": "de",
+      "start": 22.4,
+      "end": 22.44
     },
     {
       "word": "conversación",
-      "start": 26.96,
-      "end": 27.52
+      "start": 22.48,
+      "end": 23.12
     },
     {
-      "word": "lo",
-      "start": 27.6,
-      "end": 27.68
+      "word": "ejecuta",
+      "start": 23.2,
+      "end": 23.6
     },
     {
-      "word": "hace.",
-      "start": 27.92,
-      "end": 28.48
+      "word": "JavaScript,",
+      "start": 23.68,
+      "end": 24.56
     },
     {
-      "word": "Si",
-      "start": 28.52,
-      "end": 28.56
+      "word": "así",
+      "start": 24.64,
+      "end": 24.8
     },
     {
-      "word": "tu",
-      "start": 28.64,
-      "end": 28.72
-    },
-    {
-      "word": "página",
-      "start": 28.76,
-      "end": 29.04
-    },
-    {
-      "word": "llega",
-      "start": 29.12,
-      "end": 29.28
-    },
-    {
-      "word": "vacía",
-      "start": 29.4,
-      "end": 29.68
-    },
-    {
-      "word": "en",
-      "start": 29.72,
-      "end": 29.76
-    },
-    {
-      "word": "el",
-      "start": 29.84,
-      "end": 29.92
-    },
-    {
-      "word": "primer",
-      "start": 30.04,
-      "end": 30.16
-    },
-    {
-      "word": "byte,",
-      "start": 30.24,
-      "end": 30.773
-    },
-    {
-      "word": "o",
-      "start": 30.827,
-      "end": 30.88
+      "word": "que",
+      "start": 24.88,
+      "end": 24.96
     },
     {
       "word": "si",
-      "start": 30.96,
-      "end": 31.04
+      "start": 25.04,
+      "end": 25.12
     },
     {
-      "word": "tiene",
-      "start": 31.12,
-      "end": 31.28
+      "word": "tu",
+      "start": 25.2,
+      "end": 25.28
     },
     {
-      "word": "demasiado",
-      "start": 31.36,
-      "end": 31.84
+      "word": "página",
+      "start": 25.36,
+      "end": 25.68
     },
     {
-      "word": "ruido",
-      "start": 31.88,
-      "end": 32.08
+      "word": "llega",
+      "start": 25.72,
+      "end": 25.92
     },
     {
-      "word": "visual,",
-      "start": 32.16,
-      "end": 32.933
+      "word": "en",
+      "start": 25.96,
+      "end": 26.0
     },
     {
-      "word": "los",
-      "start": 32.987,
-      "end": 33.04
+      "word": "blanco",
+      "start": 26.08,
+      "end": 26.4
     },
     {
-      "word": "modelos",
-      "start": 33.2,
-      "end": 33.52
-    },
-    {
-      "word": "pierden",
-      "start": 33.56,
-      "end": 33.84
+      "word": "en",
+      "start": 26.44,
+      "end": 26.48
     },
     {
       "word": "el",
+      "start": 26.52,
+      "end": 26.56
+    },
+    {
+      "word": "primer",
+      "start": 26.64,
+      "end": 26.88
+    },
+    {
+      "word": "byte,",
+      "start": 26.96,
+      "end": 27.44
+    },
+    {
+      "word": "para",
+      "start": 27.56,
+      "end": 27.68
+    },
+    {
+      "word": "ellos",
+      "start": 27.76,
+      "end": 28.0
+    },
+    {
+      "word": "literalmente",
+      "start": 28.16,
+      "end": 28.96
+    },
+    {
+      "word": "no",
+      "start": 29.2,
+      "end": 29.28
+    },
+    {
+      "word": "existes.",
+      "start": 29.36,
+      "end": 30.0
+    },
+    {
+      "word": "Segundo:",
+      "start": 30.56,
+      "end": 31.04
+    },
+    {
+      "word": "cuando",
+      "start": 31.44,
+      "end": 31.68
+    },
+    {
+      "word": "haces",
+      "start": 31.76,
+      "end": 31.92
+    },
+    {
+      "word": "una",
+      "start": 32.0,
+      "end": 32.08
+    },
+    {
+      "word": "pregunta",
+      "start": 32.16,
+      "end": 32.48
+    },
+    {
+      "word": "compleja,",
+      "start": 32.56,
+      "end": 33.28
+    },
+    {
+      "word": "los",
+      "start": 33.36,
+      "end": 33.44
+    },
+    {
+      "word": "modelos",
+      "start": 33.52,
+      "end": 33.84
+    },
+    {
+      "word": "la",
       "start": 33.92,
       "end": 34.0
     },
     {
-      "word": "contexto.",
-      "start": 34.24,
-      "end": 34.971
+      "word": "trocean",
+      "start": 34.08,
+      "end": 34.4
     },
     {
-      "word": "Por",
-      "start": 35.04,
-      "end": 35.12
+      "word": "en",
+      "start": 34.48,
+      "end": 34.56
     },
     {
-      "word": "eso",
-      "start": 35.2,
-      "end": 35.36
+      "word": "varias",
+      "start": 34.64,
+      "end": 34.88
     },
     {
-      "word": "reunimos",
-      "start": 35.44,
-      "end": 36.0
+      "word": "subconsultas",
+      "start": 35.0,
+      "end": 35.6
     },
     {
-      "word": "seis",
-      "start": 36.08,
-      "end": 36.32
+      "word": "paralelas.",
+      "start": 35.68,
+      "end": 36.44
     },
     {
-      "word": "artefactos",
-      "start": 36.4,
+      "word": "Y",
+      "start": 36.707,
+      "end": 36.72
+    },
+    {
+      "word": "te",
+      "start": 36.8,
       "end": 36.88
     },
     {
-      "word": "esenciales:",
-      "start": 36.96,
-      "end": 38.0
+      "word": "cuento",
+      "start": 36.92,
+      "end": 37.12
     },
     {
-      "word": "permisos",
-      "start": 38.12,
-      "end": 38.48
+      "word": "la",
+      "start": 37.2,
+      "end": 37.24
     },
     {
-      "word": "claros",
-      "start": 38.56,
-      "end": 38.88
+      "word": "verdad",
+      "start": 37.28,
+      "end": 37.6
     },
     {
-      "word": "para",
-      "start": 38.96,
-      "end": 39.04
+      "word": "sobre",
+      "start": 37.64,
+      "end": 37.84
     },
     {
-      "word": "rastreadores,",
-      "start": 39.08,
-      "end": 40.08
+      "word": "el",
+      "start": 37.88,
+      "end": 37.92
     },
     {
-      "word": "un",
-      "start": 40.12,
-      "end": 40.16
+      "word": "famoso",
+      "start": 38.0,
+      "end": 38.36
     },
     {
-      "word": "índice",
-      "start": 40.24,
-      "end": 40.56
+      "word": "archivo",
+      "start": 38.4,
+      "end": 38.72
     },
     {
-      "word": "ejecutivo",
-      "start": 40.64,
-      "end": 41.28
-    },
-    {
-      "word": "y",
-      "start": 41.36,
-      "end": 41.4
-    },
-    {
-      "word": "un",
-      "start": 41.44,
-      "end": 41.52
-    },
-    {
-      "word": "dosier",
-      "start": 41.64,
-      "end": 41.92
-    },
-    {
-      "word": "técnico",
-      "start": 42.0,
-      "end": 42.32
-    },
-    {
-      "word": "en",
-      "start": 42.4,
-      "end": 42.48
+      "word": "de",
+      "start": 38.8,
+      "end": 38.84
     },
     {
       "word": "texto",
-      "start": 42.64,
-      "end": 42.8
-    },
-    {
-      "word": "limpio,",
-      "start": 42.88,
-      "end": 43.627
-    },
-    {
-      "word": "el",
-      "start": 43.653,
-      "end": 43.68
-    },
-    {
-      "word": "manifiesto",
-      "start": 43.76,
-      "end": 44.24
-    },
-    {
-      "word": "de",
-      "start": 44.28,
-      "end": 44.32
-    },
-    {
-      "word": "agente",
-      "start": 44.4,
-      "end": 44.64
-    },
-    {
-      "word": "en",
-      "start": 44.72,
-      "end": 44.8
-    },
-    {
-      "word": "la",
-      "start": 44.84,
-      "end": 44.88
-    },
-    {
-      "word": "carpeta",
-      "start": 44.96,
-      "end": 45.44
-    },
-    {
-      "word": "punto",
-      "start": 45.52,
-      "end": 45.84
-    },
-    {
-      "word": "well",
-      "start": 45.92,
-      "end": 46.08
-    },
-    {
-      "word": "known,",
-      "start": 46.16,
-      "end": 46.76
-    },
-    {
-      "word": "la",
-      "start": 46.8,
-      "end": 46.88
-    },
-    {
-      "word": "configuración",
-      "start": 47.04,
-      "end": 47.6
+      "start": 38.88,
+      "end": 39.2
     },
     {
       "word": "para",
-      "start": 47.68,
-      "end": 47.76
+      "start": 39.28,
+      "end": 39.36
     },
     {
-      "word": "publicar",
-      "start": 47.92,
-      "end": 48.16
+      "word": "modelos:",
+      "start": 39.44,
+      "end": 40.24
     },
     {
-      "word": "carpetas",
-      "start": 48.24,
-      "end": 48.64
+      "word": "no",
+      "start": 40.32,
+      "end": 40.48
     },
     {
-      "word": "ocultas",
-      "start": 48.72,
-      "end": 49.44
+      "word": "sirve",
+      "start": 40.56,
+      "end": 40.88
     },
     {
-      "word": "y",
-      "start": 49.52,
-      "end": 49.56
+      "word": "para",
+      "start": 40.96,
+      "end": 41.04
     },
     {
-      "word": "un",
-      "start": 49.6,
-      "end": 49.68
+      "word": "subir",
+      "start": 41.12,
+      "end": 41.36
     },
     {
-      "word": "grafo",
-      "start": 49.8,
-      "end": 50.0
+      "word": "posiciones",
+      "start": 41.44,
+      "end": 41.92
     },
     {
-      "word": "semántico",
-      "start": 50.12,
-      "end": 50.64
+      "word": "en",
+      "start": 42.0,
+      "end": 42.08
+    },
+    {
+      "word": "Google,",
+      "start": 42.24,
+      "end": 42.64
+    },
+    {
+      "word": "así",
+      "start": 42.72,
+      "end": 42.88
     },
     {
       "word": "que",
-      "start": 50.68,
-      "end": 50.72
+      "start": 42.96,
+      "end": 43.04
     },
     {
-      "word": "unifica",
-      "start": 50.8,
-      "end": 51.28
+      "word": "que",
+      "start": 43.12,
+      "end": 43.28
     },
     {
-      "word": "tu",
-      "start": 51.32,
-      "end": 51.36
+      "word": "nadie",
+      "start": 43.36,
+      "end": 43.6
     },
     {
-      "word": "identidad.",
-      "start": 51.52,
-      "end": 52.411
+      "word": "te",
+      "start": 43.68,
+      "end": 43.84
     },
     {
-      "word": "Explora",
-      "start": 52.48,
-      "end": 52.88
+      "word": "cobre",
+      "start": 43.92,
+      "end": 44.08
     },
     {
-      "word": "el",
-      "start": 52.92,
-      "end": 52.96
+      "word": "un",
+      "start": 44.12,
+      "end": 44.16
     },
     {
-      "word": "diagrama",
-      "start": 53.04,
-      "end": 53.44
+      "word": "dineral",
+      "start": 44.24,
+      "end": 44.56
     },
     {
-      "word": "de",
-      "start": 53.52,
-      "end": 53.6
+      "word": "por",
+      "start": 44.64,
+      "end": 44.72
     },
     {
-      "word": "cuatro",
-      "start": 53.64,
-      "end": 53.84
+      "word": "eso.",
+      "start": 44.84,
+      "end": 45.44
     },
     {
-      "word": "capas",
-      "start": 53.92,
-      "end": 54.32
+      "word": "Su",
+      "start": 45.48,
+      "end": 45.52
     },
     {
-      "word": "y",
-      "start": 54.347,
-      "end": 54.373
-    },
-    {
-      "word": "el",
-      "start": 54.4,
-      "end": 54.48
-    },
-    {
-      "word": "inspector",
-      "start": 54.56,
-      "end": 54.96
-    },
-    {
-      "word": "aquí",
-      "start": 55.04,
-      "end": 55.16
-    },
-    {
-      "word": "abajo;",
-      "start": 55.2,
-      "end": 56.187
-    },
-    {
-      "word": "en",
-      "start": 56.213,
-      "end": 56.24
-    },
-    {
-      "word": "el",
-      "start": 56.32,
-      "end": 56.4
-    },
-    {
-      "word": "siguiente",
-      "start": 56.44,
-      "end": 56.8
-    },
-    {
-      "word": "paso",
-      "start": 56.84,
-      "end": 57.12
-    },
-    {
-      "word": "veremos",
-      "start": 57.2,
-      "end": 57.6
-    },
-    {
-      "word": "qué",
-      "start": 57.64,
-      "end": 57.68
-    },
-    {
-      "word": "se",
-      "start": 57.76,
-      "end": 57.92
-    },
-    {
-      "word": "rompe",
-      "start": 58.04,
-      "end": 58.24
-    },
-    {
-      "word": "en",
-      "start": 58.28,
-      "end": 58.32
-    },
-    {
-      "word": "producción",
-      "start": 58.44,
-      "end": 58.8
+      "word": "superpoder",
+      "start": 45.6,
+      "end": 46.08
     },
     {
       "word": "real",
-      "start": 58.88,
-      "end": 59.36
+      "start": 46.16,
+      "end": 46.56
+    },
+    {
+      "word": "es",
+      "start": 46.64,
+      "end": 46.72
+    },
+    {
+      "word": "guiar",
+      "start": 46.8,
+      "end": 47.04
+    },
+    {
+      "word": "a",
+      "start": 47.067,
+      "end": 47.093
+    },
+    {
+      "word": "los",
+      "start": 47.12,
+      "end": 47.2
+    },
+    {
+      "word": "agentes",
+      "start": 47.28,
+      "end": 47.6
+    },
+    {
+      "word": "de",
+      "start": 47.68,
+      "end": 47.72
+    },
+    {
+      "word": "programación",
+      "start": 47.76,
+      "end": 48.48
     },
     {
       "word": "y",
-      "start": 59.44,
-      "end": 59.52
+      "start": 48.52,
+      "end": 48.56
     },
     {
-      "word": "cómo",
-      "start": 59.56,
-      "end": 59.76
+      "word": "a",
+      "start": 48.6,
+      "end": 48.64
     },
     {
-      "word": "resolverlo.",
-      "start": 60.0,
-      "end": 60.56
+      "word": "tu",
+      "start": 48.72,
+      "end": 48.8
+    },
+    {
+      "word": "servidor",
+      "start": 48.92,
+      "end": 49.2
+    },
+    {
+      "word": "local.",
+      "start": 49.28,
+      "end": 50.0
+    },
+    {
+      "word": "Curiosea",
+      "start": 50.08,
+      "end": 50.56
+    },
+    {
+      "word": "la",
+      "start": 50.64,
+      "end": 50.72
+    },
+    {
+      "word": "tabla",
+      "start": 50.84,
+      "end": 50.96
+    },
+    {
+      "word": "de",
+      "start": 51.04,
+      "end": 51.12
+    },
+    {
+      "word": "cuatro",
+      "start": 51.16,
+      "end": 51.36
+    },
+    {
+      "word": "capas",
+      "start": 51.44,
+      "end": 51.84
+    },
+    {
+      "word": "y",
+      "start": 51.92,
+      "end": 51.96
+    },
+    {
+      "word": "las",
+      "start": 52.0,
+      "end": 52.16
+    },
+    {
+      "word": "preguntas",
+      "start": 52.24,
+      "end": 52.56
+    },
+    {
+      "word": "frecuentes",
+      "start": 52.64,
+      "end": 53.04
+    },
+    {
+      "word": "aquí",
+      "start": 53.12,
+      "end": 53.28
+    },
+    {
+      "word": "abajo;",
+      "start": 53.44,
+      "end": 54.08
+    },
+    {
+      "word": "en",
+      "start": 54.12,
+      "end": 54.16
+    },
+    {
+      "word": "el",
+      "start": 54.24,
+      "end": 54.32
+    },
+    {
+      "word": "paso",
+      "start": 54.36,
+      "end": 54.56
+    },
+    {
+      "word": "dos",
+      "start": 54.64,
+      "end": 54.96
+    },
+    {
+      "word": "nos",
+      "start": 55.04,
+      "end": 55.12
+    },
+    {
+      "word": "metemos",
+      "start": 55.2,
+      "end": 55.52
+    },
+    {
+      "word": "en",
+      "start": 55.56,
+      "end": 55.6
+    },
+    {
+      "word": "el",
+      "start": 55.68,
+      "end": 55.76
+    },
+    {
+      "word": "barro",
+      "start": 55.84,
+      "end": 56.08
+    },
+    {
+      "word": "con",
+      "start": 56.2,
+      "end": 56.32
+    },
+    {
+      "word": "fallos",
+      "start": 56.4,
+      "end": 56.64
+    },
+    {
+      "word": "reales",
+      "start": 56.72,
+      "end": 57.04
+    },
+    {
+      "word": "de",
+      "start": 57.12,
+      "end": 57.2
+    },
+    {
+      "word": "producción.",
+      "start": 57.32,
+      "end": 58.0
     }
   ]
 }

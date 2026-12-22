@@ -57,6 +57,44 @@
         "isPartOf": {
           "@id": "https://fenix.ninja/#website"
         }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://geo.fenix.ninja/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué bots de IA ejecutan JavaScript?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Según las mediciones de Vercel y MERJ, los rastreadores de OpenAI (GPTBot, OAI-SearchBot, ChatGPT-User), Anthropic (ClaudeBot), Perplexity (PerplexityBot), Meta y ByteDance no ejecutan JavaScript y leen solo el HTML inicial servido por el servidor. Googlebot y Bingbot sí renderizan JS, aunque en cola diferida o con límites. Por eso el contenido crítico debe llegar en HTML SSR/SSG."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sirve llms.txt para posicionar en Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Google Search confirmó que no utiliza llms.txt, y Ahrefs registró cero lecturas en el 97 % de dominios en mayo de 2026. Su valor real está en documentación técnica, APIs y herramientas para desarrolladores: Mintlify midió cerca del 45 % de peticiones desde agentes de código y Chrome Lighthouse 13.3 comprueba su presencia en Agentic Browsing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es el Query Fan-Out y cómo afecta al contenido?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Query Fan-Out descompone una pregunta compleja en varias sub-consultas paralelas antes de sintetizar la respuesta. Para ganar esas sub-consultas conviene estructurar bloques H2 y H3 autocontenidos (sin entidades huérfanas), abrir con una definición directa de 40 a 60 palabras en el primer 30 % del documento e incluir tablas numéricas compactas y datos verificables."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo rastrear Perplexity y Claude en GA4?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El canal nativo AI Assistants de GA4 (13 de mayo de 2026) no es retroactivo y deja fuera en la práctica a Perplexity y Claude. La solución es crear un grupo de canales personalizado por encima de Referral con un regex en minúsculas menor a 256 caracteres que capture perplexity\\.ai, claude\\.ai, meta\\.ai, kagi\\.com, you\\.com y agentes como muse\\.ai."
+            }
+          }
+        ]
       }
     ]
   }
@@ -128,8 +166,8 @@
             <div class="kpi-lbl">Playbooks listos para producción</div>
           </div>
           <div class="kpi-pill">
-            <div class="kpi-val">14 bots</div>
-            <div class="kpi-lbl">Matriz oficial de crawlers y agentes</div>
+            <div class="kpi-val">26 bots</div>
+            <div class="kpi-lbl">Matriz 2026 de crawlers y agentes</div>
           </div>
           <div class="kpi-pill">
             <div class="kpi-val">0 deps</div>
@@ -164,6 +202,87 @@
           </ul>
         </article>
       </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Las 4 capas de descubrimiento en 2026</h2>
+            <p class="card-sub">SEO, AEO, GEO y AI Discovery agéntico (B2A) no obedecen a un único algoritmo ni comparten el mismo KPI.</p>
+          </div>
+          <span class="badge">Marco 2026</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Dimensión</th>
+                <th>SEO</th>
+                <th>AEO</th>
+                <th>GEO</th>
+                <th>AI Discovery (B2A)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Unidad</strong></td>
+                <td>Página y arquitectura</td>
+                <td>Respuesta extractiva (40–60 palabras)</td>
+                <td>Pasaje citable y consenso de marca</td>
+                <td>Endpoints y protocolos ejecutables</td>
+              </tr>
+              <tr>
+                <td><strong>Superficies</strong></td>
+                <td>Enlaces orgánicos, Maps</td>
+                <td>Snippets, PAA, voz, AI Overviews</td>
+                <td>ChatGPT, Perplexity, Gemini, Claude</td>
+                <td>Agentes de compra y de código</td>
+              </tr>
+              <tr>
+                <td><strong>Señales clave</strong></td>
+                <td>Rastreo, CWV, enlaces</td>
+                <td>H1→H2→H3, tablas ≥3×3, Schema</td>
+                <td>Menciones, earned media, frescura</td>
+                <td>HTML SSR, MCP/WebMCP, NLWeb, UCP/ACP/AP2</td>
+              </tr>
+              <tr>
+                <td><strong>KPI real</strong></td>
+                <td>Posición, impresiones, clics</td>
+                <td>Snippets y citas AI Overviews</td>
+                <td>Share of Model y conversión IA</td>
+                <td>HTTP 200 a bots y llamadas MCP</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Preguntas clave de Query Fan-Out y evidencia 2026</h2>
+            <p class="card-sub">Respuestas directas autocontenidas (30–80 palabras) sincronizadas textualmente con el bloque <code>FAQPage</code> de <code>JSON-LD</code>.</p>
+          </div>
+          <span class="badge">AEO · FAQPage</span>
+        </div>
+        <div class="grid-2">
+          <div class="mini-card">
+            <h3>¿Qué bots de IA ejecutan JavaScript?</h3>
+            <p>Según las mediciones de Vercel y MERJ, los rastreadores de OpenAI (<code>GPTBot</code>, <code>OAI-SearchBot</code>, <code>ChatGPT-User</code>), Anthropic (<code>ClaudeBot</code>), Perplexity (<code>PerplexityBot</code>), Meta y ByteDance no ejecutan JavaScript y leen solo el HTML inicial servido por el servidor. Googlebot y Bingbot sí renderizan JS, aunque en cola diferida o con límites. Por eso el contenido crítico debe llegar en HTML SSR/SSG.</p>
+          </div>
+          <div class="mini-card">
+            <h3>¿Sirve llms.txt para posicionar en Google?</h3>
+            <p>No. Google Search confirmó que no utiliza <code>llms.txt</code>, y Ahrefs registró cero lecturas en el 97 % de dominios en mayo de 2026. Su valor real está en documentación técnica, APIs y herramientas para desarrolladores: Mintlify midió cerca del 45 % de peticiones desde agentes de código y Chrome Lighthouse 13.3 comprueba su presencia en <em>Agentic Browsing</em>.</p>
+          </div>
+          <div class="mini-card">
+            <h3>¿Qué es el Query Fan-Out y cómo afecta al contenido?</h3>
+            <p>El Query Fan-Out descompone una pregunta compleja en varias sub-consultas paralelas antes de sintetizar la respuesta. Para ganar esas sub-consultas conviene estructurar bloques H2 y H3 autocontenidos (sin entidades huérfanas), abrir con una definición directa de 40 a 60 palabras en el primer 30 % del documento e incluir tablas numéricas compactas y datos verificables.</p>
+          </div>
+          <div class="mini-card">
+            <h3>¿Cómo rastrear Perplexity y Claude en GA4?</h3>
+            <p>El canal nativo <em>AI Assistants</em> de GA4 (13 de mayo de 2026) no es retroactivo y deja fuera en la práctica a Perplexity y Claude. La solución es crear un grupo de canales personalizado por encima de <em>Referral</em> con un regex en minúsculas menor a 256 caracteres que capture <code>perplexity\.ai</code>, <code>claude\.ai</code>, <code>meta\.ai</code>, <code>kagi\.com</code>, <code>you\.com</code> y agentes como <code>muse\.ai</code>.</p>
+          </div>
+        </div>
+      </article>
 
       <!-- Diagrama SVG 1: Flujo Crawler -> Edge -> Origen -> Artefactos -->
       <article class="card">
@@ -500,6 +619,20 @@
         </div>
       </article>
 
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Atribución GA4: regex <code>AI Search Extended</code> (&lt; 256 chars)</h3>
+            <p class="card-sub">Duplica el grupo de canales en GA4, coloca este canal <strong>por encima de Referral</strong> (anota el 13 may 2026 para el canal nativo) y pega este regex en minúsculas.</p>
+          </div>
+          <span class="badge">Capa 2 · GA4</span>
+        </div>
+        <div class="code-box">
+          <button type="button" class="code-copy" data-copy-target="ga4-regex-pre">Copiar</button>
+          <pre id="ga4-regex-pre">^.*(chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com|deepseek\.com|grok\.com|meta\.ai|kagi\.com|you\.com|muse\.ai|manus\.im|cue\.im).*$</pre>
+        </div>
+      </article>
+
       <article id="mcp-server-card" class="card card-accent">
         <div class="card-header">
           <div>
@@ -571,7 +704,7 @@
   </footer>
 
   <script src="js/guide-data.js?v=20261221d"></script>
-  <script src="js/audio-data.js?v=20261221e"></script>
+  <script src="js/audio-data.js?v=20261222b"></script>
   <script src="js/audio-player.js?v=20261221e"></script>
   <script src="js/app.js?v=20261221e"></script>
 </body>

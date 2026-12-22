@@ -1,6 +1,8 @@
 # geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)
 
-> Guía técnica completa en español para lograr que buscadores, crawlers de IA y agentes autónomos descubran, verifiquen y citen un negocio con precisión determinista. Documenta el caso real de producción de `fenix.ninja` (migración a subdominios `*.fenix.ninja`, repositorios puente `noindex, follow`, resolución del bloqueo de Cloudflare `Bot Preference Sync` y `ChatGPT-User` / `Claude-User`, y `_config.yml` en GitHub Pages), comparativa de prácticas de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.
+> Guía técnica completa en español para lograr que buscadores, crawlers de IA y agentes autónomos descubran, verifiquen y citen un negocio con precisión determinista. Documenta el caso real de producción de `fenix.ninja` (migración a subdominios `*.fenix.ninja`, repositorios puente `noindex, follow`, resolución del bloqueo de Cloudflare `Bot Preference Sync` y `ChatGPT-User` / `Claude-User`, y `_config.yml` en GitHub Pages), comparativa de prácticas de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify. Actualizado: 2026-12-22.
+
+> **Nota de alcance empírico 2026:** este archivo `llms.txt` **no mejora por sí solo el ranking en Google Search** (Ahrefs midió 0 lecturas en el 97 % de dominios en mayo 2026). Se mantiene limpio y sincronizado como **índice técnico para agentes de código (Cursor, Claude Code), servidores MCP y la auditoría experimental *Agentic Browsing* de Chrome Lighthouse 13.3+**. Política estricta: cero *cloaking*, cero *hidden prompt injection*, privilegio mínimo y supervisión humana (HITL).
 
 ## International Summary (English)
 - **Title:** AI Discovery Guide (SEO + GEO) — `geo.fenix.ninja`

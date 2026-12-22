@@ -4,753 +4,738 @@
   "voice_id": "go2sPdhRA6jSLdwGHf8d",
   "model_id": "eleven_v4",
   "language_code": "es",
-  "duration": 57.36,
-  "text": "En el segundo paso aterrizamos en un caso real de producción sobre GitHub Pages y Cloudflare. El primer movimiento fue consolidar todas las herramientas en subdominios de primer nivel, usando repositorios puente con etiqueta canónica para transferir autoridad sin dejar enlaces rotos ni contenido duplicado. Pero al desplegar aparecieron dos bloqueos silenciosos muy comunes. Primero, Jekyll ignora por defecto cualquier carpeta que empieza por punto, devolviendo un error cuatrocientos cuatro en el manifiesto de agente hasta incluirla de forma explícita y excluir la documentación de ejemplo. Segundo, en la capa de borde, Cloudflare estaba sobrescribiendo el archivo de permisos desde su control automático y bloqueando con un error cuatrocientos tres a agentes en vivo como ChatGPT User y Claude User. Prueba aquí abajo los cinco escenarios de diagnóstico para ver el fallo y el parche exacto, y acompáñame al paso tres para elegir la política adecuada según tu sector.",
+  "duration": 53.2,
+  "text": "Paso dos, aquí es donde empiezan las risas y los sustos de producción. Lo primero fue ordenar la casa: llevar cada suite a su propio subdominio usando repositorios puente con etiqueta canónica para heredar autoridad sin duplicar nada. Todo parecía de película... hasta que desplegamos. ¡Sorpresa! Dos bloqueos silenciosos nos estaban haciendo la zancadilla. El primero: Jekyll ignora por defecto las carpetas que empiezan por punto, así que nuestro manifiesto de agente devolvía un precioso error cuatrocientos cuatro hasta que lo incluimos de forma explícita. Y el segundo fue un clásico de domingo por la tarde: Cloudflare nos estaba reescribiendo el archivo de permisos a escondidas y recibiendo a agentes en directo como ChatGPT User y Claude User con un elegante portazo cuatrocientos tres. Juega aquí abajo con los cinco escenarios para ver el fallo y la cura exacta, y nos vemos en el paso tres.",
   "words": [
     {
-      "word": "En",
+      "word": "Paso",
       "start": 0.069,
-      "end": 0.08
+      "end": 0.32
     },
     {
-      "word": "el",
-      "start": 0.16,
-      "end": 0.24
-    },
-    {
-      "word": "segundo",
-      "start": 0.32,
-      "end": 0.56
-    },
-    {
-      "word": "paso",
-      "start": 0.64,
-      "end": 1.04
-    },
-    {
-      "word": "aterrizamos",
-      "start": 1.12,
-      "end": 1.68
-    },
-    {
-      "word": "en",
-      "start": 1.72,
-      "end": 1.76
-    },
-    {
-      "word": "un",
-      "start": 1.84,
-      "end": 1.92
-    },
-    {
-      "word": "caso",
-      "start": 2.0,
-      "end": 2.24
-    },
-    {
-      "word": "real",
-      "start": 2.32,
-      "end": 2.64
-    },
-    {
-      "word": "de",
-      "start": 2.68,
-      "end": 2.72
-    },
-    {
-      "word": "producción",
-      "start": 2.8,
-      "end": 3.36
-    },
-    {
-      "word": "sobre",
-      "start": 3.4,
-      "end": 3.68
-    },
-    {
-      "word": "GitHub",
-      "start": 3.76,
-      "end": 4.08
-    },
-    {
-      "word": "Pages",
-      "start": 4.16,
-      "end": 4.64
-    },
-    {
-      "word": "y",
-      "start": 4.68,
-      "end": 4.72
-    },
-    {
-      "word": "Cloudflare.",
-      "start": 4.8,
-      "end": 5.56
-    },
-    {
-      "word": "El",
-      "start": 5.893,
-      "end": 5.92
-    },
-    {
-      "word": "primer",
-      "start": 6.04,
-      "end": 6.16
-    },
-    {
-      "word": "movimiento",
-      "start": 6.24,
-      "end": 6.8
-    },
-    {
-      "word": "fue",
-      "start": 6.88,
-      "end": 6.96
-    },
-    {
-      "word": "consolidar",
-      "start": 7.04,
-      "end": 7.6
-    },
-    {
-      "word": "todas",
-      "start": 7.84,
-      "end": 8.16
-    },
-    {
-      "word": "las",
-      "start": 8.24,
-      "end": 8.32
-    },
-    {
-      "word": "herramientas",
-      "start": 8.4,
-      "end": 8.88
-    },
-    {
-      "word": "en",
-      "start": 8.96,
-      "end": 9.04
-    },
-    {
-      "word": "subdominios",
-      "start": 9.12,
-      "end": 9.68
-    },
-    {
-      "word": "de",
-      "start": 9.72,
-      "end": 9.76
-    },
-    {
-      "word": "primer",
-      "start": 9.84,
-      "end": 10.08
-    },
-    {
-      "word": "nivel,",
-      "start": 10.16,
-      "end": 10.8
-    },
-    {
-      "word": "usando",
-      "start": 10.88,
-      "end": 11.2
-    },
-    {
-      "word": "repositorios",
-      "start": 11.28,
-      "end": 11.84
-    },
-    {
-      "word": "puente",
-      "start": 12.0,
-      "end": 12.32
-    },
-    {
-      "word": "con",
-      "start": 12.4,
-      "end": 12.48
-    },
-    {
-      "word": "etiqueta",
-      "start": 12.56,
-      "end": 12.96
-    },
-    {
-      "word": "canónica",
-      "start": 13.04,
-      "end": 13.6
-    },
-    {
-      "word": "para",
-      "start": 13.68,
-      "end": 13.84
-    },
-    {
-      "word": "transferir",
-      "start": 14.04,
-      "end": 14.32
-    },
-    {
-      "word": "autoridad",
-      "start": 14.48,
-      "end": 14.96
-    },
-    {
-      "word": "sin",
-      "start": 15.04,
-      "end": 15.2
-    },
-    {
-      "word": "dejar",
-      "start": 15.28,
-      "end": 15.52
-    },
-    {
-      "word": "enlaces",
-      "start": 15.6,
-      "end": 15.92
-    },
-    {
-      "word": "rotos",
-      "start": 16.0,
-      "end": 16.4
-    },
-    {
-      "word": "ni",
-      "start": 16.48,
-      "end": 16.56
-    },
-    {
-      "word": "contenido",
-      "start": 16.64,
-      "end": 17.12
-    },
-    {
-      "word": "duplicado.",
-      "start": 17.16,
-      "end": 17.76
-    },
-    {
-      "word": "Pero",
-      "start": 18.147,
-      "end": 18.24
-    },
-    {
-      "word": "al",
-      "start": 18.32,
-      "end": 18.4
-    },
-    {
-      "word": "desplegar",
-      "start": 18.48,
-      "end": 18.96
-    },
-    {
-      "word": "aparecieron",
-      "start": 19.12,
-      "end": 19.84
-    },
-    {
-      "word": "dos",
-      "start": 19.96,
-      "end": 20.08
-    },
-    {
-      "word": "bloqueos",
-      "start": 20.16,
-      "end": 20.56
-    },
-    {
-      "word": "silenciosos",
-      "start": 20.64,
-      "end": 21.36
-    },
-    {
-      "word": "muy",
-      "start": 21.52,
-      "end": 21.68
-    },
-    {
-      "word": "comunes.",
-      "start": 21.76,
-      "end": 22.6
-    },
-    {
-      "word": "Primero,",
-      "start": 22.88,
-      "end": 23.68
-    },
-    {
-      "word": "Jekyll",
-      "start": 23.76,
-      "end": 24.16
-    },
-    {
-      "word": "ignora",
-      "start": 24.24,
-      "end": 24.64
-    },
-    {
-      "word": "por",
-      "start": 24.72,
-      "end": 24.8
-    },
-    {
-      "word": "defecto",
-      "start": 24.88,
-      "end": 25.2
-    },
-    {
-      "word": "cualquier",
-      "start": 25.28,
-      "end": 25.76
-    },
-    {
-      "word": "carpeta",
-      "start": 25.84,
-      "end": 26.32
-    },
-    {
-      "word": "que",
-      "start": 26.36,
-      "end": 26.4
-    },
-    {
-      "word": "empieza",
-      "start": 26.48,
-      "end": 26.8
-    },
-    {
-      "word": "por",
-      "start": 26.88,
-      "end": 26.96
-    },
-    {
-      "word": "punto,",
-      "start": 27.04,
-      "end": 27.68
-    },
-    {
-      "word": "devolviendo",
-      "start": 27.76,
-      "end": 28.24
-    },
-    {
-      "word": "un",
-      "start": 28.28,
-      "end": 28.32
-    },
-    {
-      "word": "error",
-      "start": 28.44,
-      "end": 28.56
-    },
-    {
-      "word": "cuatrocientos",
-      "start": 28.64,
-      "end": 29.28
-    },
-    {
-      "word": "cuatro",
-      "start": 29.36,
-      "end": 29.6
-    },
-    {
-      "word": "en",
-      "start": 29.68,
-      "end": 29.76
-    },
-    {
-      "word": "el",
-      "start": 29.8,
-      "end": 29.84
-    },
-    {
-      "word": "manifiesto",
-      "start": 29.92,
-      "end": 30.32
-    },
-    {
-      "word": "de",
-      "start": 30.4,
-      "end": 30.44
-    },
-    {
-      "word": "agente",
-      "start": 30.48,
-      "end": 30.88
-    },
-    {
-      "word": "hasta",
-      "start": 31.12,
-      "end": 31.36
-    },
-    {
-      "word": "incluirla",
-      "start": 31.48,
-      "end": 31.84
-    },
-    {
-      "word": "de",
-      "start": 31.92,
-      "end": 32.0
-    },
-    {
-      "word": "forma",
-      "start": 32.12,
-      "end": 32.24
-    },
-    {
-      "word": "explícita",
-      "start": 32.4,
-      "end": 32.88
-    },
-    {
-      "word": "y",
-      "start": 33.04,
-      "end": 33.08
-    },
-    {
-      "word": "excluir",
-      "start": 33.12,
-      "end": 33.6
-    },
-    {
-      "word": "la",
-      "start": 33.64,
-      "end": 33.68
-    },
-    {
-      "word": "documentación",
-      "start": 33.76,
-      "end": 34.4
-    },
-    {
-      "word": "de",
-      "start": 34.44,
-      "end": 34.48
-    },
-    {
-      "word": "ejemplo.",
-      "start": 34.52,
-      "end": 34.96
-    },
-    {
-      "word": "Segundo,",
-      "start": 35.568,
-      "end": 36.32
-    },
-    {
-      "word": "en",
-      "start": 36.4,
-      "end": 36.48
-    },
-    {
-      "word": "la",
-      "start": 36.52,
-      "end": 36.56
-    },
-    {
-      "word": "capa",
-      "start": 36.64,
-      "end": 36.8
-    },
-    {
-      "word": "de",
-      "start": 36.88,
-      "end": 36.92
-    },
-    {
-      "word": "borde,",
-      "start": 36.96,
-      "end": 37.6
-    },
-    {
-      "word": "Cloudflare",
-      "start": 37.68,
-      "end": 38.16
-    },
-    {
-      "word": "estaba",
-      "start": 38.24,
-      "end": 38.48
-    },
-    {
-      "word": "sobrescribiendo",
-      "start": 38.56,
-      "end": 39.44
-    },
-    {
-      "word": "el",
-      "start": 39.48,
-      "end": 39.52
-    },
-    {
-      "word": "archivo",
-      "start": 39.68,
-      "end": 39.84
-    },
-    {
-      "word": "de",
-      "start": 39.92,
-      "end": 40.0
-    },
-    {
-      "word": "permisos",
-      "start": 40.12,
-      "end": 40.48
-    },
-    {
-      "word": "desde",
-      "start": 40.56,
-      "end": 40.72
-    },
-    {
-      "word": "su",
-      "start": 40.8,
-      "end": 40.88
-    },
-    {
-      "word": "control",
-      "start": 41.04,
-      "end": 41.2
-    },
-    {
-      "word": "automático",
-      "start": 41.28,
-      "end": 41.84
-    },
-    {
-      "word": "y",
-      "start": 42.16,
-      "end": 42.24
-    },
-    {
-      "word": "bloqueando",
-      "start": 42.32,
-      "end": 42.8
-    },
-    {
-      "word": "con",
-      "start": 42.88,
-      "end": 42.96
-    },
-    {
-      "word": "un",
-      "start": 43.0,
-      "end": 43.04
-    },
-    {
-      "word": "error",
-      "start": 43.12,
-      "end": 43.28
-    },
-    {
-      "word": "cuatrocientos",
-      "start": 43.44,
-      "end": 44.08
-    },
-    {
-      "word": "tres",
-      "start": 44.24,
-      "end": 44.4
-    },
-    {
-      "word": "a",
-      "start": 44.56,
-      "end": 44.64
-    },
-    {
-      "word": "agentes",
-      "start": 44.8,
-      "end": 45.04
-    },
-    {
-      "word": "en",
-      "start": 45.12,
-      "end": 45.2
-    },
-    {
-      "word": "vivo",
-      "start": 45.28,
-      "end": 45.52
-    },
-    {
-      "word": "como",
-      "start": 45.6,
-      "end": 45.76
-    },
-    {
-      "word": "ChatGPT",
-      "start": 45.92,
-      "end": 46.48
-    },
-    {
-      "word": "User",
-      "start": 46.56,
-      "end": 46.96
-    },
-    {
-      "word": "y",
-      "start": 47.04,
-      "end": 47.12
-    },
-    {
-      "word": "Claude",
-      "start": 47.2,
-      "end": 47.44
-    },
-    {
-      "word": "User.",
-      "start": 47.52,
-      "end": 48.08
-    },
-    {
-      "word": "Prueba",
-      "start": 48.387,
-      "end": 48.56
+      "word": "dos,",
+      "start": 0.4,
+      "end": 0.88
     },
     {
       "word": "aquí",
-      "start": 48.64,
-      "end": 48.76
+      "start": 1.04,
+      "end": 1.36
     },
     {
-      "word": "abajo",
-      "start": 48.8,
-      "end": 49.12
+      "word": "es",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "word": "donde",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "word": "empiezan",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "las",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "word": "risas",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "word": "y",
+      "start": 2.92,
+      "end": 2.96
     },
     {
       "word": "los",
-      "start": 49.24,
-      "end": 49.36
+      "start": 3.04,
+      "end": 3.12
     },
     {
-      "word": "cinco",
-      "start": 49.44,
-      "end": 49.6
-    },
-    {
-      "word": "escenarios",
-      "start": 49.68,
-      "end": 50.16
+      "word": "sustos",
+      "start": 3.2,
+      "end": 3.52
     },
     {
       "word": "de",
-      "start": 50.2,
-      "end": 50.24
+      "start": 3.56,
+      "end": 3.6
     },
     {
-      "word": "diagnóstico",
-      "start": 50.32,
-      "end": 50.96
+      "word": "producción.",
+      "start": 3.68,
+      "end": 4.48
     },
     {
-      "word": "para",
-      "start": 51.04,
-      "end": 51.2
+      "word": "Lo",
+      "start": 4.8,
+      "end": 4.88
     },
     {
-      "word": "ver",
-      "start": 51.28,
-      "end": 51.36
+      "word": "primero",
+      "start": 5.0,
+      "end": 5.28
     },
     {
-      "word": "el",
-      "start": 51.44,
-      "end": 51.52
+      "word": "fue",
+      "start": 5.36,
+      "end": 5.44
     },
     {
-      "word": "fallo",
-      "start": 51.6,
-      "end": 51.84
-    },
-    {
-      "word": "y",
-      "start": 51.88,
-      "end": 51.92
-    },
-    {
-      "word": "el",
-      "start": 52.0,
-      "end": 52.08
-    },
-    {
-      "word": "parche",
-      "start": 52.12,
-      "end": 52.4
-    },
-    {
-      "word": "exacto,",
-      "start": 52.6,
-      "end": 53.28
-    },
-    {
-      "word": "y",
-      "start": 53.36,
-      "end": 53.413
-    },
-    {
-      "word": "acompáñame",
-      "start": 53.467,
-      "end": 53.92
-    },
-    {
-      "word": "al",
-      "start": 54.0,
-      "end": 54.08
-    },
-    {
-      "word": "paso",
-      "start": 54.16,
-      "end": 54.32
-    },
-    {
-      "word": "tres",
-      "start": 54.4,
-      "end": 54.64
-    },
-    {
-      "word": "para",
-      "start": 54.72,
-      "end": 54.88
-    },
-    {
-      "word": "elegir",
-      "start": 54.92,
-      "end": 55.2
+      "word": "ordenar",
+      "start": 5.52,
+      "end": 5.84
     },
     {
       "word": "la",
-      "start": 55.28,
-      "end": 55.36
+      "start": 5.92,
+      "end": 6.0
     },
     {
-      "word": "política",
-      "start": 55.44,
-      "end": 55.76
+      "word": "casa:",
+      "start": 6.04,
+      "end": 6.72
     },
     {
-      "word": "adecuada",
-      "start": 55.8,
-      "end": 56.24
+      "word": "llevar",
+      "start": 6.8,
+      "end": 7.12
     },
     {
-      "word": "según",
-      "start": 56.32,
-      "end": 56.56
+      "word": "cada",
+      "start": 7.2,
+      "end": 7.44
     },
     {
-      "word": "tu",
-      "start": 56.64,
-      "end": 56.72
+      "word": "suite",
+      "start": 7.52,
+      "end": 7.76
     },
     {
-      "word": "sector.",
-      "start": 56.92,
-      "end": 57.36
+      "word": "a",
+      "start": 7.8,
+      "end": 7.84
+    },
+    {
+      "word": "su",
+      "start": 7.92,
+      "end": 8.0
+    },
+    {
+      "word": "propio",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "word": "subdominio",
+      "start": 8.32,
+      "end": 8.96
+    },
+    {
+      "word": "usando",
+      "start": 9.04,
+      "end": 9.36
+    },
+    {
+      "word": "repositorios",
+      "start": 9.44,
+      "end": 10.08
+    },
+    {
+      "word": "puente",
+      "start": 10.12,
+      "end": 10.48
+    },
+    {
+      "word": "con",
+      "start": 10.52,
+      "end": 10.56
+    },
+    {
+      "word": "etiqueta",
+      "start": 10.64,
+      "end": 11.04
+    },
+    {
+      "word": "canónica",
+      "start": 11.16,
+      "end": 11.68
+    },
+    {
+      "word": "para",
+      "start": 11.76,
+      "end": 11.84
+    },
+    {
+      "word": "heredar",
+      "start": 11.92,
+      "end": 12.24
+    },
+    {
+      "word": "autoridad",
+      "start": 12.36,
+      "end": 12.8
+    },
+    {
+      "word": "sin",
+      "start": 12.92,
+      "end": 13.04
+    },
+    {
+      "word": "duplicar",
+      "start": 13.147,
+      "end": 13.6
+    },
+    {
+      "word": "nada.",
+      "start": 13.68,
+      "end": 14.4
+    },
+    {
+      "word": "Todo",
+      "start": 14.52,
+      "end": 14.64
+    },
+    {
+      "word": "parecía",
+      "start": 14.72,
+      "end": 15.04
+    },
+    {
+      "word": "de",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "word": "película...",
+      "start": 15.28,
+      "end": 16.12
+    },
+    {
+      "word": "hasta",
+      "start": 16.16,
+      "end": 16.48
+    },
+    {
+      "word": "que",
+      "start": 16.56,
+      "end": 16.64
+    },
+    {
+      "word": "desplegamos.",
+      "start": 16.72,
+      "end": 17.56
+    },
+    {
+      "word": "¡Sorpresa!",
+      "start": 17.817,
+      "end": 18.88
+    },
+    {
+      "word": "Dos",
+      "start": 19.0,
+      "end": 19.12
+    },
+    {
+      "word": "bloqueos",
+      "start": 19.2,
+      "end": 19.6
+    },
+    {
+      "word": "silenciosos",
+      "start": 19.68,
+      "end": 20.24
+    },
+    {
+      "word": "nos",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "word": "estaban",
+      "start": 20.56,
+      "end": 20.88
+    },
+    {
+      "word": "haciendo",
+      "start": 20.92,
+      "end": 21.2
+    },
+    {
+      "word": "la",
+      "start": 21.28,
+      "end": 21.32
+    },
+    {
+      "word": "zancadilla.",
+      "start": 21.36,
+      "end": 22.4
+    },
+    {
+      "word": "El",
+      "start": 22.48,
+      "end": 22.56
+    },
+    {
+      "word": "primero:",
+      "start": 22.64,
+      "end": 23.28
+    },
+    {
+      "word": "Jekyll",
+      "start": 23.36,
+      "end": 23.76
+    },
+    {
+      "word": "ignora",
+      "start": 23.84,
+      "end": 24.24
+    },
+    {
+      "word": "por",
+      "start": 24.28,
+      "end": 24.32
+    },
+    {
+      "word": "defecto",
+      "start": 24.4,
+      "end": 24.8
+    },
+    {
+      "word": "las",
+      "start": 24.88,
+      "end": 24.96
+    },
+    {
+      "word": "carpetas",
+      "start": 25.04,
+      "end": 25.36
+    },
+    {
+      "word": "que",
+      "start": 25.44,
+      "end": 25.52
+    },
+    {
+      "word": "empiezan",
+      "start": 25.6,
+      "end": 25.92
+    },
+    {
+      "word": "por",
+      "start": 26.0,
+      "end": 26.08
+    },
+    {
+      "word": "punto,",
+      "start": 26.16,
+      "end": 26.8
+    },
+    {
+      "word": "así",
+      "start": 26.88,
+      "end": 27.04
+    },
+    {
+      "word": "que",
+      "start": 27.12,
+      "end": 27.2
+    },
+    {
+      "word": "nuestro",
+      "start": 27.28,
+      "end": 27.52
+    },
+    {
+      "word": "manifiesto",
+      "start": 27.6,
+      "end": 28.08
+    },
+    {
+      "word": "de",
+      "start": 28.12,
+      "end": 28.16
+    },
+    {
+      "word": "agente",
+      "start": 28.24,
+      "end": 28.56
+    },
+    {
+      "word": "devolvía",
+      "start": 28.64,
+      "end": 29.12
+    },
+    {
+      "word": "un",
+      "start": 29.2,
+      "end": 29.28
+    },
+    {
+      "word": "precioso",
+      "start": 29.36,
+      "end": 29.92
+    },
+    {
+      "word": "error",
+      "start": 30.0,
+      "end": 30.24
+    },
+    {
+      "word": "cuatrocientos",
+      "start": 30.32,
+      "end": 30.88
+    },
+    {
+      "word": "cuatro",
+      "start": 30.96,
+      "end": 31.2
+    },
+    {
+      "word": "hasta",
+      "start": 31.36,
+      "end": 31.6
+    },
+    {
+      "word": "que",
+      "start": 31.68,
+      "end": 31.76
+    },
+    {
+      "word": "lo",
+      "start": 31.8,
+      "end": 31.84
+    },
+    {
+      "word": "incluimos",
+      "start": 31.96,
+      "end": 32.32
+    },
+    {
+      "word": "de",
+      "start": 32.4,
+      "end": 32.48
+    },
+    {
+      "word": "forma",
+      "start": 32.56,
+      "end": 32.64
+    },
+    {
+      "word": "explícita.",
+      "start": 32.72,
+      "end": 33.48
+    },
+    {
+      "word": "Y",
+      "start": 33.747,
+      "end": 33.76
+    },
+    {
+      "word": "el",
+      "start": 33.84,
+      "end": 33.92
+    },
+    {
+      "word": "segundo",
+      "start": 34.0,
+      "end": 34.4
+    },
+    {
+      "word": "fue",
+      "start": 34.48,
+      "end": 34.64
+    },
+    {
+      "word": "un",
+      "start": 34.72,
+      "end": 34.8
+    },
+    {
+      "word": "clásico",
+      "start": 34.88,
+      "end": 35.28
+    },
+    {
+      "word": "de",
+      "start": 35.32,
+      "end": 35.36
+    },
+    {
+      "word": "domingo",
+      "start": 35.44,
+      "end": 35.76
+    },
+    {
+      "word": "por",
+      "start": 35.84,
+      "end": 35.92
+    },
+    {
+      "word": "la",
+      "start": 36.0,
+      "end": 36.04
+    },
+    {
+      "word": "tarde:",
+      "start": 36.08,
+      "end": 36.8
+    },
+    {
+      "word": "Cloudflare",
+      "start": 36.96,
+      "end": 37.36
+    },
+    {
+      "word": "nos",
+      "start": 37.44,
+      "end": 37.52
+    },
+    {
+      "word": "estaba",
+      "start": 37.6,
+      "end": 37.92
+    },
+    {
+      "word": "reescribiendo",
+      "start": 38.04,
+      "end": 38.56
+    },
+    {
+      "word": "el",
+      "start": 38.6,
+      "end": 38.64
+    },
+    {
+      "word": "archivo",
+      "start": 38.72,
+      "end": 38.96
+    },
+    {
+      "word": "de",
+      "start": 39.04,
+      "end": 39.12
+    },
+    {
+      "word": "permisos",
+      "start": 39.2,
+      "end": 39.6
+    },
+    {
+      "word": "a",
+      "start": 39.627,
+      "end": 39.653
+    },
+    {
+      "word": "escondidas",
+      "start": 39.68,
+      "end": 40.32
+    },
+    {
+      "word": "y",
+      "start": 40.4,
+      "end": 40.48
+    },
+    {
+      "word": "recibiendo",
+      "start": 40.6,
+      "end": 40.96
+    },
+    {
+      "word": "a",
+      "start": 41.0,
+      "end": 41.04
+    },
+    {
+      "word": "agentes",
+      "start": 41.2,
+      "end": 41.44
+    },
+    {
+      "word": "en",
+      "start": 41.52,
+      "end": 41.6
+    },
+    {
+      "word": "directo",
+      "start": 41.76,
+      "end": 42.0
+    },
+    {
+      "word": "como",
+      "start": 42.08,
+      "end": 42.32
+    },
+    {
+      "word": "ChatGPT",
+      "start": 42.48,
+      "end": 43.04
+    },
+    {
+      "word": "User",
+      "start": 43.2,
+      "end": 43.52
+    },
+    {
+      "word": "y",
+      "start": 43.6,
+      "end": 43.68
+    },
+    {
+      "word": "Claude",
+      "start": 43.76,
+      "end": 44.08
+    },
+    {
+      "word": "User",
+      "start": 44.16,
+      "end": 44.48
+    },
+    {
+      "word": "con",
+      "start": 44.72,
+      "end": 44.88
+    },
+    {
+      "word": "un",
+      "start": 44.92,
+      "end": 44.96
+    },
+    {
+      "word": "elegante",
+      "start": 45.0,
+      "end": 45.52
+    },
+    {
+      "word": "portazo",
+      "start": 45.68,
+      "end": 46.0
+    },
+    {
+      "word": "cuatrocientos",
+      "start": 46.08,
+      "end": 46.64
+    },
+    {
+      "word": "tres.",
+      "start": 46.8,
+      "end": 47.52
+    },
+    {
+      "word": "Juega",
+      "start": 47.6,
+      "end": 47.84
+    },
+    {
+      "word": "aquí",
+      "start": 47.92,
+      "end": 48.04
+    },
+    {
+      "word": "abajo",
+      "start": 48.08,
+      "end": 48.32
+    },
+    {
+      "word": "con",
+      "start": 48.4,
+      "end": 48.48
+    },
+    {
+      "word": "los",
+      "start": 48.56,
+      "end": 48.64
+    },
+    {
+      "word": "cinco",
+      "start": 48.72,
+      "end": 48.88
+    },
+    {
+      "word": "escenarios",
+      "start": 48.96,
+      "end": 49.44
+    },
+    {
+      "word": "para",
+      "start": 49.52,
+      "end": 49.68
+    },
+    {
+      "word": "ver",
+      "start": 49.72,
+      "end": 49.76
+    },
+    {
+      "word": "el",
+      "start": 49.84,
+      "end": 49.92
+    },
+    {
+      "word": "fallo",
+      "start": 50.0,
+      "end": 50.32
+    },
+    {
+      "word": "y",
+      "start": 50.36,
+      "end": 50.4
+    },
+    {
+      "word": "la",
+      "start": 50.44,
+      "end": 50.48
+    },
+    {
+      "word": "cura",
+      "start": 50.56,
+      "end": 50.72
+    },
+    {
+      "word": "exacta,",
+      "start": 50.8,
+      "end": 51.52
+    },
+    {
+      "word": "y",
+      "start": 51.6,
+      "end": 51.68
+    },
+    {
+      "word": "nos",
+      "start": 51.76,
+      "end": 51.92
+    },
+    {
+      "word": "vemos",
+      "start": 52.0,
+      "end": 52.16
+    },
+    {
+      "word": "en",
+      "start": 52.2,
+      "end": 52.24
+    },
+    {
+      "word": "el",
+      "start": 52.28,
+      "end": 52.32
+    },
+    {
+      "word": "paso",
+      "start": 52.4,
+      "end": 52.56
+    },
+    {
+      "word": "tres.",
+      "start": 52.64,
+      "end": 53.2
     }
   ]
 }

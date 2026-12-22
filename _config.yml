@@ -3,3 +3,4 @@ include:
 exclude:
   - "README.md"
   - "docs"
+  - "*.docx"
