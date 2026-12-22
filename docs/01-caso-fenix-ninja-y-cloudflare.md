@@ -17,7 +17,7 @@ Al crecer desde un portfolio único hacia suites especializadas (*FinOps/ROI*, *
 | EU AI Act / AESIA | `europa.fenix.ninja` | `https://europa.fenix.ninja/` | `fenixninja/europa-fenix-ninja` |
 | AI Discovery Guide | — | `https://geo.fenix.ninja/` | `fenixninja/ai-discovery-guide` |
 
-### Por qué funciona mejor para SEO + GEO
+### Por qué funciona mejor para SEO + AEO + GEO
 1. **TLS limpio en Cloudflare Universal SSL:** el certificado wildcard gratuito estándar de Cloudflare (`*.fenix.ninja`) cubre `roi-ai.fenix.ninja`, pero **no** cubre subdominios de cuarto nivel (`roi-ai.corporate.fenix.ninja`) sin *Advanced Certificate Manager*.
 2. **Menos fragmentación de entidad:** tanto Google como los extractores de OpenAI, Anthropic y Perplexity asocian con mayor claridad los subdominios directos a la entidad raíz `https://fenix.ninja/#person`.
 3. **Aislamiento de despliegue:** cada suite vive en su propio repositorio de GitHub Pages con su propio `CNAME`, `robots.txt`, `llms.txt` y `.well-known/agent.json`, sin depender de un monorepo frágil.
@@ -62,7 +62,7 @@ Como GitHub Pages no permite configurar cabeceras HTTP `301` arbitrarias desde e
 
 ---
 
-## 3. El Pack SEO + GEO unificado
+## 3. El Pack SEO + AEO + GEO unificado
 
 Cada repositorio del ecosistema expone 6 piezas coordinadas que eliminan ambigüedad tanto para buscadores como para modelos de lenguaje:
 
@@ -91,7 +91,7 @@ Cada repositorio del ecosistema expone 6 piezas coordinadas que eliminan ambigü
 
 ## 4. El bug real de GitHub Pages: `.well-known/agent.json` devolviendo `404` y `Liquid Exception`
 
-Al desplegar el Pack SEO + GEO en `fenix.ninja` (commit `e58b8af`) y `corporate`, surgió un fallo inmediato en producción: **`https://fenix.ninja/.well-known/agent.json` devolvía `404 Not Found`** pese a existir en el repositorio.
+Al desplegar el Pack SEO + AEO + GEO en `fenix.ninja` (commit `e58b8af`) y `corporate`, surgió un fallo inmediato en producción: **`https://fenix.ninja/.well-known/agent.json` devolvía `404 Not Found`** pese a existir en el repositorio.
 
 ### Causa raíz 1: Jekyll ignora directorios con punto inicial (`.well-known`)
 Cuando GitHub Pages construye un sitio sin configuración específica, usa **Jekyll** por defecto. Jekyll excluye automáticamente cualquier directorio o archivo que empiece por `.` (*dotfiles* como `.git`, `.github`, `.well-known`).

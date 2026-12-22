@@ -5,7 +5,7 @@
 > **Nota de alcance empírico 2026:** este archivo `llms.txt` **no mejora por sí solo el ranking en Google Search** (Ahrefs midió 0 lecturas en el 97 % de dominios en mayo 2026). Se mantiene limpio y sincronizado como **índice técnico para agentes de código (Cursor, Claude Code), servidores MCP y la auditoría experimental *Agentic Browsing* de Chrome Lighthouse 13.3+**. Política estricta: cero *cloaking*, cero *hidden prompt injection*, privilegio mínimo y supervisión humana (HITL).
 
 ## International Summary (English)
-- **Title:** AI Discovery Guide (SEO + GEO) — `geo.fenix.ninja`
+- **Title:** AI Discovery Guide (SEO + AEO + GEO) — `geo.fenix.ninja`
 - **Author:** Fénix Ríos Benítez (`https://fenix.ninja/` / `@fenixbinario`)
 - **Repository:** https://github.com/fenixninja/ai-discovery-guide
 - **Live Interactive Edition:** https://geo.fenix.ninja/

@@ -1,6 +1,6 @@
 # 03 · Playbooks Multiplataforma (8 Entornos Fuera de Cloudflare)
 
-Configuraciones completas y copiables para desplegar el **Pack SEO + GEO** (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `/.well-known/agent.json`, redirecciones canónicas y CORS) en **8 plataformas distintas**:
+Configuraciones completas y copiables para desplegar el **Pack SEO + AEO + GEO** (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `/.well-known/agent.json`, redirecciones canónicas y CORS) en **8 plataformas distintas**:
 
 1. [Vercel](#1-vercel)
 2. [Netlify](#2-netlify)
@@ -429,7 +429,7 @@ Añade este snippet en un mu-plugin (`wp-content/mu-plugins/ai-discovery.php`) p
 ```php
 <?php
 /**
- * Plugin Name: AI Discovery (SEO + GEO)
+ * Plugin Name: AI Discovery (SEO + AEO + GEO)
  * Description: Extiende robots.txt para crawlers/agentes de IA y expone /llms.txt, /llms-full.txt y /.well-known/agent.json si no existen como archivos físicos.
  */
 
@@ -497,7 +497,7 @@ Shopify es una plataforma SaaS cerrada donde **no puedes subir archivos arbitrar
 En Shopify Admin → *Online Store → Themes → Edit code* → añade la plantilla `templates/robots.txt.liquid`:
 
 ```liquid
-# Shopify AI Discovery (SEO + GEO)
+# Shopify AI Discovery (SEO + AEO + GEO)
 # LLMs: {{ shop.url }}/llms.txt
 
 {%- for group in robots.default_groups -%}

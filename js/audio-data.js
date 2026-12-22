@@ -13,12 +13,12 @@ window.GEO_AUDIO_DATA = {
       totalSteps: 5,
       eyebrow: 'Audio Briefing · Paso 1 de 5',
       title: 'Que las máquinas te entiendan (sin vender humo)',
-      src: 'assets/audio/tab1-geo.mp3?v=20261222b',
-      timestampsSrc: 'assets/audio/tab1-geo.json?v=20261222b',
+      src: 'assets/audio/tab1-geo.mp3?v=20261222d',
+      timestampsSrc: 'assets/audio/tab1-geo.json?v=20261222d',
       nextTab: 'caso',
       nextLabel: 'Siguiente: 2. Caso Fenix →',
       script:
-        '[warmly] ¡Ey, qué tal! Bienvenido a este recorrido exprés de cinco pasos para que tanto los buscadores de toda la vida como las inteligencias artificiales entiendan tu proyecto sin inventarse películas. [playful] La parte de magia la pone el unicornio; aquí venimos a hacer ingeniería de verdad. [curious] Quédate con dos ideas clave antes de tocar nada. Primero: casi ningún asistente de conversación ejecuta JavaScript, así que si tu página llega en blanco en el primer byte, para ellos literalmente no existes. Segundo: cuando haces una pregunta compleja, los modelos la trocean en varias subconsultas paralelas. [confident] Y te cuento la verdad sobre el famoso archivo de texto para modelos: no sirve para subir posiciones en Google, así que que nadie te cobre un dineral por eso. Su superpoder real es guiar a los agentes de programación y a tu servidor local. [softly] Curiosea la tabla de cuatro capas y las preguntas frecuentes aquí abajo; en el paso dos nos metemos en el barro con fallos reales de producción.'
+        '[warmly] ¡Ey, qué tal! Bienvenido a este recorrido exprés de cinco pasos para que los buscadores, los motores de respuesta y las inteligencias artificiales entiendan tu proyecto sin inventarse películas. [playful] La parte de magia la pone el unicornio; aquí venimos a hacer ingeniería de verdad. [curious] Quédate con tres claves. Primero: casi ningún asistente de conversación ejecuta JavaScript, así que si tu página llega en blanco, no existes. Segundo: la optimización para motores de respuesta premia definiciones directas al inicio, títulos ordenados y tablas compactas para que te extraigan con precisión. Tercero: cuando preguntas algo complejo, los modelos lanzan subconsultas paralelas. [confident] Y sobre el archivo de texto para modelos: no sube posiciones en Google, su superpoder real es guiar a los agentes de programación. [softly] Curiosea la tabla de cuatro capas aquí abajo; en el paso dos nos metemos en fallos reales.'
     },
     caso: {
       id: 'tab-caso',
@@ -69,13 +69,13 @@ window.GEO_AUDIO_DATA = {
       totalSteps: 5,
       eyebrow: 'Audio Briefing · Paso 5 de 5',
       title: 'Auditoría, analítica y tu servidor local en un clic',
-      src: 'assets/audio/tab5-auditoria.mp3?v=20261222b',
-      timestampsSrc: 'assets/audio/tab5-auditoria.json?v=20261222b',
+      src: 'assets/audio/tab5-auditoria.mp3?v=20261222d',
+      timestampsSrc: 'assets/audio/tab5-auditoria.json?v=20261222d',
       nextTab: null,
       actionTarget: '#mcp-server-card',
       nextLabel: 'Ir a instalar ai-discovery-mcp ↓',
       script:
-        '[warmly] ¡Bravo, llegamos al paso cinco, la recta final! [confident] Arriba tienes la lista de comprobaciones para revisar que nada se quedó suelto, las pruebas rápidas para terminal y un regalo extra muy práctico: la expresión regular lista para copiar en tu analítica web y pillar las visitas de Perplexity, Claude y compañía que el canal nativo todavía deja escaparse. [playful] Así dejas de pensar que el tráfico fantasma viene de marcianos. [warmly] Y justo debajo te espera la joya de la corona: la instalación en un minuto de nuestro servidor local de ai discovery. Elige tu editor favorito, copia el bloque o pega el mensaje listo en tu chat, y audita cualquier dominio o repositorio en local con cero bytes saliendo de tu máquina. [softly] Al terminar este audio te llevo directo a la tarjeta para que lo dejes funcionando ahora mismo. ¡A darle caña!'
+        '[warmly] ¡Bravo, llegamos al paso cinco, la recta final! [confident] Arriba tienes la lista de comprobaciones, las pruebas de terminal y la expresión regular lista para copiar en tu analítica web y pillar las visitas de Perplexity, Claude y compañía que el canal nativo todavía deja escaparse. [playful] Así dejas de pensar que el tráfico fantasma viene de marcianos. [warmly] Y justo debajo te espera la joya de la corona: cinco herramientas en nuestro servidor local de ai discovery, incluida la quinta herramienta dedicada a la optimización para motores de respuesta, que revisa tus respuestas directas, la jerarquía de títulos, tus tablas y tus preguntas frecuentes listas para copiar. [confident] Elige tu editor favorito, copia el bloque o pega el mensaje en tu chat y audita todo en local. [softly] Al terminar este audio te llevo directo a la tarjeta para dejarlo funcionando ahora mismo. ¡A darle caña!'
     }
   }
 };

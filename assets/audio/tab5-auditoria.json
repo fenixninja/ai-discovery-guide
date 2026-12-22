@@ -4,713 +4,718 @@
   "voice_id": "go2sPdhRA6jSLdwGHf8d",
   "model_id": "eleven_v4",
   "language_code": "es",
-  "duration": 46.8,
-  "text": "¡Bravo, llegamos al paso cinco, la recta final! Arriba tienes la lista de comprobaciones para revisar que nada se quedó suelto, las pruebas rápidas para terminal y un regalo extra muy práctico: la expresión regular lista para copiar en tu analítica web y pillar las visitas de Perplexity, Claude y compañía que el canal nativo todavía deja escaparse. Así dejas de pensar que el tráfico fantasma viene de marcianos. Y justo debajo te espera la joya de la corona: la instalación en un minuto de nuestro servidor local de ai discovery. Elige tu editor favorito, copia el bloque o pega el mensaje listo en tu chat, y audita cualquier dominio o repositorio en local con cero bytes saliendo de tu máquina. Al terminar este audio te llevo directo a la tarjeta para que lo dejes funcionando ahora mismo. ¡A darle caña!",
+  "duration": 50.64,
+  "text": "¡Bravo, llegamos al paso cinco, la recta final! Arriba tienes la lista de comprobaciones, las pruebas de terminal y la expresión regular lista para copiar en tu analítica web y pillar las visitas de Perplexity, Claude y compañía que el canal nativo todavía deja escaparse. Así dejas de pensar que el tráfico fantasma viene de marcianos. Y justo debajo te espera la joya de la corona: cinco herramientas en nuestro servidor local de ai discovery, incluida la quinta herramienta dedicada a la optimización para motores de respuesta, que revisa tus respuestas directas, la jerarquía de títulos, tus tablas y tus preguntas frecuentes listas para copiar. Elige tu editor favorito, copia el bloque o pega el mensaje en tu chat y audita todo en local. Al terminar este audio te llevo directo a la tarjeta para dejarlo funcionando ahora mismo. ¡A darle caña!",
   "words": [
     {
       "word": "¡Bravo,",
       "start": 0.187,
-      "end": 0.8
+      "end": 0.76
     },
     {
       "word": "llegamos",
-      "start": 0.84,
+      "start": 0.88,
       "end": 1.28
     },
     {
       "word": "al",
       "start": 1.36,
-      "end": 1.44
+      "end": 1.52
     },
     {
       "word": "paso",
-      "start": 1.52,
+      "start": 1.6,
       "end": 1.76
     },
     {
       "word": "cinco,",
       "start": 1.92,
-      "end": 2.56
+      "end": 2.44
     },
     {
       "word": "la",
-      "start": 2.6,
+      "start": 2.56,
       "end": 2.64
     },
     {
       "word": "recta",
-      "start": 2.8,
-      "end": 3.12
+      "start": 2.72,
+      "end": 3.04
     },
     {
       "word": "final!",
-      "start": 3.2,
-      "end": 3.6
+      "start": 3.12,
+      "end": 3.76
     },
     {
       "word": "Arriba",
-      "start": 4.147,
+      "start": 4.133,
       "end": 4.32
     },
     {
       "word": "tienes",
       "start": 4.4,
-      "end": 4.64
+      "end": 4.72
     },
     {
       "word": "la",
-      "start": 4.72,
-      "end": 4.76
+      "start": 4.76,
+      "end": 4.8
     },
     {
       "word": "lista",
-      "start": 4.8,
-      "end": 5.04
-    },
-    {
-      "word": "de",
-      "start": 5.08,
+      "start": 4.88,
       "end": 5.12
     },
     {
-      "word": "comprobaciones",
-      "start": 5.2,
-      "end": 5.92
+      "word": "de",
+      "start": 5.16,
+      "end": 5.2
     },
     {
-      "word": "para",
-      "start": 6.04,
-      "end": 6.16
-    },
-    {
-      "word": "revisar",
-      "start": 6.2,
-      "end": 6.56
-    },
-    {
-      "word": "que",
-      "start": 6.64,
-      "end": 6.88
-    },
-    {
-      "word": "nada",
-      "start": 6.92,
-      "end": 7.12
-    },
-    {
-      "word": "se",
-      "start": 7.2,
-      "end": 7.36
-    },
-    {
-      "word": "quedó",
-      "start": 7.413,
-      "end": 7.6
-    },
-    {
-      "word": "suelto,",
-      "start": 7.64,
-      "end": 8.32
+      "word": "comprobaciones,",
+      "start": 5.28,
+      "end": 6.24
     },
     {
       "word": "las",
-      "start": 8.4,
-      "end": 8.48
+      "start": 6.32,
+      "end": 6.4
     },
     {
       "word": "pruebas",
-      "start": 8.56,
-      "end": 8.8
+      "start": 6.48,
+      "end": 6.72
     },
     {
-      "word": "rápidas",
-      "start": 8.88,
-      "end": 9.2
-    },
-    {
-      "word": "para",
-      "start": 9.28,
-      "end": 9.36
+      "word": "de",
+      "start": 6.8,
+      "end": 6.84
     },
     {
       "word": "terminal",
-      "start": 9.44,
-      "end": 10.0
+      "start": 6.88,
+      "end": 7.44
     },
     {
       "word": "y",
-      "start": 10.08,
-      "end": 10.16
-    },
-    {
-      "word": "un",
-      "start": 10.24,
-      "end": 10.32
-    },
-    {
-      "word": "regalo",
-      "start": 10.4,
-      "end": 10.64
-    },
-    {
-      "word": "extra",
-      "start": 10.84,
-      "end": 11.04
-    },
-    {
-      "word": "muy",
-      "start": 11.2,
-      "end": 11.36
-    },
-    {
-      "word": "práctico:",
-      "start": 11.44,
-      "end": 12.24
+      "start": 7.52,
+      "end": 7.6
     },
     {
       "word": "la",
-      "start": 12.28,
-      "end": 12.32
+      "start": 7.64,
+      "end": 7.68
     },
     {
       "word": "expresión",
-      "start": 12.4,
-      "end": 12.8
+      "start": 7.8,
+      "end": 8.16
     },
     {
       "word": "regular",
-      "start": 12.88,
-      "end": 13.28
+      "start": 8.24,
+      "end": 8.64
     },
     {
       "word": "lista",
-      "start": 13.36,
-      "end": 13.68
+      "start": 8.8,
+      "end": 9.12
     },
     {
       "word": "para",
-      "start": 13.76,
-      "end": 13.84
+      "start": 9.2,
+      "end": 9.36
     },
     {
       "word": "copiar",
-      "start": 13.92,
-      "end": 14.16
+      "start": 9.44,
+      "end": 9.68
     },
     {
       "word": "en",
+      "start": 9.72,
+      "end": 9.76
+    },
+    {
+      "word": "tu",
+      "start": 9.84,
+      "end": 9.88
+    },
+    {
+      "word": "analítica",
+      "start": 9.92,
+      "end": 10.4
+    },
+    {
+      "word": "web",
+      "start": 10.48,
+      "end": 10.72
+    },
+    {
+      "word": "y",
+      "start": 10.8,
+      "end": 10.88
+    },
+    {
+      "word": "pillar",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "word": "las",
+      "start": 11.36,
+      "end": 11.44
+    },
+    {
+      "word": "visitas",
+      "start": 11.52,
+      "end": 11.92
+    },
+    {
+      "word": "de",
+      "start": 11.96,
+      "end": 12.0
+    },
+    {
+      "word": "Perplexity,",
+      "start": 12.08,
+      "end": 13.04
+    },
+    {
+      "word": "Claude",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "word": "y",
+      "start": 13.48,
+      "end": 13.52
+    },
+    {
+      "word": "compañía",
+      "start": 13.64,
+      "end": 14.08
+    },
+    {
+      "word": "que",
       "start": 14.24,
       "end": 14.32
     },
     {
-      "word": "tu",
+      "word": "el",
       "start": 14.36,
       "end": 14.4
     },
     {
-      "word": "analítica",
-      "start": 14.48,
-      "end": 14.88
-    },
-    {
-      "word": "web",
-      "start": 14.96,
-      "end": 15.2
-    },
-    {
-      "word": "y",
-      "start": 15.28,
-      "end": 15.36
-    },
-    {
-      "word": "pillar",
-      "start": 15.52,
-      "end": 15.68
-    },
-    {
-      "word": "las",
-      "start": 15.76,
-      "end": 15.84
-    },
-    {
-      "word": "visitas",
-      "start": 15.92,
-      "end": 16.24
-    },
-    {
-      "word": "de",
-      "start": 16.28,
-      "end": 16.32
-    },
-    {
-      "word": "Perplexity,",
-      "start": 16.4,
-      "end": 17.2
-    },
-    {
-      "word": "Claude",
-      "start": 17.32,
-      "end": 17.6
-    },
-    {
-      "word": "y",
-      "start": 17.64,
-      "end": 17.68
-    },
-    {
-      "word": "compañía",
-      "start": 17.8,
-      "end": 18.24
-    },
-    {
-      "word": "que",
-      "start": 18.32,
-      "end": 18.4
-    },
-    {
-      "word": "el",
-      "start": 18.44,
-      "end": 18.48
-    },
-    {
       "word": "canal",
-      "start": 18.56,
-      "end": 18.8
+      "start": 14.48,
+      "end": 14.72
     },
     {
       "word": "nativo",
-      "start": 18.84,
-      "end": 19.2
+      "start": 14.8,
+      "end": 15.12
     },
     {
       "word": "todavía",
-      "start": 19.28,
-      "end": 19.84
+      "start": 15.2,
+      "end": 15.68
     },
     {
       "word": "deja",
-      "start": 19.92,
-      "end": 20.08
+      "start": 15.76,
+      "end": 15.92
     },
     {
       "word": "escaparse.",
-      "start": 20.16,
-      "end": 20.84
+      "start": 16.0,
+      "end": 16.56
     },
     {
       "word": "Así",
-      "start": 21.12,
-      "end": 21.32
+      "start": 17.04,
+      "end": 17.24
     },
     {
       "word": "dejas",
-      "start": 21.36,
-      "end": 21.6
+      "start": 17.28,
+      "end": 17.52
     },
     {
       "word": "de",
-      "start": 21.64,
-      "end": 21.68
+      "start": 17.56,
+      "end": 17.6
     },
     {
       "word": "pensar",
-      "start": 21.76,
-      "end": 22.08
+      "start": 17.68,
+      "end": 18.0
     },
     {
       "word": "que",
-      "start": 22.12,
-      "end": 22.16
+      "start": 18.08,
+      "end": 18.12
     },
     {
       "word": "el",
-      "start": 22.2,
-      "end": 22.24
+      "start": 18.16,
+      "end": 18.2
     },
     {
       "word": "tráfico",
-      "start": 22.32,
-      "end": 22.64
+      "start": 18.24,
+      "end": 18.64
     },
     {
       "word": "fantasma",
-      "start": 22.72,
-      "end": 23.12
+      "start": 18.76,
+      "end": 19.2
     },
     {
       "word": "viene",
-      "start": 23.2,
-      "end": 23.36
+      "start": 19.24,
+      "end": 19.44
     },
     {
       "word": "de",
-      "start": 23.44,
-      "end": 23.52
+      "start": 19.48,
+      "end": 19.52
     },
     {
       "word": "marcianos.",
-      "start": 23.6,
-      "end": 24.16
+      "start": 19.6,
+      "end": 20.16
     },
     {
       "word": "Y",
-      "start": 24.667,
-      "end": 24.693
+      "start": 20.627,
+      "end": 20.64
     },
     {
       "word": "justo",
-      "start": 24.72,
-      "end": 25.0
+      "start": 20.72,
+      "end": 21.04
     },
     {
       "word": "debajo",
-      "start": 25.04,
-      "end": 25.36
+      "start": 21.12,
+      "end": 21.44
     },
     {
       "word": "te",
-      "start": 25.44,
-      "end": 25.52
+      "start": 21.52,
+      "end": 21.6
     },
     {
       "word": "espera",
-      "start": 25.64,
-      "end": 25.84
+      "start": 21.76,
+      "end": 21.96
     },
     {
       "word": "la",
-      "start": 25.92,
-      "end": 26.0
+      "start": 22.0,
+      "end": 22.16
     },
     {
       "word": "joya",
-      "start": 26.16,
-      "end": 26.4
+      "start": 22.24,
+      "end": 22.56
     },
     {
       "word": "de",
-      "start": 26.44,
-      "end": 26.48
+      "start": 22.6,
+      "end": 22.64
     },
     {
       "word": "la",
-      "start": 26.56,
-      "end": 26.6
+      "start": 22.72,
+      "end": 22.76
     },
     {
       "word": "corona:",
-      "start": 26.64,
-      "end": 27.36
+      "start": 22.8,
+      "end": 23.6
     },
     {
-      "word": "la",
-      "start": 27.4,
-      "end": 27.44
+      "word": "cinco",
+      "start": 23.68,
+      "end": 23.92
     },
     {
-      "word": "instalación",
-      "start": 27.52,
-      "end": 28.0
+      "word": "herramientas",
+      "start": 24.0,
+      "end": 24.56
     },
     {
       "word": "en",
-      "start": 28.08,
-      "end": 28.16
-    },
-    {
-      "word": "un",
-      "start": 28.2,
-      "end": 28.24
-    },
-    {
-      "word": "minuto",
-      "start": 28.32,
-      "end": 28.64
-    },
-    {
-      "word": "de",
-      "start": 28.72,
-      "end": 28.8
+      "start": 24.6,
+      "end": 24.64
     },
     {
       "word": "nuestro",
-      "start": 28.84,
-      "end": 29.12
+      "start": 24.72,
+      "end": 24.96
     },
     {
       "word": "servidor",
-      "start": 29.24,
-      "end": 29.52
+      "start": 25.08,
+      "end": 25.36
     },
     {
       "word": "local",
-      "start": 29.6,
-      "end": 29.92
+      "start": 25.44,
+      "end": 25.76
     },
     {
       "word": "de",
-      "start": 30.0,
-      "end": 30.08
+      "start": 25.84,
+      "end": 25.92
     },
     {
       "word": "ai",
-      "start": 30.16,
-      "end": 30.4
+      "start": 26.0,
+      "end": 26.24
     },
     {
-      "word": "discovery.",
-      "start": 30.48,
-      "end": 31.36
+      "word": "discovery,",
+      "start": 26.32,
+      "end": 27.12
     },
     {
-      "word": "Elige",
-      "start": 31.44,
-      "end": 31.68
-    },
-    {
-      "word": "tu",
-      "start": 31.76,
-      "end": 31.84
-    },
-    {
-      "word": "editor",
-      "start": 32.0,
-      "end": 32.16
-    },
-    {
-      "word": "favorito,",
-      "start": 32.28,
-      "end": 32.96
-    },
-    {
-      "word": "copia",
-      "start": 33.04,
-      "end": 33.2
-    },
-    {
-      "word": "el",
-      "start": 33.28,
-      "end": 33.32
-    },
-    {
-      "word": "bloque",
-      "start": 33.36,
-      "end": 33.68
-    },
-    {
-      "word": "o",
-      "start": 33.72,
-      "end": 33.76
-    },
-    {
-      "word": "pega",
-      "start": 33.84,
-      "end": 34.0
-    },
-    {
-      "word": "el",
-      "start": 34.08,
-      "end": 34.12
-    },
-    {
-      "word": "mensaje",
-      "start": 34.16,
-      "end": 34.56
-    },
-    {
-      "word": "listo",
-      "start": 34.64,
-      "end": 34.907
-    },
-    {
-      "word": "en",
-      "start": 34.933,
-      "end": 34.96
-    },
-    {
-      "word": "tu",
-      "start": 35.04,
-      "end": 35.12
-    },
-    {
-      "word": "chat,",
-      "start": 35.2,
-      "end": 35.68
-    },
-    {
-      "word": "y",
-      "start": 35.72,
-      "end": 35.76
-    },
-    {
-      "word": "audita",
-      "start": 35.84,
-      "end": 36.16
-    },
-    {
-      "word": "cualquier",
-      "start": 36.24,
-      "end": 36.72
-    },
-    {
-      "word": "dominio",
-      "start": 36.84,
-      "end": 37.12
-    },
-    {
-      "word": "o",
-      "start": 37.16,
-      "end": 37.2
-    },
-    {
-      "word": "repositorio",
-      "start": 37.28,
-      "end": 37.867
-    },
-    {
-      "word": "en",
-      "start": 37.893,
-      "end": 37.92
-    },
-    {
-      "word": "local",
-      "start": 38.0,
-      "end": 38.32
-    },
-    {
-      "word": "con",
-      "start": 38.4,
-      "end": 38.64
-    },
-    {
-      "word": "cero",
-      "start": 38.72,
-      "end": 38.88
-    },
-    {
-      "word": "bytes",
-      "start": 38.96,
-      "end": 39.28
-    },
-    {
-      "word": "saliendo",
-      "start": 39.32,
-      "end": 39.68
-    },
-    {
-      "word": "de",
-      "start": 39.72,
-      "end": 39.76
-    },
-    {
-      "word": "tu",
-      "start": 39.84,
-      "end": 39.92
-    },
-    {
-      "word": "máquina.",
-      "start": 39.96,
-      "end": 40.52
-    },
-    {
-      "word": "Al",
-      "start": 40.853,
-      "end": 40.88
-    },
-    {
-      "word": "terminar",
-      "start": 41.04,
-      "end": 41.28
-    },
-    {
-      "word": "este",
-      "start": 41.4,
-      "end": 41.52
-    },
-    {
-      "word": "audio",
-      "start": 41.68,
-      "end": 41.84
-    },
-    {
-      "word": "te",
-      "start": 41.92,
-      "end": 42.0
-    },
-    {
-      "word": "llevo",
-      "start": 42.08,
-      "end": 42.24
-    },
-    {
-      "word": "directo",
-      "start": 42.44,
-      "end": 42.667
-    },
-    {
-      "word": "a",
-      "start": 42.693,
-      "end": 42.72
+      "word": "incluida",
+      "start": 27.24,
+      "end": 27.6
     },
     {
       "word": "la",
-      "start": 42.76,
-      "end": 42.8
+      "start": 27.68,
+      "end": 27.76
     },
     {
-      "word": "tarjeta",
-      "start": 42.88,
-      "end": 43.28
+      "word": "quinta",
+      "start": 27.84,
+      "end": 28.08
+    },
+    {
+      "word": "herramienta",
+      "start": 28.12,
+      "end": 28.64
+    },
+    {
+      "word": "dedicada",
+      "start": 28.72,
+      "end": 29.12
+    },
+    {
+      "word": "a",
+      "start": 29.16,
+      "end": 29.2
+    },
+    {
+      "word": "la",
+      "start": 29.24,
+      "end": 29.28
+    },
+    {
+      "word": "optimización",
+      "start": 29.4,
+      "end": 29.92
     },
     {
       "word": "para",
-      "start": 43.36,
-      "end": 43.44
+      "start": 30.0,
+      "end": 30.16
+    },
+    {
+      "word": "motores",
+      "start": 30.2,
+      "end": 30.56
+    },
+    {
+      "word": "de",
+      "start": 30.6,
+      "end": 30.64
+    },
+    {
+      "word": "respuesta,",
+      "start": 30.92,
+      "end": 31.52
     },
     {
       "word": "que",
-      "start": 43.52,
+      "start": 31.56,
+      "end": 31.6
+    },
+    {
+      "word": "revisa",
+      "start": 31.68,
+      "end": 32.0
+    },
+    {
+      "word": "tus",
+      "start": 32.04,
+      "end": 32.16
+    },
+    {
+      "word": "respuestas",
+      "start": 32.28,
+      "end": 32.64
+    },
+    {
+      "word": "directas,",
+      "start": 32.72,
+      "end": 33.36
+    },
+    {
+      "word": "la",
+      "start": 33.44,
+      "end": 33.52
+    },
+    {
+      "word": "jerarquía",
+      "start": 33.6,
+      "end": 34.0
+    },
+    {
+      "word": "de",
+      "start": 34.08,
+      "end": 34.16
+    },
+    {
+      "word": "títulos,",
+      "start": 34.24,
+      "end": 34.88
+    },
+    {
+      "word": "tus",
+      "start": 34.933,
+      "end": 35.04
+    },
+    {
+      "word": "tablas",
+      "start": 35.12,
+      "end": 35.52
+    },
+    {
+      "word": "y",
+      "start": 35.76,
+      "end": 35.8
+    },
+    {
+      "word": "tus",
+      "start": 35.84,
+      "end": 35.92
+    },
+    {
+      "word": "preguntas",
+      "start": 36.0,
+      "end": 36.4
+    },
+    {
+      "word": "frecuentes",
+      "start": 36.48,
+      "end": 36.96
+    },
+    {
+      "word": "listas",
+      "start": 37.12,
+      "end": 37.44
+    },
+    {
+      "word": "para",
+      "start": 37.52,
+      "end": 37.68
+    },
+    {
+      "word": "copiar.",
+      "start": 37.76,
+      "end": 38.32
+    },
+    {
+      "word": "Elige",
+      "start": 38.64,
+      "end": 38.88
+    },
+    {
+      "word": "tu",
+      "start": 38.96,
+      "end": 39.04
+    },
+    {
+      "word": "editor",
+      "start": 39.2,
+      "end": 39.36
+    },
+    {
+      "word": "favorito,",
+      "start": 39.44,
+      "end": 40.16
+    },
+    {
+      "word": "copia",
+      "start": 40.2,
+      "end": 40.48
+    },
+    {
+      "word": "el",
+      "start": 40.52,
+      "end": 40.56
+    },
+    {
+      "word": "bloque",
+      "start": 40.64,
+      "end": 40.96
+    },
+    {
+      "word": "o",
+      "start": 41.04,
+      "end": 41.12
+    },
+    {
+      "word": "pega",
+      "start": 41.2,
+      "end": 41.36
+    },
+    {
+      "word": "el",
+      "start": 41.44,
+      "end": 41.48
+    },
+    {
+      "word": "mensaje",
+      "start": 41.52,
+      "end": 41.84
+    },
+    {
+      "word": "en",
+      "start": 41.92,
+      "end": 41.96
+    },
+    {
+      "word": "tu",
+      "start": 42.0,
+      "end": 42.08
+    },
+    {
+      "word": "chat",
+      "start": 42.16,
+      "end": 42.4
+    },
+    {
+      "word": "y",
+      "start": 42.56,
+      "end": 42.6
+    },
+    {
+      "word": "audita",
+      "start": 42.64,
+      "end": 43.12
+    },
+    {
+      "word": "todo",
+      "start": 43.28,
+      "end": 43.52
+    },
+    {
+      "word": "en",
+      "start": 43.56,
       "end": 43.6
     },
     {
-      "word": "lo",
-      "start": 43.64,
-      "end": 43.68
+      "word": "local.",
+      "start": 43.68,
+      "end": 44.08
     },
     {
-      "word": "dejes",
-      "start": 43.76,
-      "end": 44.0
+      "word": "Al",
+      "start": 44.693,
+      "end": 44.72
     },
     {
-      "word": "funcionando",
-      "start": 44.12,
-      "end": 44.64
+      "word": "terminar",
+      "start": 44.88,
+      "end": 45.12
     },
     {
-      "word": "ahora",
-      "start": 44.76,
-      "end": 45.04
+      "word": "este",
+      "start": 45.24,
+      "end": 45.36
     },
     {
-      "word": "mismo.",
-      "start": 45.147,
-      "end": 45.76
+      "word": "audio",
+      "start": 45.44,
+      "end": 45.68
     },
     {
-      "word": "¡A",
-      "start": 45.787,
+      "word": "te",
+      "start": 45.76,
       "end": 45.84
     },
     {
-      "word": "darle",
+      "word": "llevo",
       "start": 45.92,
-      "end": 46.16
+      "end": 46.08
+    },
+    {
+      "word": "directo",
+      "start": 46.16,
+      "end": 46.507
+    },
+    {
+      "word": "a",
+      "start": 46.533,
+      "end": 46.56
+    },
+    {
+      "word": "la",
+      "start": 46.6,
+      "end": 46.64
+    },
+    {
+      "word": "tarjeta",
+      "start": 46.72,
+      "end": 47.12
+    },
+    {
+      "word": "para",
+      "start": 47.2,
+      "end": 47.36
+    },
+    {
+      "word": "dejarlo",
+      "start": 47.4,
+      "end": 47.76
+    },
+    {
+      "word": "funcionando",
+      "start": 47.84,
+      "end": 48.32
+    },
+    {
+      "word": "ahora",
+      "start": 48.48,
+      "end": 48.8
+    },
+    {
+      "word": "mismo.",
+      "start": 48.88,
+      "end": 49.6
+    },
+    {
+      "word": "¡A",
+      "start": 49.627,
+      "end": 49.68
+    },
+    {
+      "word": "darle",
+      "start": 49.76,
+      "end": 50.0
     },
     {
       "word": "caña!",
-      "start": 46.24,
-      "end": 46.8
+      "start": 50.08,
+      "end": 50.64
     }
   ]
 }

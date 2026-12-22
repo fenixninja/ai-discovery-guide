@@ -24,7 +24,7 @@
     "linkedin": "https://linkedin.com/in/fenixbinario",
     "twitter": "https://twitter.com/fenixbinario"
   },
-  "description": "Guía técnica completa en español de AI Discovery (SEO + GEO): caso real de producción en fenix.ninja, diagnóstico y resolución de bloqueos edge en Cloudflare (Bot Preference Sync y ChatGPT-User/Claude-User), truco de _config.yml en GitHub Pages, migración con repositorios puente, comparativa de prácticas en la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
+  "description": "Guía técnica completa en español de AI Discovery (SEO + AEO + GEO): Answer Engine Optimization (answer-first, H1→H3, tablas ≥3×3, FAQPage), caso real de producción en fenix.ninja, diagnóstico y resolución de bloqueos edge en Cloudflare (Bot Preference Sync y ChatGPT-User/Claude-User), truco de _config.yml en GitHub Pages, matriz de 26 bots 2026 y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
   "url": "https://geo.fenix.ninja/",
   "llms_txt": "https://geo.fenix.ninja/llms.txt",
   "llms_full_txt": "https://geo.fenix.ninja/llms-full.txt",

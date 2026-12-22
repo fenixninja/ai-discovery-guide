@@ -1,10 +1,10 @@
-# geo.fenix.ninja — Full Technical Dossier on AI Discovery (SEO + GEO) (`llms-full.txt`)
+# geo.fenix.ninja — Full Technical Dossier on AI Discovery (SEO + AEO + GEO) (`llms-full.txt`)
 
-> Dossier completo legible por máquinas sobre AI Discovery (Search Engine Optimization + Generative Engine Optimization), basado en la experiencia real en producción de **Fénix Ríos Benítez** (`https://fenix.ninja/`). Cubre la arquitectura del Pack SEO + GEO, el diagnóstico y resolución de incidentes reales en Cloudflare y GitHub Pages, la comparativa de estrategias de la industria y playbooks técnicos para 8 plataformas.
+> Dossier completo legible por máquinas sobre AI Discovery (SEO + AEO *Answer Engine Optimization* + GEO *Generative Engine Optimization*), basado en la experiencia real en producción de **Fénix Ríos Benítez** (`https://fenix.ninja/`). Cubre la arquitectura del Pack SEO + AEO + GEO, el diagnóstico y resolución de incidentes reales en Cloudflare y GitHub Pages, la matriz de **26 bots 2026** y playbooks técnicos para 8 plataformas. Actualizado: 2026-12-22.
 
 ---
 
-## 1. Definición de AI Discovery (SEO + GEO)
+## 1. Definición de AI Discovery (SEO + AEO + GEO)
 El descubrimiento tradicional (**SEO**) optimiza para índices de búsqueda clásicos mediante rastreo HTML, enlaces canónicos, sitemaps XML y datos estructurados `schema.org`. El descubrimiento generativo (**GEO — Generative Engine Optimization**) añade una capa explícita legible por LLM y agentes autónomos para que:
 1. Los **crawlers de indexación y búsqueda** (`OAI-SearchBot`, `PerplexityBot`, `Google-Extended`, `Applebot-Extended`, `ClaudeBot`) accedan sin bloqueos HTTP `403` ni pantallas vacías por JavaScript CSR.
 2. Los **agentes interactivos bajo demanda** (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) puedan recuperar contenido en vivo cuando un usuario pega una URL o pide verificar documentación.
@@ -85,11 +85,12 @@ La guía documenta configuraciones listas para copiar y pegar (`MIME types`, `CO
 ## 5. Servidor MCP Oficial (`fenixninja/ai-discovery-mcp`)
 - **Repositorio:** https://github.com/fenixninja/ai-discovery-mcp
 - **Ejecución directa sin instalación previa:** `npx -y github:fenixninja/ai-discovery-mcp` (transporte MCP `stdio`).
-- **4 herramientas deterministas:**
+- **5 herramientas deterministas:**
   1. `audit_live_domain`: única herramienta con tráfico de red saliente (exclusivamente contra el dominio público especificado por el usuario, con protección SSRF). Audita `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, `canonical`, `JSON-LD` y `og:image`; detecta Cloudflare Managed `robots.txt` / `Bot Preference Sync` y bloqueos `403` contra `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, generando puntuación `0–100` y fixes priorizados.
-  2. `scan_local_repo` (**100 % local, `0 bytes out`**): detecta el stack local (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. falta de `.nojekyll` o `include: [".well-known"]` ocultando `/.well-known/agent.json`).
-  3. `check_robots_matrix` (**100 % local, `0 bytes out`**): parser RFC 9309 que evalúa los **14 User-Agents** principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.
-  4. `generate_discovery_pack` (**100 % local, `0 bytes out`**): genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas soportadas.
+  2. `audit_aeo_readiness` (**100 % local**): evalúa la preparación **AEO** (*Answer Engine Optimization*) de un HTML o archivo local (*answer-first* 35–75 palabras, jerarquía `H1→H2→H3`, texto sin JS, tablas `≥3×3`, `max-snippet`/`nosnippet`, entidades huérfanas, integridad `FAQPage` y generador opcional `suggest_faq_schema`).
+  3. `scan_local_repo` (**100 % local**): detecta el stack local (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. falta de `.nojekyll` o `include: [".well-known"]` ocultando `/.well-known/agent.json`).
+  4. `check_robots_matrix` (**100 % local**): parser RFC 9309 que evalúa los **26 User-Agents** oficiales 2026 de OpenAI, Anthropic, Google, Microsoft, Perplexity, Apple, Meta, Amazon, Common Crawl, ByteDance, Mistral y Cohere.
+  5. `generate_discovery_pack` (**100 % local**): genera `robots.txt` (26 bots), `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas soportadas.
 - **3 prompts de onboarding guiado:** `onboarding-ai-discovery`, `auditar-este-repo-geo`, `diagnosticar-dominio-live`.
 - **4 recursos (`geo://`):** `geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks`, `geo://platforms-checklist`.
 

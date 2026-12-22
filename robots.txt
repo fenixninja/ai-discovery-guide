@@ -1,4 +1,4 @@
-# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO · Modelo C: GEO Abierto)
+# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + AEO + GEO · Modelo C: GEO Abierto)
 # Actualizado: 2026-12-22 · Verificación oficial de IPs:
 #   OpenAI: https://openai.com/gptbot.json · https://openai.com/searchbot.json · https://openai.com/chatgpt-user.json
 #   Anthropic: https://docs.anthropic.com/en/api/ip-addresses

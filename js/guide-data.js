@@ -1,5 +1,5 @@
 /* ==========================================================================
-   geo.fenix.ninja — Datos Estructurados de la Guía AI Discovery (SEO + GEO)
+   geo.fenix.ninja — Datos Estructurados de la Guía AI Discovery (SEO + AEO + GEO)
    ========================================================================== */
 
 window.GUIDE_DATA = {
@@ -23,7 +23,7 @@ window.GUIDE_DATA = {
         'En GitHub Pages con Jekyll (sin .nojekyll), los directorios que empiezan por punto como .well-known/ son ignorados por defecto (HTTP 404). Añadir include: [".well-known"] y exclude: ["README.md", "docs"] en _config.yml resuelve el 404 sin romper Liquid al documentar plantillas como robots.txt.liquid.'
     },
     artifacts: {
-      title: '4. Artefactos del Pack SEO + GEO (Consumo determinista por máquina)',
+      title: '4. Artefactos del Pack SEO + AEO + GEO (Consumo determinista por máquina)',
       badge: 'robots.txt · llms.txt · llms-full.txt · .well-known/agent.json · JSON-LD',
       detail:
         'Conjunto coherente de contratos legibles por buscadores y LLMs: robots.txt abre el paso y enlaza los dossiers; llms.txt resume en Markdown curado; llms-full.txt entrega el dossier técnico íntegro; .well-known/agent.json expone capacidades/enlaces con CORS *; y JSON-LD unifica la identidad bajo @id canónico (https://fenix.ninja/#person).'
@@ -90,9 +90,9 @@ Sitemap: https://geo.fenix.ninja/sitemap.xml`
       mime: 'text/plain; charset=utf-8',
       purpose:
         'Índice ejecutivo Markdown según la convención llmstxt.org. Reduce el ruido HTML/CSS para que cualquier agente o pipeline RAG entienda en 1 segundo qué resuelve el sitio, qué enlaces clave existen y cuándo citarlo.',
-      code: `# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)
+      code: `# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + AEO + GEO)
 
-> Guía técnica completa en español de AI Discovery (SEO + GEO) creada por Fénix Ríos Benítez: caso real de producción en fenix.ninja + Cloudflare + GitHub Pages, comparativa de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.
+> Guía técnica completa en español de AI Discovery (SEO + AEO + GEO) creada por Fénix Ríos Benítez: caso real de producción en fenix.ninja + Cloudflare + GitHub Pages, comparativa de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.
 
 ## Recursos principales
 - Edición web interactiva: https://geo.fenix.ninja/
@@ -121,11 +121,11 @@ Sitemap: https://geo.fenix.ninja/sitemap.xml`
       mime: 'text/plain; charset=utf-8',
       purpose:
         'Dossier técnico autosuficiente en texto plano/Markdown. Permite que herramientas RAG, CLI o agentes de evaluación ingieran toda la arquitectura y playbooks en una sola petición HTTP sin scraping DOM.',
-      code: `# geo.fenix.ninja — Dossier Técnico Completo de AI Discovery (SEO + GEO)
+      code: `# geo.fenix.ninja — Dossier Técnico Completo de AI Discovery (SEO + AEO + GEO)
 Autor: Fénix Ríos Benítez (https://fenix.ninja/ · @fenixbinario)
 Actualizado: 2026-12-21
 
-## 1. Arquitectura del Pack SEO + GEO
+## 1. Arquitectura del Pack SEO + AEO + GEO
 1. /robots.txt: declara Allow: / explícito para GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Amazonbot y enlaza Sitemap + llms.txt.
 2. /llms.txt y /llms-full.txt: enlazados desde <link rel="alternate" type="text/plain"> en index.html.
 3. /.well-known/agent.json: manifiesto JSON con schema_version "1.0", autoría, capacidades y enlaces del ecosistema.
@@ -149,7 +149,7 @@ Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify
         'Manifiesto estructurado bajo RFC 8615 (/.well-known/) con metadatos de autoría, rutas de contexto LLM, repositorio fuente y enlaces cruzados entre subdominios. Debe servirse con Content-Type application/json y CORS *.',
       code: `{
   "schema_version": "1.0",
-  "name": "geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)",
+  "name": "geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + AEO + GEO)",
   "author": {
     "name": "Fénix Ríos Benítez",
     "handle": "fenix.ninja",
@@ -157,7 +157,7 @@ Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify
     "github": "https://github.com/fenixninja",
     "linkedin": "https://linkedin.com/in/fenixbinario"
   },
-  "description": "Guía técnica en español sobre AI Discovery (SEO + GEO): caso real fenix.ninja + Cloudflare + GitHub Pages, comparativa de la industria y playbooks para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
+  "description": "Guía técnica en español sobre AI Discovery (SEO + AEO + GEO): caso real fenix.ninja + Cloudflare + GitHub Pages, comparativa de la industria y playbooks para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.",
   "llms_txt": "https://geo.fenix.ninja/llms.txt",
   "llms_full_txt": "https://geo.fenix.ninja/llms-full.txt",
   "repository": "https://github.com/fenixninja/ai-discovery-guide",
@@ -219,7 +219,7 @@ exclude:
     {
       "@type": "TechArticle",
       "@id": "https://geo.fenix.ninja/#article",
-      "headline": "Guía Técnica de AI Discovery (SEO + GEO) — Caso fenix.ninja y Playbooks Multiplataforma",
+      "headline": "Guía Técnica de AI Discovery (SEO + AEO + GEO) — Caso fenix.ninja y Playbooks Multiplataforma",
       "description": "Arquitectura práctica de SEO y Generative Engine Optimization: llms.txt, .well-known/agent.json, diagnóstico Cloudflare/Jekyll y configuración en 8 plataformas.",
       "url": "https://geo.fenix.ninja/",
       "datePublished": "2026-12-21",
@@ -842,7 +842,7 @@ geo.fenix.ninja
           filename: 'wp-content/mu-plugins/ai-discovery.php',
           code: `<?php
 /**
- * AI Discovery (SEO + GEO) para WordPress sin romper plugins SEO.
+ * AI Discovery (SEO + AEO + GEO) para WordPress sin romper plugins SEO.
  */
 add_filter('robots_txt', function ($output, $public) {
     if (!$public) {
@@ -986,7 +986,7 @@ Allow: /`
       ]
     },
     {
-      group: '2. Pack SEO + GEO',
+      group: '2. Pack SEO + AEO + GEO',
       items: [
         {
           id: 'pack-robots',
@@ -1225,7 +1225,7 @@ args = ["-y", "github:fenixninja/ai-discovery-mcp"]`
 Cuando esté conectado, ejecuta el prompt \`onboarding-ai-discovery\` y hazme las preguntas guiadas paso a paso para:
 1) Definir mi política de rastreo (open_geo, dual_split o defensive).
 2) Auditar mi dominio y/o repositorio local.
-3) Generar mi Pack SEO + GEO (robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json y JSON-LD).`
+3) Generar mi Pack SEO + AEO + GEO (robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json y JSON-LD).`
       },
       {
         id: 'prompt-direct-audit',

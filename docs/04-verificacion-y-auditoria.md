@@ -128,11 +128,12 @@ Todas las comprobaciones de este capítulo (más la detección de stack local y 
 }
 ```
 
-### Herramientas disponibles (4 tools)
+### Herramientas disponibles (5 tools)
 - **`audit_live_domain`** *(solo realiza HTTP/HTTPS hacia el dominio público objetivo; protección SSRF integrada)*: inspecciona `GET /`, `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`, `/.well-known/agent.json`, `canonical`, `JSON-LD` y `og:image`; detecta Cloudflare Managed `robots.txt` / `Bot Preference Sync` y sondea en vivo `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, devolviendo un score `0–100` y fixes priorizados.
-- **`scan_local_repo`** *(100 % local · `0 bytes out`)*: detecta el stack del repositorio (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y valida la presencia e integridad de todos los artefactos (incluyendo `.nojekyll` / `include: [".well-known"]` en GitHub Pages).
-- **`check_robots_matrix`** *(100 % local · `0 bytes out`)*: evalúa cualquier `robots.txt` según RFC 9309 frente a los **14 bots** oficiales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.
-- **`generate_discovery_pack`** *(100 % local · `0 bytes out`)*: genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas.
+- **`audit_aeo_readiness`** *(100 % local)*: evalúa la preparación **AEO** (*Answer Engine Optimization*) de un HTML o archivo local (*answer-first*, `H1→H2→H3`, texto sin JS, tablas `≥3×3`, `max-snippet`/`nosnippet`, entidades huérfanas, integridad `FAQPage` y generador opcional `suggest_faq_schema`).
+- **`scan_local_repo`** *(100 % local)*: detecta el stack del repositorio (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y valida la presencia e integridad de todos los artefactos (incluyendo `.nojekyll` / `include: [".well-known"]` en GitHub Pages).
+- **`check_robots_matrix`** *(100 % local)*: evalúa cualquier `robots.txt` según RFC 9309 frente a los **26 bots** oficiales 2026 de OpenAI, Anthropic, Google, Microsoft, Perplexity, Apple, Meta, Amazon, Common Crawl, ByteDance, Mistral y Cohere.
+- **`generate_discovery_pack`** *(100 % local)*: genera `robots.txt` (26 bots), `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` (`JSON-LD`) y configuraciones para las 8 plataformas.
 
 ### Prompts de onboarding guiado y recursos (`geo://`)
 - **Prompts:** `onboarding-ai-discovery`, `auditar-este-repo-geo`, `diagnosticar-dominio-live`.

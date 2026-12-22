@@ -1,4 +1,4 @@
-# AI Discovery Guide (SEO + GEO) · `geo.fenix.ninja`
+# AI Discovery Guide (SEO + AEO + GEO) · `geo.fenix.ninja`
 
 > Guía técnica completa en español para diseñar, desplegar y auditar el descubrimiento de un negocio por motores de búsqueda clásicos (**SEO**) y sistemas de inteligencia artificial (**GEO — Generative Engine Optimization**), documentada a partir de la arquitectura real en producción de [`fenix.ninja`](https://fenix.ninja/).
 
@@ -13,7 +13,7 @@
 
 ## ¿Qué resuelve esta guía?
 
-El **SEO clásico** posiciona páginas HTML para buscadores basados en enlaces. El **AI Discovery (SEO + GEO)** garantiza que crawlers de indexación (`OAI-SearchBot`, `PerplexityBot`, `Google-Extended`, `ClaudeBot`) y **agentes interactivos bajo demanda** (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) puedan:
+El **SEO clásico** posiciona páginas HTML para buscadores basados en enlaces. El **AEO (*Answer Engine Optimization*)** estructura respuestas directas (*answer-first*), jerarquía `H1→H2→H3`, tablas comparativas atómicas (`≥3×3`) y `FAQPage` para AI Overviews, voz y snippets. El **AI Discovery (SEO + AEO + GEO)** garantiza que crawlers de indexación (`OAI-SearchBot`, `PerplexityBot`, `Google-Extended`, `ClaudeBot`) y **agentes interactivos bajo demanda** (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) puedan:
 
 1. **Alcanzar el origen sin bloqueos silenciosos** (`403` por WAF/Bot Fight Mode o sobrescritura de `robots.txt` en el edge).
 2. **Leer contenido real sin depender de ejecución pesada de JavaScript** (HTML semántico, SSR/SSG o `llms.txt`).
@@ -33,7 +33,7 @@ El **SEO clásico** posiciona páginas HTML para buscadores basados en enlaces. 
 
 ---
 
-## Resumen del Pack SEO + GEO
+## Resumen del Pack SEO + AEO + GEO
 
 | Artefacto | Ruta | Propósito técnico |
 |---|---|---|
@@ -66,7 +66,7 @@ curl -i "$DOMAIN/.well-known/agent.json"
 
 ## Servidor MCP (`ai-discovery-mcp`)
 
-Para ejecutar todas las auditorías, análisis de `robots.txt` y generación del Pack SEO + GEO directamente desde tu IDE o agente (Cursor, Claude Desktop, Antigravity, VS Code, Windsurf) sin clonar repositorios ni compilar manualmente:
+Para ejecutar todas las auditorías, análisis de `robots.txt` y generación del Pack SEO + AEO + GEO directamente desde tu IDE o agente (Cursor, Claude Desktop, Antigravity, VS Code, Windsurf) sin clonar repositorios ni compilar manualmente:
 
 ```json
 {
@@ -79,18 +79,19 @@ Para ejecutar todas las auditorías, análisis de `robots.txt` y generación del
 }
 ```
 
-### 4 herramientas deterministas
+### 5 herramientas deterministas
 | Herramienta | Red / Privacidad | Función |
 |---|---|---|
 | `audit_live_domain` | **Solo dominio objetivo** | Audita por HTTP/HTTPS un dominio público (`robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, `canonical`, `JSON-LD`, `og:image`), detecta **Cloudflare Managed `robots.txt` / `Bot Preference Sync`** y bloqueos `403` sobre `GPTBot`, `ClaudeBot`, `ChatGPT-User` y `Claude-User`, y devuelve puntuación `0–100` con fixes concretos. |
-| `scan_local_repo` | **100 % local (`0 bytes out`)** | Escanea un repositorio local, detecta el stack (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. ausencia de `.nojekyll` / `include: [".well-known"]` ocultando `/.well-known/agent.json`). |
-| `check_robots_matrix` | **100 % local (`0 bytes out`)** | Parsea un `robots.txt` según RFC 9309 y evalúa bot por bot los **14 User-Agents** principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl. |
-| `generate_discovery_pack` | **100 % local (`0 bytes out`)** | Genera `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` con `JSON-LD` y configuraciones listas para **Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify**. |
+| `audit_aeo_readiness` | **100 % local** | Evalúa la preparación **AEO** (*Answer Engine Optimization*) de un HTML o archivo local: *answer-first* (35–75 palabras), jerarquía `H1→H2→H3`, texto sin JS, tablas `≥3×3`, `max-snippet`/`nosnippet`, entidades huérfanas, integridad `FAQPage` y generador opcional `suggest_faq_schema`. |
+| `scan_local_repo` | **100 % local** | Escanea un repositorio local, detecta el stack (**GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify**) y reporta artefactos faltantes o rotos (p. ej. ausencia de `.nojekyll` / `include: [".well-known"]` ocultando `/.well-known/agent.json`). |
+| `check_robots_matrix` | **100 % local** | Parsea un `robots.txt` según RFC 9309 y evalúa bot por bot los **26 User-Agents** oficiales 2026 de OpenAI, Anthropic, Google, Microsoft, Perplexity, Apple, Meta, Amazon, Common Crawl, ByteDance, Mistral y Cohere. |
+| `generate_discovery_pack` | **100 % local** | Genera `robots.txt` (26 bots), `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/agent.json`, snippet `<head>` con `JSON-LD` y configuraciones listas para **Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify**. |
 
 ### 3 prompts de onboarding guiado y 4 recursos (`geo://`)
 - **Prompts:** `onboarding-ai-discovery` (cuestionario dual para desarrolladores/consultores y protocolo para el agente IA), `auditar-este-repo-geo` (auditoría del workspace abierto + comparación opcional con producción) y `diagnosticar-dominio-live` (diagnóstico de `403`, `Bot Preference Sync`, `404` en `.well-known/` o CSR vacío).
 - **Recursos:** `geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks` y `geo://platforms-checklist`.
-- **Privacidad garantizada:** `scan_local_repo`, `check_robots_matrix` y `generate_discovery_pack` operan **100 % en local (`0 bytes out`)**. Únicamente `audit_live_domain` realiza peticiones HTTP/HTTPS salientes, exclusivamente al dominio público especificado por el usuario (con protección SSRF frente a IPs privadas/locales).
+- **Privacidad garantizada:** `audit_aeo_readiness`, `scan_local_repo`, `check_robots_matrix` y `generate_discovery_pack` operan **100 % en local**. Únicamente `audit_live_domain` realiza peticiones HTTP/HTTPS salientes, exclusivamente al dominio público especificado por el usuario (con protección SSRF frente a IPs privadas/locales).
 
 ---
 
@@ -114,7 +115,7 @@ ai-discovery-guide/
 │   └── logo_unicorn-bg.png                  # Identidad oficial fenix.ninja
 ├── CNAME                                    # Dominio custom: geo.fenix.ninja
 ├── _config.yml                              # Jekyll include: [".well-known"] + exclude docs
-├── index.html                               # Edición web interactiva (SEO + GEO completo)
+├── index.html                               # Edición web interactiva (SEO + AEO + GEO completo)
 ├── llms.txt                                 # Resumen para LLMs (llmstxt.org)
 ├── llms-full.txt                            # Dossier técnico completo para LLMs
 ├── robots.txt                               # Política permisiva de crawlers e IA

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   geo.fenix.ninja — Lógica Interactiva de la Guía AI Discovery (SEO + GEO)
+   geo.fenix.ninja — Lógica Interactiva de la Guía AI Discovery (SEO + AEO + GEO)
    100 % client-side · cero dependencias externas
    ========================================================================== */
 
@@ -735,7 +735,7 @@
       const allItems = DATA.auditChecklist.flatMap((g) => g.items);
       const done = allItems.filter((it) => Boolean(auditState[it.id])).length;
       const lines = [
-        '# Auditoría AI Discovery (SEO + GEO) — geo.fenix.ninja',
+        '# Auditoría AI Discovery (SEO + AEO + GEO) — geo.fenix.ninja',
         '',
         '- Fecha: ' + new Date().toISOString().slice(0, 10),
         '- Progreso: ' + done + ' / ' + allItems.length + ' (' + Math.round((done / allItems.length) * 100) + ' %)',
