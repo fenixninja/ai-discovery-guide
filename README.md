@@ -62,6 +62,8 @@ curl -I "$DOMAIN/llms-full.txt"
 curl -i "$DOMAIN/.well-known/agent.json"
 ```
 
+- **Cápsulas de audio:** 5 Audio Briefings (`eleven_v4`, `stability: 0.50`, `similarity_boost: 0.78`, `language_code: "es"`, `/with-timestamps`, Audio Tags `[warmly]`, `[playful]`, `[curious]`, `[confident]`, `[dramatic]`, `[softly]`, tono cercano y sin siglas crudas).
+
 ---
 
 ## Servidor MCP (`ai-discovery-mcp`)
