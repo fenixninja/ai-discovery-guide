@@ -1,4 +1,4 @@
-# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)
+# geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + AEO + GEO)
 
 > Guía técnica completa en español para lograr que buscadores, crawlers de IA y agentes autónomos descubran, verifiquen y citen un negocio con precisión determinista. Documenta el caso real de producción de `fenix.ninja` (migración a subdominios `*.fenix.ninja`, repositorios puente `noindex, follow`, resolución del bloqueo de Cloudflare `Bot Preference Sync` y `ChatGPT-User` / `Claude-User`, y `_config.yml` en GitHub Pages), comparativa de prácticas de la industria y playbooks copiables para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify. Actualizado: 2026-12-22.
 
@@ -18,7 +18,7 @@
 - **Dossier completo para LLMs:** https://geo.fenix.ninja/llms-full.txt
 - **Manifiesto de agente:** https://geo.fenix.ninja/.well-known/agent.json
 - **Servidor MCP oficial (`npx`):** https://github.com/fenixninja/ai-discovery-mcp (`npx -y github:fenixninja/ai-discovery-mcp`)
-  - 4 tools deterministas: `audit_live_domain` (solo hit al dominio objetivo), `scan_local_repo`, `check_robots_matrix` y `generate_discovery_pack` (estas 3 últimas 100 % locales, `0 bytes out`).
+  - 5 tools deterministas: `audit_live_domain` (solo hit al dominio objetivo), `audit_aeo_readiness` (auditoría local AEO / Answer Engine Optimization con generador opcional `FAQPage`), `scan_local_repo`, `check_robots_matrix` (26 bots 2026) y `generate_discovery_pack`.
   - 3 prompts de onboarding guiado (`onboarding-ai-discovery`, `auditar-este-repo-geo`, `diagnosticar-dominio-live`) y 4 recursos (`geo://onboarding-guide`, `geo://bots-matrix`, `geo://cloudflare-playbooks`, `geo://platforms-checklist`).
 - **Código fuente y Markdowns (`docs/`):** https://github.com/fenixninja/ai-discovery-guide
   - `docs/01-caso-fenix-ninja-y-cloudflare.md` — Caso real `fenix.ninja`, migración, repos puente, Jekyll `.well-known` y Cloudflare `Bot Preference Sync` / WAF.

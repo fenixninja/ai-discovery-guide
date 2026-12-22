@@ -15,7 +15,7 @@
     "schema.org-jsonld",
     "mcp"
   ],
-  "name": "geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + GEO)",
+  "name": "geo.fenix.ninja — Guía Técnica de AI Discovery (SEO + AEO + GEO)",
   "author": {
     "name": "Fénix Ríos Benítez",
     "handle": "fenix.ninja",
@@ -31,13 +31,14 @@
   "repository": "https://github.com/fenixninja/ai-discovery-guide",
   "mcp_server": {
     "id": "ai-discovery-mcp",
-    "name": "AI Discovery MCP Server (SEO + GEO)",
+    "name": "AI Discovery MCP Server (SEO + AEO + GEO)",
     "transport": "stdio",
     "command": "npx -y github:fenixninja/ai-discovery-mcp",
     "repository": "https://github.com/fenixninja/ai-discovery-mcp",
-    "privacy": "audit_live_domain hits only the target public domain; scan_local_repo, check_robots_matrix, and generate_discovery_pack are 100% local (0 bytes out)",
+    "privacy": "audit_live_domain hits only the target public domain; audit_aeo_readiness, scan_local_repo, check_robots_matrix, and generate_discovery_pack run 100% locally",
     "tools": [
       "audit_live_domain",
+      "audit_aeo_readiness",
       "scan_local_repo",
       "check_robots_matrix",
       "generate_discovery_pack"

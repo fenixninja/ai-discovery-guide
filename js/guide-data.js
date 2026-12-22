@@ -1246,22 +1246,28 @@ Cuando esté conectado, ejecuta el prompt \`onboarding-ai-discovery\` y hazme la
           'Audita por HTTP/HTTPS un dominio público (robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json, canonical, JSON-LD, og:image), detecta Cloudflare Managed robots.txt / Bot Preference Sync y sondea GPTBot, ClaudeBot, ChatGPT-User y Claude-User devolviendo score 0–100 y fixes concretos.'
       },
       {
+        name: 'audit_aeo_readiness',
+        privacy: '100 % local',
+        summary:
+          'Audita la preparación AEO (Answer Engine Optimization) de un HTML o archivo local: respuesta directa answer-first (35–75 palabras), jerarquía H1→H2→H3, contenido visible sin JavaScript, tablas comparativas (>=3×3), max-snippet/nosnippet, entidades huérfanas, integridad FAQPage y generador opcional de esqueleto FAQPage JSON-LD.'
+      },
+      {
         name: 'scan_local_repo',
-        privacy: '100 % local · 0 bytes out',
+        privacy: '100 % local',
         summary:
           'Detecta el stack del proyecto (GitHub Pages, Astro, Next.js, Vercel, Netlify, Nginx, Caddy, WordPress, Shopify) y reporta artefactos faltantes o rotos, incluyendo falta de .nojekyll / include: [".well-known"] ocultando .well-known/.'
       },
       {
         name: 'check_robots_matrix',
-        privacy: '100 % local · 0 bytes out',
+        privacy: '100 % local',
         summary:
-          'Parser RFC 9309 determinista que evalúa tu robots.txt frente a los 14 User-Agents principales de OpenAI, Anthropic, Google, Perplexity, Apple, Meta, Amazon y Common Crawl.'
+          'Parser RFC 9309 determinista que evalúa tu robots.txt frente a los 26 User-Agents oficiales 2026 de OpenAI, Anthropic, Google, Microsoft, Perplexity, Apple, Meta, Amazon, Common Crawl, ByteDance, Mistral y Cohere.'
       },
       {
         name: 'generate_discovery_pack',
-        privacy: '100 % local · 0 bytes out',
+        privacy: '100 % local',
         summary:
-          'Genera robots.txt, sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json, snippet <head> con JSON-LD y configuraciones listas para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.'
+          'Genera robots.txt (26 bots), sitemap.xml, llms.txt, llms-full.txt, .well-known/agent.json, snippet <head> con JSON-LD y configuraciones listas para Vercel, Netlify, AWS CloudFront, GitHub Pages, Nginx, Caddy, WordPress y Shopify.'
       }
     ],
     prompts: [
